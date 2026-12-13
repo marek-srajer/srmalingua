@@ -1,0 +1,74 @@
+# SrmaLingua – obrázky si prohlížeč pamatuje 30 dní (index.html ne, ať se aktualizace projeví hned)
+AddType image/webp .webp
+AddType image/svg+xml .svg
+AddType audio/mp4 .m4a
+AddType application/manifest+json .webmanifest
+AddCharset UTF-8 .txt .xml .webmanifest
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+</IfModule>
+
+# index.html si prohlížeč vždy ověří u serveru, ať po aktualizaci nenačte starý app.js
+<Files "index.html">
+    <IfModule mod_expires.c>
+        ExpiresActive Off
+    </IfModule>
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-cache"
+    </IfModule>
+</Files>
+
+# Jedna adresa webu pro vyhledávače: http → https a srma.cz → www.srma.cz (301)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^srma\.cz$ [NC]
+    RewriteRule ^(.*)$ https://www.srma.cz/$1 [R=301,L]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{SERVER_PORT} !=443
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
+
+# Vlastní stránka pro neexistující adresy
+ErrorDocument 404 /404.html
+
+# Service worker se musí vždy načíst čerstvý, jinak by se aktualizace zasekly
+<Files "sw.js">
+    <IfModule mod_expires.c>
+        ExpiresActive Off
+    </IfModule>
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-cache"
+    </IfModule>
+</Files>
+AddType font/woff2 .woff2
+
+# --- Zabezpečení ---
+Options -Indexes
+
+# Zdrojáky, zálohy a skryté soubory se přes web stáhnout nedají
+<FilesMatch "(^\.|\.(tsx|ts|py|md|json|lock|bak|sql|log|sh|zip)$|^index-zaloha\.html$|^index-predchozi\.html$|^mail-config\.php$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    # HTTPS natrvalo (180 dní), bez subdomén – ty mohou běžet i bez certifikátu
+    Header always set Strict-Transport-Security "max-age=15552000"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+</IfModule>

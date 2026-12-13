@@ -1,0 +1,497 @@
+die Ausbildung|Nach der Schule hat sie eine Ausbildung als Krankenschwester gemacht.|Po škole se vyučila zdravotní sestrou.
+die Weiterbildung|Die Firma bezahlt mir eine Weiterbildung.|Firma mi platí další vzdělávání.
+der Lebenslauf|Schicken Sie uns bitte Ihren Lebenslauf.|Pošlete nám prosím svůj životopis.
+das Vorstellungsgespräch|Morgen habe ich ein Vorstellungsgespräch bei einer Bank.|Zítra mám pracovní pohovor v bance.
+die Arbeitszeit|Meine Arbeitszeit ist flexibel.|Moje pracovní doba je pružná.
+die Überstunden|Diese Woche musste ich viele Überstunden machen.|Tento týden jsem musel dělat hodně přesčasů.
+der Arbeitgeber|Mein Arbeitgeber zahlt mir das Ticket für die Bahn.|Můj zaměstnavatel mi platí jízdenku na vlak.
+der Arbeitnehmer|Arbeitnehmer haben Anspruch auf Urlaub.|Zaměstnanci mají nárok na dovolenou.
+die Abteilung|Sie arbeitet in der Abteilung für Marketing.|Pracuje v marketingovém oddělení.
+die Leitung|Er hat die Leitung des Projekts übernommen.|Převzal vedení projektu.
+das Unternehmen|Das Unternehmen hat über tausend Mitarbeiter.|Podnik má přes tisíc zaměstnanců.
+der Betrieb|In unserem Betrieb wird in drei Schichten gearbeitet.|V našem závodě se pracuje na tři směny.
+die Branche|In welcher Branche arbeiten Sie?|V jakém oboru pracujete?
+die Kenntnisse|Gute Deutschkenntnisse sind für diese Stelle wichtig.|Dobrá znalost němčiny je pro tohle místo důležitá.
+die Fähigkeit|Sie hat die Fähigkeit, gut zuzuhören.|Má schopnost dobře naslouchat.
+die Verantwortung|Als Chef trägt er viel Verantwortung.|Jako šéf nese velkou zodpovědnost.
+die Arbeitslosigkeit|Die Arbeitslosigkeit ist in dieser Region gesunken.|Nezaměstnanost v tomto regionu klesla.
+die Gesellschaft|Die Gesellschaft verändert sich schnell.|Společnost se rychle mění.
+die Politik|Ich interessiere mich nicht besonders für Politik.|O politiku se moc nezajímám.
+die Regierung|Die Regierung plant neue Gesetze.|Vláda plánuje nové zákony.
+der Staat|Der Staat unterstützt junge Familien.|Stát podporuje mladé rodiny.
+das Gesetz|Das neue Gesetz gilt ab Januar.|Nový zákon platí od ledna.
+die Wahl|Die nächste Wahl ist im Herbst.|Příští volby jsou na podzim.
+die Bürger|Die Bürger können ihre Meinung im Internet sagen.|Občané mohou říct svůj názor na internetu.
+die Steuer|Jeder muss Steuern zahlen.|Každý musí platit daně.
+die Wirtschaft|Die Wirtschaft wächst wieder.|Hospodářství opět roste.
+die Industrie|Die Autoindustrie ist in Deutschland sehr wichtig.|Automobilový průmysl je v Německu velmi důležitý.
+der Handel|Der Handel mit Tschechien ist stark gewachsen.|Obchod s Českem silně vzrostl.
+die Kultur|Ich möchte die deutsche Kultur besser kennenlernen.|Chci lépe poznat německou kulturu.
+die Tradition|Der Weihnachtsmarkt ist eine alte Tradition.|Vánoční trh je stará tradice.
+die Religion|In der Schule lernen die Kinder auch etwas über Religion.|Ve škole se děti učí i něco o náboženství.
+die Bevölkerung|Die Bevölkerung der Stadt wird immer älter.|Obyvatelstvo města stále stárne.
+die Generation|Die junge Generation lebt anders als ihre Eltern.|Mladá generace žije jinak než její rodiče.
+die Jugend|In meiner Jugend habe ich viel Sport gemacht.|V mládí jsem hodně sportoval.
+die Rente|Mein Vater geht nächstes Jahr in Rente.|Můj táta jde příští rok do důchodu.
+die Umweltverschmutzung|Die Umweltverschmutzung ist ein großes Problem.|Znečištění životního prostředí je velký problém.
+der Klimawandel|Der Klimawandel betrifft uns alle.|Změna klimatu se týká nás všech.
+die Energie|Wir sollten weniger Energie verbrauchen.|Měli bychom spotřebovávat méně energie.
+der Abfall|Wohin kommt der Abfall aus der Küche?|Kam patří odpad z kuchyně?
+das Recycling|Recycling hilft, Rohstoffe zu sparen.|Recyklace pomáhá šetřit suroviny.
+die Mülltrennung|In Deutschland ist die Mülltrennung sehr genau.|V Německu je třídění odpadu velmi důkladné.
+die Ernährung|Eine gesunde Ernährung ist wichtig.|Zdravá výživa je důležitá.
+die Bewegung|Mehr Bewegung würde dir guttun.|Víc pohybu by ti prospělo.
+der Stress|Vor den Prüfungen habe ich viel Stress.|Před zkouškami mám hodně stresu.
+die Behandlung|Die Behandlung dauert drei Wochen.|Léčba trvá tři týdny.
+die Untersuchung|Die Untersuchung hat nicht wehgetan.|Vyšetření nebolelo.
+die Verletzung|Die Verletzung ist zum Glück nicht schlimm.|Zranění naštěstí není vážné.
+die Operation|Die Operation ist gut verlaufen.|Operace proběhla dobře.
+die Allergie|Ich habe eine Allergie gegen Nüsse.|Mám alergii na ořechy.
+die Entwicklung|Die Entwicklung der Stadt war sehr positiv.|Vývoj města byl velmi pozitivní.
+der Grund|Aus welchem Grund hast du gekündigt?|Z jakého důvodu jsi dal výpověď?
+die Ursache|Die Ursache des Unfalls ist noch unklar.|Příčina nehody je zatím nejasná.
+die Folge|Das hatte schlimme Folgen.|To mělo vážné následky.
+das Ergebnis|Das Ergebnis der Prüfung bekomme ich nächste Woche.|Výsledek zkoušky dostanu příští týden.
+die Möglichkeit|Gibt es die Möglichkeit, später zu bezahlen?|Je možné zaplatit později?
+die Wahrheit|Sag mir bitte die Wahrheit.|Řekni mi prosím pravdu.
+die Lüge|Das ist eine Lüge!|To je lež!
+der Zweifel|Ich habe keinen Zweifel daran.|O tom nepochybuji.
+die Entscheidung|Das war eine schwierige Entscheidung.|To bylo těžké rozhodnutí.
+der Unterschied|Was ist der Unterschied zwischen den beiden Angeboten?|Jaký je rozdíl mezi těmi dvěma nabídkami?
+der Vergleich|Im Vergleich zu Prag ist München teuer.|Ve srovnání s Prahou je Mnichov drahý.
+der Vorteil|Ein Vorteil der Wohnung ist die ruhige Lage.|Výhodou bytu je klidná poloha.
+der Nachteil|Der Nachteil ist der lange Weg zur Arbeit.|Nevýhodou je dlouhá cesta do práce.
+die Bedeutung|Welche Bedeutung hat dieses Wort?|Jaký význam má tohle slovo?
+das Thema|Das Thema der Diskussion ist Umweltschutz.|Tématem diskuze je ochrana životního prostředí.
+der Inhalt|Der Inhalt des Buches ist sehr spannend.|Obsah knihy je velmi napínavý.
+der Artikel|Ich habe einen interessanten Artikel gelesen.|Četl jsem zajímavý článek.
+die Diskussion|Nach dem Vortrag gab es eine lange Diskussion.|Po přednášce následovala dlouhá diskuze.
+das Argument|Das ist ein gutes Argument.|To je dobrý argument.
+die Beschwerde|Ich möchte eine Beschwerde einreichen.|Chtěl bych podat stížnost.
+die Auskunft|Können Sie mir eine Auskunft geben?|Můžete mi podat informaci?
+die Mitteilung|Wir haben eine wichtige Mitteilung für Sie.|Máme pro vás důležité sdělení.
+die Anzeige|Ich habe die Wohnung über eine Anzeige gefunden.|Byt jsem našel přes inzerát.
+die Sprachkenntnisse|Für den Job brauchen Sie gute Sprachkenntnisse.|Pro tu práci potřebujete dobré jazykové znalosti.
+die Aussprache|Deine Aussprache ist schon sehr gut.|Tvoje výslovnost je už velmi dobrá.
+die Grammatik|Die deutsche Grammatik ist nicht so schwer, wie man denkt.|Německá gramatika není tak těžká, jak se zdá.
+der Wortschatz|Durch Lesen wird der Wortschatz größer.|Čtením se rozšiřuje slovní zásoba.
+die Bildung|Bildung ist der Schlüssel zum Erfolg.|Vzdělání je klíčem k úspěchu.
+die Wissenschaft|Sie arbeitet in der Wissenschaft.|Pracuje ve vědě.
+die Forschung|Die Forschung braucht mehr Geld.|Výzkum potřebuje víc peněz.
+das Wissen|Mit diesem Wissen findest du leicht eine Arbeit.|S těmito znalostmi snadno najdeš práci.
+die Vorbereitung|Die Vorbereitung auf die Prüfung dauert Monate.|Příprava na zkoušku trvá měsíce.
+der Abschluss|Nach dem Abschluss möchte ich im Ausland arbeiten.|Po ukončení studia chci pracovat v zahraničí.
+das Semester|Das Semester beginnt im Oktober.|Semestr začíná v říjnu.
+die Vorlesung|Die Vorlesung findet im großen Saal statt.|Přednáška se koná ve velkém sále.
+die Teilnahme|Die Teilnahme am Kurs ist kostenlos.|Účast na kurzu je zdarma.
+der Teilnehmer|Jeder Teilnehmer bekommt ein Zertifikat.|Každý účastník dostane certifikát.
+die Veranstaltung|Die Veranstaltung beginnt um 19 Uhr.|Akce začíná v 19 hodin.
+die Eintrittskarte|Ich habe zwei Eintrittskarten für das Konzert.|Mám dvě vstupenky na koncert.
+der Eintritt|Der Eintritt für Kinder ist frei.|Vstup pro děti je zdarma.
+die Vorstellung|Die Vorstellung war ausverkauft.|Představení bylo vyprodané.
+die Mannschaft|Unsere Mannschaft hat das Spiel gewonnen.|Naše mužstvo vyhrálo zápas.
+das Training|Das Training ist zweimal pro Woche.|Trénink je dvakrát týdně.
+der Wettbewerb|Sie hat den ersten Platz im Wettbewerb gewonnen.|V soutěži vyhrála první místo.
+die Erholung|Nach der Arbeit brauche ich Erholung.|Po práci potřebuji odpočinek.
+die Landschaft|Die Landschaft in Südböhmen ist wunderschön.|Krajina v jižních Čechách je nádherná.
+die Gegend|Kennst du dich in dieser Gegend aus?|Vyznáš se v téhle oblasti?
+die Hauptstadt|Berlin ist die Hauptstadt von Deutschland.|Berlín je hlavní město Německa.
+die Kontrolle|An der Grenze gibt es eine Kontrolle.|Na hranicích je kontrola.
+der Zoll|Muss ich für diese Waren Zoll bezahlen?|Musím za tohle zboží platit clo?
+die Währung|Die Währung in Tschechien ist die Krone.|Měnou v Česku je koruna.
+der Aufenthalt|Wir wünschen Ihnen einen angenehmen Aufenthalt.|Přejeme vám příjemný pobyt.
+die Buchung|Ich möchte meine Buchung ändern.|Chtěl bych změnit svou rezervaci.
+die Bestätigung|Die Bestätigung bekommen Sie per E-Mail.|Potvrzení dostanete e-mailem.
+die Erlaubnis|Du brauchst die Erlaubnis deiner Eltern.|Potřebuješ svolení rodičů.
+die Genehmigung|Für den Umbau brauchen wir eine Genehmigung.|Na přestavbu potřebujeme povolení.
+die Behörde|Die Behörde hat meinen Antrag noch nicht bearbeitet.|Úřad moji žádost ještě nezpracoval.
+der Antrag|Ich habe einen Antrag auf Kindergeld gestellt.|Podal jsem žádost o přídavky na děti.
+die Gebühr|Für den neuen Pass muss man eine Gebühr bezahlen.|Za nový pas se platí poplatek.
+der Vertrag|Bitte lesen Sie den Vertrag genau durch.|Přečtěte si prosím smlouvu pozorně.
+die Kündigung|Die Kündigung muss schriftlich erfolgen.|Výpověď musí být písemná.
+die Frist|Die Frist endet am 31. März.|Lhůta končí 31. března.
+die Unterlagen|Bringen Sie bitte alle Unterlagen mit.|Přineste prosím všechny podklady.
+der Nachweis|Als Nachweis brauchen wir eine Kopie Ihres Zeugnisses.|Jako doklad potřebujeme kopii vašeho vysvědčení.
+die Bescheinigung|Der Arzt hat mir eine Bescheinigung für die Arbeit gegeben.|Lékař mi dal potvrzení pro zaměstnavatele.
+die Wohnungssuche|Die Wohnungssuche in München ist sehr schwierig.|Hledání bytu v Mnichově je velmi obtížné.
+die Nebenkosten|Die Miete beträgt 600 Euro plus Nebenkosten.|Nájem je 600 eur plus poplatky za služby.
+die Kaution|Die Kaution beträgt drei Monatsmieten.|Kauce činí tři měsíční nájmy.
+der Mieter|Der neue Mieter zieht am Montag ein.|Nový nájemník se stěhuje v pondělí.
+das Erdgeschoss|Die Wohnung liegt im Erdgeschoss.|Byt je v přízemí.
+das Stockwerk|Das Haus hat fünf Stockwerke.|Dům má pět pater.
+die Ausstattung|Die Ausstattung der Küche ist sehr modern.|Vybavení kuchyně je velmi moderní.
+die Lage|Die Lage des Hotels ist ideal.|Poloha hotelu je ideální.
+das Gebäude|In diesem Gebäude war früher eine Schule.|V této budově byla dříve škola.
+die Fabrik|Mein Opa hat dreißig Jahre in einer Fabrik gearbeitet.|Můj děda pracoval třicet let v továrně.
+die Werkstatt|Das Auto ist noch in der Werkstatt.|Auto je ještě v dílně.
+die Botschaft|Das Visum bekommen Sie bei der Botschaft.|Vízum dostanete na velvyslanectví.
+das Konsulat|Das tschechische Konsulat ist in Dresden.|Český konzulát je v Drážďanech.
+das Einkommen|Sein Einkommen reicht für die ganze Familie.|Jeho příjem stačí pro celou rodinu.
+die Ausgaben|Wir müssen unsere Ausgaben reduzieren.|Musíme snížit své výdaje.
+die Kosten|Die Kosten für die Reparatur sind sehr hoch.|Náklady na opravu jsou velmi vysoké.
+die Schulden|Er hat viele Schulden bei der Bank.|Má u banky hodně dluhů.
+der Kredit|Wir haben einen Kredit für das Haus aufgenommen.|Vzali jsme si úvěr na dům.
+die Zinsen|Die Zinsen sind gerade sehr niedrig.|Úroky jsou teď velmi nízké.
+die Überweisung|Ich habe die Überweisung gestern gemacht.|Převod jsem udělal včera.
+das Bargeld|Ich habe kein Bargeld dabei.|Nemám u sebe hotovost.
+der Charakter|Sie hat einen starken Charakter.|Má silnou povahu.
+die Eigenschaft|Ehrlichkeit ist eine wichtige Eigenschaft.|Upřímnost je důležitá vlastnost.
+das Verhalten|Sein Verhalten war nicht in Ordnung.|Jeho chování nebylo v pořádku.
+die Beziehung|Sie haben eine sehr gute Beziehung.|Mají velmi dobrý vztah.
+die Freundschaft|Unsere Freundschaft ist mir sehr wichtig.|Naše přátelství je pro mě velmi důležité.
+das Vertrauen|Vertrauen ist die Basis jeder Beziehung.|Důvěra je základem každého vztahu.
+der Streit|Sie hatten einen Streit wegen Geld.|Pohádali se kvůli penězům.
+die Geduld|Mit Kindern braucht man viel Geduld.|S dětmi člověk potřebuje hodně trpělivosti.
+der Respekt|Wir sollten anderen mit Respekt begegnen.|K ostatním bychom se měli chovat s respektem.
+die Sorge|Mach dir keine Sorgen!|Nedělej si starosti!
+die Überraschung|Was für eine schöne Überraschung!|To je krásné překvapení!
+die Enttäuschung|Das Ergebnis war eine große Enttäuschung.|Výsledek byl velké zklamání.
+der Mut|Es braucht Mut, im Ausland neu anzufangen.|Začít znovu v zahraničí chce odvahu.
+sich vorbereiten|Ich bereite mich auf die Prüfung vor.|Připravuji se na zkoušku.
+erreichen|Hast du dein Ziel erreicht?|Dosáhl jsi svého cíle?
+entwickeln|Die Firma entwickelt eine neue App.|Firma vyvíjí novou aplikaci.
+leiten|Sie leitet ein Team von zehn Leuten.|Vede tým deseti lidí.
+führen|Dieser Weg führt zum See.|Tahle cesta vede k jezeru.
+verbessern|Ich möchte mein Deutsch verbessern.|Chci si zlepšit němčinu.
+erhöhen|Die Firma hat die Preise erhöht.|Firma zvýšila ceny.
+senken|Die Regierung will die Steuern senken.|Vláda chce snížit daně.
+teilnehmen|Möchtest du an dem Kurs teilnehmen?|Chceš se zúčastnit toho kurzu?
+vereinbaren|Wir haben einen Termin für Montag vereinbart.|Domluvili jsme si schůzku na pondělí.
+verschieben|Können wir das Treffen auf Freitag verschieben?|Můžeme schůzku přesunout na pátek?
+absagen|Ich muss den Termin leider absagen.|Schůzku musím bohužel zrušit.
+zusagen|Er hat für die Party zugesagt.|Na večírek přislíbil účast.
+bestätigen|Bitte bestätigen Sie Ihre Reservierung.|Potvrďte prosím svou rezervaci.
+informieren|Wir informieren Sie rechtzeitig.|Budeme vás včas informovat.
+mitteilen|Bitte teilen Sie uns Ihre neue Adresse mit.|Sdělte nám prosím svou novou adresu.
+sich beschweren|Die Nachbarn haben sich über den Lärm beschwert.|Sousedé si stěžovali na hluk.
+sich entschuldigen|Ich möchte mich bei dir entschuldigen.|Chci se ti omluvit.
+behaupten|Er behauptet, dass er nichts gewusst hat.|Tvrdí, že nic nevěděl.
+begründen|Können Sie Ihre Meinung begründen?|Můžete svůj názor zdůvodnit?
+überzeugen|Du hast mich überzeugt.|Přesvědčil jsi mě.
+widersprechen|Ich muss dir da widersprechen.|V tom ti musím odporovat.
+zustimmen|Da stimme ich dir völlig zu.|V tom s tebou naprosto souhlasím.
+ablehnen|Sie hat das Angebot abgelehnt.|Tu nabídku odmítla.
+akzeptieren|Ich akzeptiere deine Entscheidung.|Přijímám tvé rozhodnutí.
+kritisieren|Er kritisiert immer alles.|Pořád všechno kritizuje.
+loben|Die Lehrerin hat ihn für seine Arbeit gelobt.|Učitelka ho za jeho práci pochválila.
+beantworten|Bitte beantworten Sie alle Fragen.|Odpovězte prosím na všechny otázky.
+nachdenken|Ich muss darüber nachdenken.|Musím o tom přemýšlet.
+überlegen|Ich überlege noch, ob ich mitkomme.|Ještě si rozmýšlím, jestli půjdu s vámi.
+sich entscheiden|Hast du dich schon entschieden?|Už ses rozhodl?
+feststellen|Der Arzt hat nichts Schlimmes festgestellt.|Lékař nezjistil nic vážného.
+bemerken|Hast du bemerkt, dass sie eine neue Frisur hat?|Všiml sis, že má nový účes?
+beachten|Bitte beachten Sie die Hausordnung.|Dodržujte prosím domovní řád.
+vermuten|Ich vermute, dass er krank ist.|Domnívám se, že je nemocný.
+erwarten|Wir erwarten viele Gäste.|Očekáváme hodně hostů.
+befürchten|Ich befürchte, dass wir zu spät kommen.|Obávám se, že přijdeme pozdě.
+sich interessieren|Ich interessiere mich für Geschichte.|Zajímám se o historii.
+sich kümmern|Wer kümmert sich um den Hund?|Kdo se stará o psa?
+sich verlieben|Er hat sich in seine Kollegin verliebt.|Zamiloval se do své kolegyně.
+sich trennen|Sie haben sich nach fünf Jahren getrennt.|Po pěti letech se rozešli.
+sich streiten|Die Kinder streiten sich oft.|Děti se často hádají.
+vertrauen|Ich vertraue dir.|Věřím ti.
+vermissen|Ich vermisse meine Familie.|Stýská se mi po rodině.
+unterstützen|Meine Eltern unterstützen mich beim Studium.|Rodiče mě podporují při studiu.
+sich ärgern|Ärgere dich nicht darüber!|Nezlob se kvůli tomu!
+sich gewöhnen|Ich habe mich an das Wetter hier gewöhnt.|Zvykl jsem si na zdejší počasí.
+sich beeilen|Beeil dich, der Zug fährt gleich!|Pospěš si, vlak hned jede!
+sich verspäten|Der Zug hat sich um zehn Minuten verspätet.|Vlak měl deset minut zpoždění.
+sich setzen|Setz dich doch zu uns!|Přisedni si k nám!
+sich waschen|Das Kind wäscht sich vor dem Essen.|Dítě se před jídlem myje.
+sich anziehen|Ich ziehe mich schnell an.|Rychle se obléknu.
+sich langweilen|Die Kinder langweilen sich im Auto.|Děti se v autě nudí.
+sich erholen|Im Urlaub habe ich mich gut erholt.|Na dovolené jsem si dobře odpočinul.
+sich verletzen|Er hat sich beim Fußball verletzt.|Zranil se při fotbale.
+behandeln|Der Arzt behandelt viele Patienten.|Lékař léčí hodně pacientů.
+untersuchen|Die Ärztin untersucht das Kind.|Lékařka vyšetřuje dítě.
+abnehmen|Ich möchte fünf Kilo abnehmen.|Chci zhubnout pět kilo.
+zunehmen|Im Urlaub habe ich zwei Kilo zugenommen.|Na dovolené jsem přibral dvě kila.
+verhindern|Wir konnten den Unfall nicht verhindern.|Nehodě jsme nemohli zabránit.
+schützen|Die Creme schützt die Haut vor der Sonne.|Krém chrání kůži před sluncem.
+trennen|In Deutschland trennt man den Müll.|V Německu se třídí odpad.
+verbrauchen|Das Auto verbraucht sechs Liter auf hundert Kilometer.|Auto spotřebuje šest litrů na sto kilometrů.
+produzieren|Die Fabrik produziert Autoteile.|Továrna vyrábí autodíly.
+herstellen|Diese Schuhe werden in Italien hergestellt.|Tyto boty se vyrábějí v Itálii.
+liefern|Wir liefern die Möbel nächste Woche.|Nábytek dodáme příští týden.
+umtauschen|Kann ich die Hose umtauschen?|Můžu ty kalhoty vyměnit?
+reklamieren|Ich möchte diesen Drucker reklamieren.|Chci reklamovat tuhle tiskárnu.
+überweisen|Bitte überweisen Sie den Betrag bis Freitag.|Převeďte prosím částku do pátku.
+abheben|Ich muss noch Geld abheben.|Ještě musím vybrat peníze.
+leisten|So ein teures Auto kann ich mir nicht leisten.|Tak drahé auto si nemůžu dovolit.
+beantragen|Ich habe einen neuen Pass beantragt.|Požádal jsem o nový pas.
+genehmigen|Mein Chef hat den Urlaub genehmigt.|Šéf mi schválil dovolenou.
+verlängern|Ich möchte meinen Vertrag verlängern.|Chci si prodloužit smlouvu.
+erlauben|Meine Eltern erlauben mir das nicht.|Rodiče mi to nedovolí.
+verbieten|Rauchen ist hier verboten.|Kouření je tady zakázané.
+zulassen|Das Gesetz lässt keine Ausnahmen zu.|Zákon nepřipouští žádné výjimky.
+benötigen|Für die Anmeldung benötigen Sie einen Ausweis.|K registraci potřebujete průkaz.
+besitzen|Er besitzt zwei Häuser.|Vlastní dva domy.
+enthalten|Dieses Getränk enthält viel Zucker.|Tenhle nápoj obsahuje hodně cukru.
+entstehen|Hier entsteht ein neues Wohngebiet.|Tady vzniká nová obytná čtvrť.
+passieren|Was ist passiert?|Co se stalo?
+geschehen|Das Unglück geschah in der Nacht.|Neštěstí se stalo v noci.
+vorkommen|Solche Fehler kommen leider manchmal vor.|Takové chyby se bohužel občas vyskytnou.
+klingen|Das klingt gut!|To zní dobře!
+riechen|Hier riecht es nach frischem Kaffee.|Tady voní čerstvá káva.
+fühlen|Ich fühle mich hier wohl.|Cítím se tady dobře.
+beobachten|Wir beobachten die Vögel im Garten.|Pozorujeme ptáky na zahradě.
+bemühen|Ich bemühe mich, pünktlich zu sein.|Snažím se být dochvilný.
+gelingen|Der Kuchen ist mir gut gelungen.|Koláč se mi povedl.
+scheitern|Das Projekt ist leider gescheitert.|Projekt bohužel ztroskotal.
+aufhören|Ich habe mit dem Rauchen aufgehört.|Přestal jsem kouřit.
+fortsetzen|Wir setzen das Gespräch morgen fort.|V rozhovoru budeme pokračovat zítra.
+dauern|Wie lange dauert der Flug?|Jak dlouho trvá let?
+verbringen|Wir verbringen den Sommer am Meer.|Léto trávíme u moře.
+sich lohnen|Der Ausflug hat sich wirklich gelohnt.|Ten výlet se opravdu vyplatil.
+ausreichend|Wir haben ausreichend Zeit.|Máme dostatek času.
+notwendig|Ist das wirklich notwendig?|Je to opravdu nutné?
+nötig|Das ist nicht nötig, danke.|To není potřeba, děkuji.
+selbstständig|Mein Sohn ist schon sehr selbstständig.|Můj syn je už velmi samostatný.
+zuverlässig|Sie ist eine sehr zuverlässige Kollegin.|Je to velmi spolehlivá kolegyně.
+ehrlich|Ehrlich gesagt, gefällt mir das nicht.|Upřímně řečeno, nelíbí se mi to.
+geduldig|Unsere Lehrerin ist sehr geduldig.|Naše učitelka je velmi trpělivá.
+neugierig|Ich bin neugierig, wie es weitergeht.|Jsem zvědavý, jak to bude pokračovat.
+eifersüchtig|Er ist eifersüchtig auf ihren Kollegen.|Žárlí na jejího kolegu.
+stolz|Wir sind stolz auf unsere Tochter.|Jsme hrdí na naši dceru.
+überrascht|Ich war überrascht, dich hier zu sehen.|Překvapilo mě, že tě tu vidím.
+enttäuscht|Sie war von dem Film enttäuscht.|Byla z toho filmu zklamaná.
+begeistert|Die Kinder waren von dem Zoo begeistert.|Děti byly ze zoo nadšené.
+verantwortlich|Wer ist für dieses Projekt verantwortlich?|Kdo je za tenhle projekt zodpovědný?
+erfolgreich|Das Unternehmen ist sehr erfolgreich.|Ten podnik je velmi úspěšný.
+gemütlich|Das Café ist klein und gemütlich.|Ta kavárna je malá a útulná.
+anstrengend|Die Wanderung war ziemlich anstrengend.|Ta túra byla dost namáhavá.
+spannend|Das Fußballspiel war bis zum Ende spannend.|Fotbalový zápas byl napínavý až do konce.
+wunderbar|Wir hatten einen wunderbaren Urlaub.|Měli jsme nádhernou dovolenou.
+schrecklich|Das Wetter war schrecklich.|Počasí bylo hrozné.
+fremd|Ich bin hier fremd.|Nejsem zdejší.
+öffentlich|Mit öffentlichen Verkehrsmitteln ist man schnell im Zentrum.|Městskou dopravou je člověk rychle v centru.
+privat|Das ist eine private Angelegenheit.|To je soukromá záležitost.
+persönlich|Ich möchte mit dem Chef persönlich sprechen.|Chci mluvit se šéfem osobně.
+international|Sie arbeitet in einer internationalen Firma.|Pracuje v mezinárodní firmě.
+ausländisch|An der Uni gibt es viele ausländische Studenten.|Na univerzitě je hodně zahraničních studentů.
+deutschsprachig|Österreich ist ein deutschsprachiges Land.|Rakousko je německy mluvící země.
+gültig|Ihr Pass ist nicht mehr gültig.|Váš pas už není platný.
+freiwillig|Die Teilnahme ist freiwillig.|Účast je dobrovolná.
+regelmäßig|Ich gehe regelmäßig zum Zahnarzt.|K zubaři chodím pravidelně.
+ständig|Das Telefon klingelt ständig.|Telefon neustále zvoní.
+aktuell|Hier finden Sie die aktuellen Nachrichten.|Tady najdete aktuální zprávy.
+ähnlich|Die beiden Schwestern sind sich sehr ähnlich.|Ty dvě sestry jsou si velmi podobné.
+verschieden|Die Menschen haben verschiedene Meinungen.|Lidé mají různé názory.
+gleichzeitig|Ich kann nicht zwei Dinge gleichzeitig machen.|Nemůžu dělat dvě věci současně.
+außerdem|Die Wohnung ist groß, außerdem ist sie billig.|Byt je velký, kromě toho je levný.
+ebenfalls|Danke, ebenfalls!|Děkuji, nápodobně!
+eigentlich|Eigentlich wollte ich heute zu Hause bleiben.|Vlastně jsem chtěl dnes zůstat doma.
+hoffentlich|Hoffentlich regnet es morgen nicht.|Snad zítra nebude pršet.
+wahrscheinlich|Er kommt wahrscheinlich später.|Pravděpodobně přijde později.
+bestimmt|Das schaffst du bestimmt!|To určitě zvládneš!
+sicherlich|Das ist sicherlich keine leichte Aufgabe.|To jistě není snadný úkol.
+plötzlich|Plötzlich ging das Licht aus.|Náhle zhaslo světlo.
+endlich|Endlich ist Wochenende!|Konečně je víkend!
+inzwischen|Inzwischen spreche ich gut Deutsch.|Mezitím jsem se naučil dobře německy.
+bisher|Bisher hat alles gut funktioniert.|Dosud všechno fungovalo dobře.
+sonst|Beeil dich, sonst verpassen wir den Bus.|Pospěš si, jinak nám ujede autobus.
+stattdessen|Es hat geregnet, stattdessen sind wir ins Museum gegangen.|Pršelo, a tak jsme místo toho šli do muzea.
+trotz|Trotz des Regens sind wir spazieren gegangen.|Navzdory dešti jsme se šli projít.
+wegen|Wegen des Streiks fahren heute keine Züge.|Kvůli stávce dnes nejezdí vlaky.
+während|Während des Essens soll man nicht telefonieren.|Během jídla by se nemělo telefonovat.
+statt|Statt Kaffee trinke ich lieber Tee.|Místo kávy piju radši čaj.
+innerhalb|Die Lieferung erfolgt innerhalb von drei Tagen.|Dodání proběhne do tří dnů.
+außerhalb|Wir wohnen außerhalb der Stadt.|Bydlíme mimo město.
+entlang|Wir sind den Fluss entlang gelaufen.|Šli jsme podél řeky.
+obwohl|Obwohl er krank war, ist er zur Arbeit gegangen.|Ačkoli byl nemocný, šel do práce.
+damit|Ich spreche langsam, damit du mich verstehst.|Mluvím pomalu, abys mi rozuměl.
+bevor|Bevor wir essen, waschen wir uns die Hände.|Než se najíme, umyjeme si ruce.
+nachdem|Nachdem er gegessen hatte, ging er schlafen.|Poté co se najedl, šel spát.
+seitdem|Seitdem er in Berlin wohnt, spricht er besser Deutsch.|Od té doby, co bydlí v Berlíně, mluví lépe německy.
+sobald|Ich rufe dich an, sobald ich zu Hause bin.|Zavolám ti, jakmile budu doma.
+falls|Falls du Hilfe brauchst, ruf mich an.|Kdybys potřeboval pomoc, zavolej mi.
+solange|Solange du Fieber hast, bleibst du im Bett.|Dokud máš horečku, zůstaneš v posteli.
+sowohl ... als auch|Sie spricht sowohl Englisch als auch Deutsch.|Mluví jak anglicky, tak i německy.
+weder ... noch|Er trinkt weder Kaffee noch Tee.|Nepije ani kávu, ani čaj.
+entweder ... oder|Wir fahren entweder mit dem Zug oder mit dem Auto.|Pojedeme buď vlakem, nebo autem.
+nicht nur ... sondern auch|Das Hotel ist nicht nur schön, sondern auch günstig.|Hotel je nejen hezký, ale i levný.
+je ... desto|Je mehr ich übe, desto besser spreche ich.|Čím víc cvičím, tím lépe mluvím.
+der Bereich|Sie arbeitet im Bereich Gesundheit.|Pracuje v oblasti zdravotnictví.
+das Projekt|Das Projekt muss bis Ende Mai fertig sein.|Projekt musí být hotový do konce května.
+die Sitzung|Die Sitzung wurde auf morgen verschoben.|Zasedání bylo přeloženo na zítřek.
+das Protokoll|Wer schreibt heute das Protokoll?|Kdo dnes píše zápis?
+der Bericht|Ich muss bis Freitag einen Bericht schreiben.|Do pátku musím napsat zprávu.
+die Präsentation|Die Präsentation dauert zwanzig Minuten.|Prezentace trvá dvacet minut.
+die Konferenz|Nächste Woche fahre ich zu einer Konferenz nach Wien.|Příští týden jedu na konferenci do Vídně.
+der Auftrag|Wir haben einen großen Auftrag bekommen.|Dostali jsme velkou zakázku.
+die Lieferung|Die Lieferung kommt morgen.|Dodávka přijde zítra.
+die Qualität|Die Qualität der Produkte ist sehr gut.|Kvalita výrobků je velmi dobrá.
+die Menge|Er hat eine große Menge Bücher.|Má velké množství knih.
+das Material|Aus welchem Material ist die Tasche?|Z jakého materiálu je ta taška?
+das Werkzeug|Das Werkzeug liegt im Keller.|Nářadí leží ve sklepě.
+die Maschine|Die Maschine ist kaputt.|Ten stroj je rozbitý.
+das Gerät|Wie funktioniert dieses Gerät?|Jak funguje tenhle přístroj?
+die Technik|Mein Bruder interessiert sich sehr für Technik.|Můj bratr se velmi zajímá o techniku.
+die Software|Wir müssen die Software aktualisieren.|Musíme aktualizovat software.
+die Datei|Ich schicke dir die Datei per E-Mail.|Pošlu ti ten soubor e-mailem.
+der Anhang|Im Anhang finden Sie meinen Lebenslauf.|V příloze najdete můj životopis.
+die Anmeldung|Die Anmeldung für den Kurs ist online möglich.|Přihlásit se do kurzu lze online.
+der Zugang|Ich habe keinen Zugang zum Internet.|Nemám přístup k internetu.
+die Verbindung|Die Verbindung ist sehr schlecht.|Spojení je velmi špatné.
+der Akku|Mein Akku ist fast leer.|Baterie je skoro vybitá.
+das Ladegerät|Hast du ein Ladegerät für mein Handy?|Máš nabíječku k mému mobilu?
+die Medien|Die Medien berichten viel über das Thema.|Média o tom tématu hodně informují.
+der Journalist|Der Journalist hat den Minister interviewt.|Novinář udělal rozhovor s ministrem.
+die Umfrage|Laut einer Umfrage lesen junge Leute weniger.|Podle ankety mladí lidé čtou méně.
+die Statistik|Die Statistik zeigt, dass immer mehr Menschen Rad fahren.|Statistika ukazuje, že stále víc lidí jezdí na kole.
+die Ansicht|Ich bin anderer Ansicht.|Jsem jiného názoru.
+der Standpunkt|Ich verstehe deinen Standpunkt.|Rozumím tvému stanovisku.
+der Eindruck|Ich habe den Eindruck, dass er müde ist.|Mám dojem, že je unavený.
+die Erinnerung|Ich habe schöne Erinnerungen an diese Zeit.|Mám na tu dobu krásné vzpomínky.
+das Gedächtnis|Ich habe ein schlechtes Gedächtnis für Namen.|Mám špatnou paměť na jména.
+die Fantasie|Kinder haben viel Fantasie.|Děti mají hodně fantazie.
+die Lösung|Wir müssen eine Lösung finden.|Musíme najít řešení.
+die Schwierigkeit|Am Anfang hatte ich Schwierigkeiten mit der Sprache.|Na začátku jsem měl potíže s jazykem.
+das Risiko|Das Risiko ist zu groß.|Riziko je příliš velké.
+die Chance|Das ist eine einmalige Chance.|To je jedinečná šance.
+der Zufall|Was für ein Zufall, dich hier zu treffen!|To je náhoda, že tě tu potkávám!
+die Absicht|Das war nicht meine Absicht.|To nebylo mým úmyslem.
+der Wunsch|Was ist dein größter Wunsch?|Jaké je tvoje největší přání?
+die Hoffnung|Wir haben die Hoffnung nicht aufgegeben.|Nevzdali jsme naději.
+die Kindheit|Ich hatte eine glückliche Kindheit.|Měl jsem šťastné dětství.
+die Erziehung|Die Erziehung der Kinder ist nicht leicht.|Výchova dětí není snadná.
+der Kindergarten|Meine Tochter geht in den Kindergarten.|Moje dcera chodí do školky.
+die Schwangerschaft|Während der Schwangerschaft trinkt sie keinen Alkohol.|Během těhotenství nepije alkohol.
+die Geburt|Herzlichen Glückwunsch zur Geburt eures Sohnes!|Srdečně blahopřejeme k narození vašeho syna!
+der Tod|Der Tod seines Vaters war ein Schock.|Smrt jeho otce byla šok.
+die Beerdigung|Die Beerdigung ist am Freitag.|Pohřeb je v pátek.
+der Verwandte|Zu Weihnachten besuchen wir unsere Verwandten.|Na Vánoce navštěvujeme příbuzné.
+die Nachbarschaft|In unserer Nachbarschaft wohnen viele Familien.|V našem sousedství bydlí hodně rodin.
+der Ehepartner|Bitte geben Sie auch den Namen Ihres Ehepartners an.|Uveďte prosím i jméno svého manželského partnera.
+die Scheidung|Nach der Scheidung ist er umgezogen.|Po rozvodu se odstěhoval.
+das Haustier|Habt ihr ein Haustier?|Máte nějaké domácí zvíře?
+die Ernte|Die Ernte war dieses Jahr sehr gut.|Úroda byla letos velmi dobrá.
+die Pflanze|Diese Pflanze braucht viel Licht.|Tahle rostlina potřebuje hodně světla.
+das Klima|Das Klima hier ist mild.|Zdejší klima je mírné.
+die Hitze|Bei dieser Hitze kann ich nicht schlafen.|V tomhle horku nemůžu spát.
+die Kälte|Die Kälte macht mir nichts aus.|Zima mi nevadí.
+der Sturm|Der Sturm hat viele Bäume umgeworfen.|Bouře vyvrátila hodně stromů.
+die Wettervorhersage|Laut Wettervorhersage wird es morgen sonnig.|Podle předpovědi počasí bude zítra slunečno.
+die Jahreszeit|Der Herbst ist meine liebste Jahreszeit.|Podzim je moje nejoblíbenější roční období.
+der Grad|Heute sind es dreißig Grad.|Dnes je třicet stupňů.
+die Sorte|Welche Sorte Brot möchten Sie?|Jaký druh chleba si přejete?
+die Marke|Welche Marke ist dein Handy?|Jaké značky je tvůj mobil?
+die Garantie|Auf das Gerät gibt es zwei Jahre Garantie.|Na přístroj je dvouletá záruka.
+die Reklamation|Die Reklamation wurde akzeptiert.|Reklamace byla uznána.
+der Umtausch|Ein Umtausch ist nur mit Kassenbon möglich.|Výměna je možná jen s účtenkou.
+die Bestellung|Ihre Bestellung ist auf dem Weg.|Vaše objednávka je na cestě.
+die Lieferadresse|Bitte geben Sie Ihre Lieferadresse an.|Uveďte prosím doručovací adresu.
+die Zahlung|Die Zahlung ist bei uns eingegangen.|Platba k nám dorazila.
+der Betrag|Der Betrag wird von Ihrem Konto abgebucht.|Částka bude stržena z vašeho účtu.
+die Summe|Die Summe ist höher als erwartet.|Ta suma je vyšší, než se čekalo.
+das Vermögen|Er hat sein ganzes Vermögen verloren.|Přišel o celý svůj majetek.
+der Gewinn|Die Firma hat dieses Jahr einen hohen Gewinn gemacht.|Firma letos dosáhla vysokého zisku.
+der Verlust|Der Verlust war sehr hoch.|Ztráta byla velmi vysoká.
+die Mahlzeit|Das Frühstück ist die wichtigste Mahlzeit des Tages.|Snídaně je nejdůležitější jídlo dne.
+die Zutat|Für dieses Rezept brauchst du nur fünf Zutaten.|Na tenhle recept potřebuješ jen pět přísad.
+der Geschmack|Über Geschmack kann man nicht streiten.|O chuti se nedá hádat.
+das Gewürz|Welche Gewürze kommen in die Suppe?|Jaké koření patří do polévky?
+die Portion|Die Portionen in diesem Restaurant sind sehr groß.|Porce v této restauraci jsou velmi velké.
+vegetarisch|Haben Sie auch vegetarische Gerichte?|Máte i vegetariánská jídla?
+scharf|Das Essen ist mir zu scharf.|To jídlo je na mě moc pálivé.
+sauer|Die Milch ist sauer geworden.|Mléko zkyslo.
+bitter|Der Kaffee schmeckt bitter.|Ta káva je hořká.
+salzig|Die Suppe ist zu salzig.|Polévka je moc slaná.
+roh|Kann man diesen Fisch roh essen?|Dá se ta ryba jíst syrová?
+gekocht|Ich esse lieber gekochtes Gemüse.|Radši jím vařenou zeleninu.
+satt|Danke, ich bin satt.|Děkuji, už mám dost.
+hungrig|Nach dem Sport bin ich immer hungrig.|Po sportu mám vždycky hlad.
+durstig|Die Kinder sind durstig.|Děti mají žízeň.
+übrig|Ist noch etwas Kuchen übrig?|Zbyl ještě nějaký koláč?
+fehlen|In der Klasse fehlen heute drei Schüler.|Ve třídě dnes chybějí tři žáci.
+reichen|Reicht das Geld für die Reise?|Stačí ty peníze na cestu?
+merken|Ich kann mir die Namen nicht merken.|Nemůžu si zapamatovat ta jména.
+lösen|Wir haben das Problem gelöst.|Vyřešili jsme ten problém.
+messen|Der Arzt misst meinen Blutdruck.|Lékař mi měří krevní tlak.
+wiegen|Das Paket wiegt fünf Kilo.|Ten balík váží pět kilo.
+zählen|Das Kind kann schon bis hundert zählen.|Dítě už umí počítat do sta.
+rechnen|Wir rechnen mit zwanzig Gästen.|Počítáme s dvaceti hosty.
+steigen|Die Preise steigen ständig.|Ceny neustále stoupají.
+sinken|Die Temperatur ist unter null gesunken.|Teplota klesla pod nulu.
+springen|Der Hund springt über den Zaun.|Pes skáče přes plot.
+rennen|Er rannte zum Bus.|Utíkal na autobus.
+ziehen|Bitte die Tür ziehen, nicht drücken.|Dveře prosím táhněte, netlačte.
+drücken|Drücken Sie den grünen Knopf.|Zmáčkněte zelené tlačítko.
+werfen|Wirf den Ball zu mir!|Hoď mi míč!
+fangen|Der Torwart hat den Ball gefangen.|Brankář chytil míč.
+heben|Ich kann den Koffer nicht heben.|Nemůžu zvednout ten kufr.
+schieben|Wir mussten das Auto schieben.|Museli jsme auto tlačit.
+drehen|Dreh den Schlüssel nach links.|Otoč klíčem doleva.
+folgen|Bitte folgen Sie mir.|Pojďte prosím za mnou.
+begleiten|Ich begleite dich zum Bahnhof.|Doprovodím tě na nádraží.
+verlassen|Er hat das Haus um sieben Uhr verlassen.|Odešel z domu v sedm hodin.
+betreten|Betreten verboten!|Vstup zakázán!
+sich bewegen|Du solltest dich mehr bewegen.|Měl by ses víc hýbat.
+atmen|Atmen Sie bitte tief ein.|Zhluboka se nadechněte, prosím.
+schwitzen|Bei dieser Hitze schwitzt man schnell.|V tomhle horku se člověk rychle zpotí.
+frieren|Ich friere, mach bitte das Fenster zu.|Je mi zima, zavři prosím okno.
+der Bürgermeister|Der Bürgermeister hat das neue Schwimmbad eröffnet.|Starosta otevřel nové koupaliště.
+die Stadtverwaltung|Die Stadtverwaltung ist am Freitag nur vormittags geöffnet.|Městský úřad má v pátek otevřeno jen dopoledne.
+die Gemeinde|Unsere Gemeinde hat nur 800 Einwohner.|Naše obec má jen 800 obyvatel.
+die Demokratie|In einer Demokratie wählen die Bürger ihre Regierung.|V demokracii si občané volí vládu.
+die Partei|Welche Partei hat die Wahl gewonnen?|Která strana vyhrála volby?
+das Recht|Jeder hat das Recht auf Bildung.|Každý má právo na vzdělání.
+die Pflicht|Es ist meine Pflicht, dir zu helfen.|Je mou povinností ti pomoct.
+die Freiheit|Die Freiheit ist ein wichtiger Wert.|Svoboda je důležitá hodnota.
+der Frieden|Alle Menschen wünschen sich Frieden.|Všichni lidé si přejí mír.
+der Krieg|Mein Großvater hat den Krieg erlebt.|Můj dědeček zažil válku.
+die Armut|Die Armut ist in vielen Ländern ein großes Problem.|Chudoba je v mnoha zemích velký problém.
+der Reichtum|Reichtum macht nicht immer glücklich.|Bohatství nedělá vždy šťastným.
+die Integration|Die Sprache ist wichtig für die Integration.|Jazyk je pro integraci důležitý.
+der Ausländer|In der Stadt leben viele Ausländer.|Ve městě žije hodně cizinců.
+die Heimat|Tschechien ist meine Heimat.|Česko je můj domov.
+die Staatsangehörigkeit|Welche Staatsangehörigkeit haben Sie?|Jakou máte státní příslušnost?
+der Wohnsitz|Mein Wohnsitz ist in Brünn.|Moje bydliště je v Brně.
+die Aufenthaltserlaubnis|Er hat eine Aufenthaltserlaubnis für zwei Jahre.|Má povolení k pobytu na dva roky.
+das Verkehrsmittel|Das Fahrrad ist mein liebstes Verkehrsmittel.|Kolo je můj nejoblíbenější dopravní prostředek.
+der Fahrgast|Die Fahrgäste müssen hier aussteigen.|Cestující musí tady vystoupit.
+die Strafe|Ohne Ticket muss man eine Strafe zahlen.|Bez jízdenky se platí pokuta.
+die Geschwindigkeit|Die Geschwindigkeit in der Stadt ist auf 50 begrenzt.|Rychlost ve městě je omezena na 50.
+die Entfernung|Die Entfernung zwischen Prag und Berlin beträgt 350 Kilometer.|Vzdálenost mezi Prahou a Berlínem je 350 kilometrů.
+die Strecke|Die Strecke ist wegen Bauarbeiten gesperrt.|Trasa je kvůli stavebním pracím uzavřená.
+der Umweg|Wir mussten einen Umweg fahren.|Museli jsme jet objížďkou.
+die Baustelle|Vor unserem Haus ist eine Baustelle.|Před naším domem je staveniště.
+der Sitzplatz|Im Zug gab es keinen freien Sitzplatz.|Ve vlaku nebylo žádné volné místo k sezení.
+der Schalter|Fahrkarten gibt es am Schalter.|Jízdenky jsou k dostání u přepážky.
+die Warteschlange|Vor dem Museum war eine lange Warteschlange.|Před muzeem byla dlouhá fronta.
+die Öffnungszeiten|Wie sind die Öffnungszeiten der Bibliothek?|Jaká je otevírací doba knihovny?
+der Zeitraum|In diesem Zeitraum bin ich im Urlaub.|V tomto období jsem na dovolené.
+die Dauer|Die Dauer des Kurses beträgt sechs Monate.|Kurz trvá šest měsíců.
+der Zeitpunkt|Jetzt ist nicht der richtige Zeitpunkt.|Teď není ta správná chvíle.
+die Fitness|Für meine Fitness gehe ich dreimal pro Woche laufen.|Kvůli kondici chodím třikrát týdně běhat.
+der Patient|Der Patient muss noch eine Woche im Krankenhaus bleiben.|Pacient musí zůstat v nemocnici ještě týden.
+die Pflege|Die Pflege der alten Mutter kostet viel Zeit.|Péče o starou matku stojí hodně času.
+das Pflaster|Hast du ein Pflaster für mich?|Máš pro mě náplast?
+die Spritze|Die Ärztin gibt dem Kind eine Spritze.|Lékařka dává dítěti injekci.
+der Rat|Danke für deinen guten Rat.|Díky za dobrou radu.
+der Hinweis|Danke für den Hinweis!|Díky za upozornění!
+die Warnung|Die Polizei hat eine Warnung vor dem Sturm herausgegeben.|Policie vydala varování před bouří.
+der Besuch|Am Wochenende bekommen wir Besuch.|O víkendu k nám přijede návštěva.
+die Gastfreundschaft|Vielen Dank für eure Gastfreundschaft!|Moc děkujeme za vaši pohostinnost!
+das Gefühl|Ich habe ein gutes Gefühl.|Mám dobrý pocit.
+die Stimmung|Die Stimmung auf der Party war super.|Nálada na večírku byla skvělá.
+die Laune|Heute hat der Chef gute Laune.|Šéf má dnes dobrou náladu.
+der Humor|Er hat einen tollen Humor.|Má skvělý smysl pro humor.
+die Höflichkeit|Höflichkeit kostet nichts.|Zdvořilost nic nestojí.
+die Kritik|Er kann keine Kritik vertragen.|Nesnese kritiku.
+das Lob|Ein Lob motiviert die Kinder.|Pochvala děti motivuje.
+der Witz|Kennst du einen guten Witz?|Znáš nějaký dobrý vtip?
+das Märchen|Die Oma liest den Kindern ein Märchen vor.|Babička čte dětem pohádku.
+die Kunst|Sie interessiert sich für moderne Kunst.|Zajímá se o moderní umění.
+der Künstler|Der Künstler stellt seine Bilder in Prag aus.|Umělec vystavuje své obrazy v Praze.
+das Gedicht|Die Kinder lernen ein Gedicht auswendig.|Děti se učí báseň nazpaměť.
+die Bühne|Der Sänger kommt auf die Bühne.|Zpěvák přichází na jeviště.
+das Publikum|Das Publikum hat lange applaudiert.|Publikum dlouho tleskalo.
+der Schauspieler|Er ist ein bekannter Schauspieler.|Je to známý herec.
+die Oper|Wir gehen heute Abend in die Oper.|Dnes večer jdeme do opery.
+das Orchester|Das Orchester spielt Werke von Dvořák.|Orchestr hraje Dvořákova díla.
+das Instrument|Spielst du ein Instrument?|Hraješ na nějaký nástroj?
+das Abenteuer|Die Reise war ein echtes Abenteuer.|Ta cesta byla opravdové dobrodružství.
+die Freizeitaktivität|Wandern ist eine beliebte Freizeitaktivität.|Turistika je oblíbená volnočasová aktivita.
+die Vorsicht|Vorsicht, Stufe!|Pozor, schod!
+vergleichbar|Die Preise sind mit denen in Tschechien vergleichbar.|Ceny jsou srovnatelné s cenami v Česku.

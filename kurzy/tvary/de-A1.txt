@@ -1,0 +1,382 @@
+ihr / ihre||Ihr / Ihre (velké I) = Váš / Vaše (vykání)
+was||něco (hovorově: was = etwas)
+wo||kdepak
+ja||jo (hovorově)
+danke||díky
+hallo||haló, nazdar
+guten Morgen||dobré jitro
+Entschuldigung||promiň, omluva
+oder||anebo
+aber||avšak
+denn||neboť
+auch||též
+sehr||velice, moc
+viel|mehr · am meisten|mnohem (viel besser)
+gern|lieber · am liebsten|
+nur||jenom
+immer||vždycky, stále
+oft|öfter · am öftesten|
+jetzt||nyní
+gleich||stejný (das gleiche Auto)
+bald|eher · am ehesten|brzo
+schon||již
+später||pozdější
+früh|früher · am frühesten|raný, časně
+spät|später · am spätesten|pozdní
+hier||zde, tu
+da||protože (spojka da), tu
+links||nalevo
+rechts||napravo
+geradeaus||přímo
+in||ve, dovnitř
+aus||ze, ven
+nach||podle (nach dem Essen = po jídle; meiner Meinung nach = podle mě)
+von||ode
+zu||příliš (zu teuer)
+für||za (danke für …)
+ohne||beze
+vor||před (časem): vor zwei Jahren = před dvěma lety
+eins||jeden
+zwei||dvě
+der Tag|Pl. die Tage|
+die Woche|Pl. die Wochen|
+der Monat|Pl. die Monate|
+das Jahr|Pl. die Jahre|
+die Stunde|Pl. die Stunden|vyučovací hodina
+die Minute|Pl. die Minuten|
+die Uhr|Pl. die Uhren|hodina (um drei Uhr = ve tři hodiny)
+die Zeit|Pl. die Zeiten|doba
+der Morgen|Pl. die Morgen|jitro; morgen (malé m) = zítra
+der Vormittag|Pl. die Vormittage|
+der Mittag|Pl. die Mittage|
+der Nachmittag|Pl. die Nachmittage|
+der Abend|Pl. die Abende|
+die Nacht|Pl. die Nächte|
+das Wochenende|Pl. die Wochenenden|
+der Montag|Pl. die Montage|
+der Dienstag|Pl. die Dienstage|úterek
+der Mittwoch|Pl. die Mittwoche|
+der Donnerstag|Pl. die Donnerstage|
+der Freitag|Pl. die Freitage|
+der Samstag|Pl. die Samstage|
+der Sonntag|Pl. die Sonntage|
+der Januar|Pl. die Januare|
+der Sommer|Pl. die Sommer|
+der Winter|Pl. die Winter|
+der Frühling|Pl. die Frühlinge|
+der Herbst|Pl. die Herbste|
+der Geburtstag|Pl. die Geburtstage|
+das Kind|Pl. die Kinder|
+die Kinder|j. č. das Kind|
+die Eltern|jen množné číslo|
+die Mutter|Pl. die Mütter|máma, maminka
+der Vater|Pl. die Väter|táta
+der Sohn|Pl. die Söhne|
+die Tochter|Pl. die Töchter|
+die Familie|Pl. die Familien|
+die Oma|Pl. die Omas|
+der Opa|Pl. die Opas|
+der Freund|Pl. die Freunde|kluk, partner (mein Freund)
+die Freundin|Pl. die Freundinnen|holka, partnerka (meine Freundin)
+der Mensch|Pl. die Menschen|
+die Leute|jen množné číslo|
+der Herr|Pl. die Herren|pan (Herr Müller)
+das Baby|Pl. die Babys|nemluvně, kojenec
+der Junge|Pl. die Jungen|kluk, hoch
+das Mädchen|Pl. die Mädchen|děvče, holka
+der Name|Pl. die Namen|název
+der Vorname|Pl. die Vornamen|
+die Adresse|Pl. die Adressen|
+die Telefonnummer|Pl. die Telefonnummern|
+das Alter|jen j. č.|stáří
+das Land|Pl. die Länder|pevnina, půda
+die Sprache|Pl. die Sprachen|
+das Zimmer|Pl. die Zimmer|místnost
+die Küche|Pl. die Küchen|kuchyně (jídlo: die italienische Küche)
+das Bad|Pl. die Bäder|koupel, lázně
+das Schlafzimmer|Pl. die Schlafzimmer|
+der Tisch|Pl. die Tische|
+der Stuhl|Pl. die Stühle|
+das Bett|Pl. die Betten|lůžko
+das Sofa|Pl. die Sofas|
+der Schrank|Pl. die Schränke|
+die Tür|Pl. die Türen|
+das Fenster|Pl. die Fenster|
+die Lampe|Pl. die Lampen|
+der Schlüssel|Pl. die Schlüssel|
+der Garten|Pl. die Gärten|
+der Balkon|Pl. die Balkone / Balkons|
+die Straße|Pl. die Straßen|silnice
+der Platz|Pl. die Plätze|prostor, umístění
+das Dorf|Pl. die Dörfer|ves
+die Schule|Pl. die Schulen|
+der Supermarkt|Pl. die Supermärkte|
+das Geschäft|Pl. die Geschäfte|obchod (byznys)
+der Laden|Pl. die Läden|krám, prodejna
+die Bäckerei|Pl. die Bäckereien|pekařství
+die Bank|Pl. die Banken (banky) / die Bänke (lavice)|
+die Post|jen j. č.|
+die Apotheke|Pl. die Apotheken|
+das Krankenhaus|Pl. die Krankenhäuser|
+der Arzt|Pl. die Ärzte|doktor
+das Restaurant|Pl. die Restaurants|
+das Café|Pl. die Cafés|
+das Hotel|Pl. die Hotels|
+der Park|Pl. die Parks|
+das Kino|Pl. die Kinos|
+der Bahnhof|Pl. die Bahnhöfe|
+der Bus|Pl. die Busse|
+die Bahn|Pl. die Bahnen|železnice
+die U-Bahn|Pl. die U-Bahnen|
+die Straßenbahn|Pl. die Straßenbahnen|
+das Auto|Pl. die Autos|
+das Fahrrad|Pl. die Fahrräder|
+das Taxi|Pl. die Taxis|taxík
+die Haltestelle|Pl. die Haltestellen|
+das Ticket|Pl. die Tickets|vstupenka
+die Milch|jen j. č.|
+der Saft|Pl. die Säfte|
+das Bier|Pl. die Biere|
+der Wein|Pl. die Weine|vinná réva
+das Essen|jen j. č.|jedení
+das Frühstück|Pl. die Frühstücke|
+das Mittagessen|Pl. die Mittagessen|
+das Abendessen|Pl. die Abendessen|
+der Apfel|Pl. die Äpfel|
+die Banane|Pl. die Bananen|
+das Obst|jen j. č.|
+das Gemüse|jen j. č.|
+die Kartoffel|Pl. die Kartoffeln|brambor
+die Tomate|Pl. die Tomaten|
+der Salat|Pl. die Salate|hlávkový salát
+das Fleisch|jen j. č.|
+der Fisch|Pl. die Fische|
+das Ei|Pl. die Eier|vajíčko
+der Käse|jen j. č.|
+die Butter|jen j. č.|
+die Wurst|Pl. die Würste|párek, vuřt
+der Reis|jen j. č.|
+die Nudeln|j. č. die Nudel|
+die Suppe|Pl. die Suppen|
+der Kuchen|Pl. die Kuchen|
+die Schokolade|Pl. die Schokoladen|
+das Brötchen|Pl. die Brötchen|
+der Zucker|jen j. č.|
+das Salz|jen j. č.|
+die Pizza|Pl. die Pizzas / Pizzen|
+das Glas|Pl. die Gläser|sklo
+die Tasse|Pl. die Tassen|
+die Flasche|Pl. die Flaschen|
+der Teller|Pl. die Teller|
+die Arbeit|Pl. die Arbeiten|zaměstnání
+der Beruf|Pl. die Berufe|profese
+das Büro|Pl. die Büros|
+die Firma|Pl. die Firmen|
+der Kollege|Pl. die Kollegen|
+die Kollegin|Pl. die Kolleginnen|
+der Chef|Pl. die Chefs|
+der Lehrer|Pl. die Lehrer|
+die Lehrerin|Pl. die Lehrerinnen|
+der Student|Pl. die Studenten|
+die Studentin|Pl. die Studentinnen|
+der Schüler|Pl. die Schüler|
+der Kurs|Pl. die Kurse|
+die Klasse|Pl. die Klassen|
+das Buch|Pl. die Bücher|
+das Heft|Pl. die Hefte|číslo časopisu
+der Kuli|Pl. die Kulis|
+das Papier|Pl. die Papiere|doklady (Pl. die Papiere)
+das Wort|Pl. die Wörter (slova) / die Worte (výroky)|
+der Satz|Pl. die Sätze|sada (v tenise)
+die Frage|Pl. die Fragen|
+die Antwort|Pl. die Antworten|
+die Hausaufgabe|Pl. die Hausaufgaben|
+das Geld|jen j. č.|
+der Euro|Pl. die Euro(s)|
+der Preis|Pl. die Preise|cena (ocenění), odměna
+die Kasse|Pl. die Kassen|
+die Tasche|Pl. die Taschen|kapsa, kabelka
+die Kleidung|jen j. č.|oděv
+die Hose|Pl. die Hosen|
+das Hemd|Pl. die Hemden|
+das T-Shirt|Pl. die T-Shirts|
+das Kleid|Pl. die Kleider|Pl. die Kleider = oblečení
+die Jacke|Pl. die Jacken|
+der Mantel|Pl. die Mäntel|plášť
+der Schuh|Pl. die Schuhe|
+die Schuhe|j. č. der Schuh|
+der Rock|Pl. die Röcke|rock (hudba)
+die Mütze|Pl. die Mützen|
+das Handy|Pl. die Handys|
+der Computer|Pl. die Computer|
+das Telefon|Pl. die Telefone|
+die E-Mail|Pl. die E-Mails|
+das Internet|jen j. č.|
+der Fernseher|Pl. die Fernseher|
+das Foto|Pl. die Fotos|
+der Brief|Pl. die Briefe|
+die Nachricht|Pl. die Nachrichten|Pl. die Nachrichten = zprávy (v televizi)
+die Zeitung|Pl. die Zeitungen|
+der Körper|Pl. die Körper|těleso
+der Kopf|Pl. die Köpfe|
+das Auge|Pl. die Augen|
+das Ohr|Pl. die Ohren|
+die Nase|Pl. die Nasen|
+der Mund|Pl. die Münder|pusa
+der Zahn|Pl. die Zähne|
+die Hand|Pl. die Hände|
+der Arm|Pl. die Arme|
+das Bein|Pl. die Beine|
+der Fuß|Pl. die Füße|zu Fuß = pěšky
+der Bauch|Pl. die Bäuche|
+der Rücken|Pl. die Rücken|hřbet
+das Haar|Pl. die Haare|
+die Haare|j. č. das Haar|
+das Fieber|jen j. č.|
+die Tablette|Pl. die Tabletten|pilulka
+das Wetter|jen j. č.|
+die Sonne|Pl. die Sonnen|
+der Regen|jen j. č.|
+der Schnee|jen j. č.|
+der Wind|Pl. die Winde|
+der Himmel|Pl. die Himmel|obloha
+der Baum|Pl. die Bäume|
+die Blume|Pl. die Blumen|květ
+der Hund|Pl. die Hunde|
+die Katze|Pl. die Katzen|
+das Tier|Pl. die Tiere|živočich
+der Vogel|Pl. die Vögel|
+das Pferd|Pl. die Pferde|
+die Farbe|Pl. die Farben|
+rot|röter · am rötesten|rudý, zrzavý
+alt|älter · am ältesten|
+jung|jünger · am jüngsten|
+schön|schöner · am schönsten|
+lang|länger · am längsten|
+kurz|kürzer · am kürzesten|
+billig|billiger · am billigsten|laciný
+teuer|teurer · am teuersten|
+schlecht|schlechter · am schlechtesten|zlý
+falsch||falešný
+heiß|heißer · am heißesten|
+leicht|leichter · am leichtesten|
+schwer|schwerer · am schwersten|
+laut||hlučný; laut (+ Gen./Dat.) = podle
+krank|kränker · am kränksten|chorý
+gesund|gesünder · am gesündesten|
+süß||líbezný
+frei||svobodný; zdarma
+freundlich||vlídný
+wichtig||závažný
+fertig||připravený
+nah|näher · am nächsten|
+weit|weiter · am weitesten|široký
+werden|wird · wurde · ist geworden|bude (pomocné sloveso budoucího času)
+machen|macht · machte · hat gemacht|udělat
+gehen|geht · ging · ist gegangen|chodit; Wie geht's? = Jak se máš?
+kommen|kommt · kam · ist gekommen|přicházet, přijíždět
+fahren|fährt · fuhr · ist gefahren|jezdit, řídit
+laufen|läuft · lief · ist gelaufen|běhat
+fliegen|fliegt · flog · ist geflogen|létat
+essen|isst · aß · hat gegessen|
+kochen|kocht · kochte · hat gekocht|uvařit
+bestellen|bestellt · bestellte · hat bestellt|
+bezahlen|bezahlt · bezahlte · hat bezahlt|platit
+kosten|kostet · kostete · hat gekostet|ochutnat
+nehmen|nimmt · nahm · hat genommen|brát
+geben|gibt · gab · hat gegeben|dávat; es gibt = je, existuje
+bringen|bringt · brachte · hat gebracht|přinášet, přivést
+brauchen|braucht · brauchte · hat gebraucht|
+finden|findet · fand · hat gefunden|nacházet; myslet si (Ich finde …)
+sehen|sieht · sah · hat gesehen|uvidět
+hören|hört · hörte · hat gehört|poslouchat
+lesen|liest · las · hat gelesen|přečíst
+schreiben|schreibt · schrieb · hat geschrieben|napsat
+fragen|fragt · fragte · hat gefragt|ptát se
+antworten|antwortet · antwortete · hat geantwortet|odpovídat
+sagen|sagt · sagte · hat gesagt|říkat
+heißen|heißt · hieß · hat geheißen|znamenat (das heißt = to znamená)
+verstehen|versteht · verstand · hat verstanden|chápat, pochopit
+wissen|weiß · wusste · hat gewusst|
+kennen|kennt · kannte · hat gekannt|
+glauben|glaubt · glaubte · hat geglaubt|
+denken|denkt · dachte · hat gedacht|
+möchten|möchte · mochte · hat gemocht|
+mögen|mag · mochte · hat gemocht|
+können|kann · konnte · hat gekonnt|
+müssen|muss · musste · hat gemusst|
+wollen|will · wollte · hat gewollt|
+dürfen|darf · durfte · hat gedurft|
+sollen|soll · sollte · hat gesollt|
+spielen|spielt · spielte · hat gespielt|
+schlafen|schläft · schlief · hat geschlafen|
+aufstehen|steht auf · stand auf · ist aufgestanden|vstát
+duschen|duscht · duschte · hat geduscht|
+helfen|hilft · half · hat geholfen|pomáhat
+öffnen|öffnet · öffnete · hat geöffnet|otevírat
+schließen|schließt · schloss · hat geschlossen|zavírat, končit
+warten|wartet · wartete · hat gewartet|počkat
+bleiben|bleibt · blieb · ist geblieben|zůstávat
+liegen|liegt · lag · hat gelegen|
+stehen|steht · stand · hat gestanden|slušet (Das steht dir.)
+sitzen|sitzt · saß · hat gesessen|
+leben|lebt · lebte · hat gelebt|
+lieben|liebt · liebte · hat geliebt|
+besuchen|besucht · besuchte · hat besucht|navštěvovat
+zeigen|zeigt · zeigte · hat gezeigt|ukazovat
+anrufen|ruft an · rief an · hat angerufen|telefonovat
+studieren|studiert · studierte · hat studiert|
+üben|übt · übte · hat geübt|
+wiederholen|wiederholt · wiederholte · hat wiederholt|zopakovat
+beginnen|beginnt · begann · hat begonnen|začínat
+anfangen|fängt an · fing an · hat angefangen|začínat
+enden|endet · endete · hat geendet|končit
+reisen|reist · reiste · ist gereist|
+tanzen|tanzt · tanzte · hat getanzt|tancovat
+singen|singt · sang · hat gesungen|
+schwimmen|schwimmt · schwamm · ist geschwommen|
+malen|malt · malte · hat gemalt|namalovat
+fotografieren|fotografiert · fotografierte · hat fotografiert|fotografovat
+einkaufen|kauft ein · kaufte ein · hat eingekauft|nakoupit
+verkaufen|verkauft · verkaufte · hat verkauft|prodávat
+mieten|mietet · mietete · hat gemietet|najmout si
+putzen|putzt · putzte · hat geputzt|
+waschen|wäscht · wusch · hat gewaschen|
+tragen|trägt · trug · hat getragen|nést
+anziehen|zieht an · zog an · hat angezogen|oblékat (si)
+mitkommen|kommt mit · kam mit · ist mitgekommen|
+fernsehen|sieht fern · sah fern · hat ferngesehen|
+treffen|trifft · traf · hat getroffen|setkat se, trefit
+zahlen|zahlt · zahlte · hat gezahlt|
+holen|holt · holte · hat geholt|
+legen|legt · legte · hat gelegt|pokládat
+stellen|stellt · stellte · hat gestellt|klást (eine Frage stellen)
+setzen|setzt · setzte · hat gesetzt|sich setzen = sednout si
+fallen|fällt · fiel · ist gefallen|klesat
+gewinnen|gewinnt · gewann · hat gewonnen|zvítězit, získat
+verlieren|verliert · verlor · hat verloren|ztrácet, prohrávat
+vergessen|vergisst · vergaß · hat vergessen|zapomínat
+erklären|erklärt · erklärte · hat erklärt|prohlásit
+erzählen|erzählt · erzählte · hat erzählt|povídat
+die Musik|jen j. č.|muzika
+der Film|Pl. die Filme|
+das Spiel|Pl. die Spiele|zápas
+der Sport|jen j. č.|
+der Fußball|Pl. die Fußbälle|fotbalový míč
+das Hobby|Pl. die Hobbys|
+der Urlaub|Pl. die Urlaube|
+die Reise|Pl. die Reisen|cestování
+der Koffer|Pl. die Koffer|
+der Pass|Pl. die Pässe|průsmyk
+das Meer|Pl. die Meere|
+der See|Pl. die Seen|die See = moře
+der Berg|Pl. die Berge|
+der Fluss|Pl. die Flüsse|tok
+der Weg|Pl. die Wege|
+die Ecke|Pl. die Ecken|kout
+die Mitte|jen j. č.|polovina (Mitte Mai = v polovině května)
+der Termin|Pl. die Termine|
+das Ende|Pl. die Enden|
+der Anfang|Pl. die Anfänge|počátek
+die Hilfe|Pl. die Hilfen|nápověda
+das Problem|Pl. die Probleme|

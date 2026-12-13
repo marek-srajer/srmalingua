@@ -1,0 +1,500 @@
+das Anliegen|Ich habe ein persönliches Anliegen an Sie.|Mám na vás osobní prosbu.
+die Andeutung|Er machte nur eine vage Andeutung über seine Pläne.|O svých plánech udělal jen nejasný náznak.
+die Anspielung|Die Anspielung auf seinen Fehler war nicht zu überhören.|Narážka na jeho chybu se nedala přeslechnout.
+die Äußerung|Seine Äußerung im Interview sorgte für Aufregung.|Jeho výrok v rozhovoru vyvolal rozruch.
+die Ausrede|Das ist doch nur eine billige Ausrede.|To je přece jen laciná výmluva.
+die Beanstandung|Bei der Kontrolle gab es keine Beanstandungen.|Při kontrole nebyly žádné výtky.
+die Bemerkung|Erlauben Sie mir eine kurze Bemerkung.|Dovolte mi krátkou poznámku.
+die Darstellung|Die Darstellung der Ereignisse ist sehr einseitig.|Podání událostí je velmi jednostranné.
+die Ermahnung|Nach der dritten Ermahnung verließ er den Raum.|Po třetím napomenutí opustil místnost.
+die Floskel|Seine Rede bestand nur aus leeren Floskeln.|Jeho projev se skládal jen z prázdných frází.
+das Gerücht|Im Büro kursiert ein seltsames Gerücht.|V kanceláři koluje podivná fáma.
+die Kernaussage|Die Kernaussage des Textes lässt sich in einem Satz zusammenfassen.|Hlavní sdělení textu se dá shrnout jednou větou.
+die Rechtfertigung|Für diese Entscheidung gibt es keine Rechtfertigung.|Pro toto rozhodnutí neexistuje ospravedlnění.
+die Redewendung|Diese Redewendung kann man nicht wörtlich übersetzen.|Toto rčení se nedá přeložit doslova.
+der Sachverhalt|Bitte schildern Sie mir zunächst den Sachverhalt.|Popište mi prosím nejdřív, o co přesně jde.
+die Schilderung|Ihre Schilderung des Unfalls war sehr genau.|Její popis nehody byl velmi přesný.
+die Unterstellung|Das ist eine böswillige Unterstellung!|To je zlomyslné podsouvání!
+der Vorwurf|Sie machte ihm schwere Vorwürfe.|Vyčítala mu toho hodně.
+die Zusage|Wir warten noch auf die Zusage der Firma.|Ještě čekáme na příslib od firmy.
+die Absage|Leider habe ich eine Absage bekommen.|Bohužel jsem dostal(a) zamítavou odpověď.
+das Zugeständnis|Beide Seiten mussten Zugeständnisse machen.|Obě strany musely udělat ústupky.
+die Abweichung|Die Abweichung vom Plan ist minimal.|Odchylka od plánu je minimální.
+die Annäherung|Zwischen den beiden Ländern gibt es eine vorsichtige Annäherung.|Mezi oběma zeměmi dochází k opatrnému sbližování.
+die Auswertung|Die Auswertung der Daten dauert noch zwei Wochen.|Vyhodnocení dat potrvá ještě dva týdny.
+der Befund|Der ärztliche Befund war zum Glück negativ.|Lékařský nález byl naštěstí negativní.
+die Beobachtung|Diese Beobachtung bestätigt unsere Vermutung.|Toto pozorování potvrzuje naši domněnku.
+die Erkenntnis|Die Studie liefert wichtige neue Erkenntnisse.|Studie přináší důležité nové poznatky.
+die Erhebung|Laut einer aktuellen Erhebung arbeiten viele Menschen von zu Hause.|Podle aktuálního průzkumu pracuje mnoho lidí z domova.
+die Fragestellung|Die Fragestellung der Arbeit ist klar formuliert.|Výzkumná otázka práce je jasně formulovaná.
+die Gesetzmäßigkeit|Hinter diesen Zahlen steckt eine klare Gesetzmäßigkeit.|Za těmito čísly se skrývá jasná zákonitost.
+die Größenordnung|Die Kosten bewegen sich in einer ähnlichen Größenordnung.|Náklady se pohybují v podobném řádu.
+die Hypothese|Diese Hypothese konnte nicht bestätigt werden.|Tuto hypotézu se nepodařilo potvrdit.
+die Messung|Die Messung muss mehrmals wiederholt werden.|Měření se musí několikrát zopakovat.
+das Modell|Das Modell erklärt die Entwicklung nur teilweise.|Model vysvětluje vývoj jen částečně.
+die Stichprobe|Für die Studie wurde eine Stichprobe von tausend Personen gezogen.|Pro studii byl vybrán vzorek tisíce osob.
+der Versuch|Der erste Versuch ist leider gescheitert.|První pokus bohužel nevyšel.
+die Wechselwirkung|Man muss die Wechselwirkung der Medikamente beachten.|Je třeba dbát na vzájemné působení léků.
+die Wirksamkeit|Die Wirksamkeit des Impfstoffs ist hoch.|Účinnost vakcíny je vysoká.
+die Zuverlässigkeit|Bei diesem Lieferanten ist die Zuverlässigkeit entscheidend.|U tohoto dodavatele je rozhodující spolehlivost.
+der Zusammenschluss|Der Zusammenschluss der beiden Vereine wurde beschlossen.|Sloučení obou spolků bylo schváleno.
+die Übernahme|Die Übernahme der Firma soll im Frühjahr erfolgen.|Převzetí firmy má proběhnout na jaře.
+die Fusion|Nach der Fusion verloren viele Mitarbeiter ihren Job.|Po fúzi přišlo mnoho zaměstnanců o práci.
+die Rezession|Viele Experten rechnen mit einer Rezession.|Mnoho odborníků počítá s recesí.
+die Kaufkraft|Die Kaufkraft der Bevölkerung ist gesunken.|Kupní síla obyvatelstva klesla.
+der Marktanteil|Das Unternehmen konnte seinen Marktanteil ausbauen.|Podnik dokázal rozšířit svůj podíl na trhu.
+die Insolvenz|Die Firma musste Insolvenz anmelden.|Firma musela vyhlásit insolvenci.
+der Haushalt|Das Parlament hat den neuen Haushalt beschlossen.|Parlament schválil nový rozpočet.
+die Subvention|Ohne staatliche Subventionen wäre das nicht möglich.|Bez státních dotací by to nebylo možné.
+der Geschäftsführer|Der Geschäftsführer hat die Pläne vorgestellt.|Jednatel firmy představil plány.
+die Niederlassung|Die Firma eröffnet eine neue Niederlassung in Prag.|Firma otevírá novou pobočku v Praze.
+der Standort|Der Standort bietet eine gute Verkehrsanbindung.|Lokalita nabízí dobré dopravní spojení.
+die Lieferkette|Die Lieferkette wurde durch den Streik unterbrochen.|Dodavatelský řetězec přerušila stávka.
+der Engpass|Bei den Ersatzteilen gibt es derzeit einen Engpass.|U náhradních dílů je momentálně nedostatek.
+die Vergütung|Die Vergütung richtet sich nach Erfahrung.|Odměna se řídí podle praxe.
+die Abfindung|Er erhielt eine großzügige Abfindung.|Dostal štědré odstupné.
+die Arbeitsbelastung|Die Arbeitsbelastung ist in den letzten Monaten gestiegen.|Pracovní zátěž v posledních měsících vzrostla.
+der Aufgabenbereich|Das gehört nicht zu meinem Aufgabenbereich.|To nepatří do oblasti mých úkolů.
+die Dienstreise|Nächste Woche bin ich auf Dienstreise in Wien.|Příští týden jsem na služební cestě ve Vídni.
+die Probezeit|Die Probezeit beträgt sechs Monate.|Zkušební doba trvá šest měsíců.
+die Vorgesetzte|Meine Vorgesetzte hat mir den Urlaub genehmigt.|Moje nadřízená mi schválila dovolenou.
+der Vorgesetzte|Sprich zuerst mit deinem Vorgesetzten.|Promluv si nejdřív se svým nadřízeným.
+die Zielvereinbarung|In der Zielvereinbarung sind die Ziele für das Jahr festgelegt.|V dohodě o cílech jsou stanoveny cíle na rok.
+die Unternehmenskultur|Die Unternehmenskultur ist offen und respektvoll.|Firemní kultura je otevřená a respektující.
+das Arbeitsklima|In unserem Team herrscht ein gutes Arbeitsklima.|V našem týmu vládne dobrá pracovní atmosféra.
+das Gutachten|Das Gericht hat ein Gutachten in Auftrag gegeben.|Soud nechal vypracovat posudek.
+der Gutachter|Der Gutachter schätzte den Schaden auf zehntausend Euro.|Znalec odhadl škodu na deset tisíc eur.
+die Anordnung|Die Anordnung der Möbel gefällt mir nicht.|Uspořádání nábytku se mi nelíbí.
+der Bescheid|Den Bescheid vom Amt habe ich noch nicht erhalten.|Rozhodnutí z úřadu jsem ještě nedostal(a).
+die Berufung|Der Anwalt hat Berufung gegen das Urteil eingelegt.|Advokát podal proti rozsudku odvolání.
+die Bestimmung|Diese Bestimmung gilt nur für neue Verträge.|Toto ustanovení platí jen pro nové smlouvy.
+die Ermittlung|Die Polizei hat die Ermittlungen aufgenommen.|Policie zahájila vyšetřování.
+die Gesetzgebung|Die Gesetzgebung in diesem Bereich ist veraltet.|Zákonodárství v této oblasti je zastaralé.
+die Rechtsprechung|Die Rechtsprechung hat sich in den letzten Jahren geändert.|Judikatura se v posledních letech změnila.
+die Vollmacht|Ohne schriftliche Vollmacht darf ich das nicht unterschreiben.|Bez písemné plné moci to nesmím podepsat.
+der Verstoß|Das ist ein klarer Verstoß gegen die Regeln.|To je jasné porušení pravidel.
+die Ausschreibung|Die Firma hat die Ausschreibung gewonnen.|Firma vyhrála výběrové řízení.
+der Ausschuss|Der Ausschuss tagt einmal im Monat.|Výbor zasedá jednou měsíčně.
+das Bündnis|Die beiden Parteien haben ein Bündnis geschlossen.|Obě strany uzavřely spojenectví.
+der Gesetzentwurf|Der Gesetzentwurf wird im Parlament diskutiert.|O návrhu zákona se diskutuje v parlamentu.
+die Koalition|Die Koalition hat eine knappe Mehrheit.|Koalice má těsnou většinu.
+die Opposition|Die Opposition kritisiert den Plan scharf.|Opozice plán ostře kritizuje.
+der Rücktritt|Der Minister hat seinen Rücktritt angekündigt.|Ministr oznámil svou rezignaci.
+die Volksabstimmung|Über die Frage soll eine Volksabstimmung entscheiden.|O této otázce má rozhodnout referendum.
+der Wahlkampf|Im Wahlkampf versprechen alle Parteien viel.|Ve volební kampani slibují všechny strany hodně.
+die Grundrechte|Die Grundrechte gelten für alle Menschen.|Základní práva platí pro všechny lidi.
+das Gleichgewicht|Er verlor das Gleichgewicht und fiel hin.|Ztratil rovnováhu a upadl.
+die Benachteiligung|Jede Benachteiligung wegen des Geschlechts ist verboten.|Jakékoli znevýhodnění kvůli pohlaví je zakázané.
+die Chancengleichheit|Bildung ist der Schlüssel zur Chancengleichheit.|Vzdělání je klíčem k rovnosti příležitostí.
+der Zusammenhalt|In der Krise zeigte sich der Zusammenhalt der Nachbarn.|V krizi se ukázala soudržnost sousedů.
+die Zivilgesellschaft|Die Zivilgesellschaft spielt eine wichtige Rolle.|Občanská společnost hraje důležitou roli.
+die Ausgrenzung|Ausgrenzung in der Schule kann schwere Folgen haben.|Vyloučení z kolektivu ve škole může mít vážné následky.
+die Teilhabe|Ziel ist die gleichberechtigte Teilhabe aller Bürger.|Cílem je rovnoprávná účast všech občanů.
+die Vereinsamung|Die Vereinsamung älterer Menschen nimmt zu.|Osamění starších lidí přibývá.
+die Spaltung|Die Debatte hat zu einer Spaltung der Gesellschaft geführt.|Debata vedla k rozdělení společnosti.
+das Wertesystem|Jede Kultur hat ihr eigenes Wertesystem.|Každá kultura má svůj vlastní hodnotový systém.
+der Wohlfahrtsstaat|Der Wohlfahrtsstaat steht vor großen Herausforderungen.|Sociální stát stojí před velkými výzvami.
+der Fachkräftemangel|Der Fachkräftemangel betrifft vor allem die Pflege.|Nedostatek odborníků se týká hlavně péče.
+die Überalterung|Die Überalterung der Gesellschaft belastet das Rentensystem.|Stárnutí společnosti zatěžuje důchodový systém.
+das Vorbild|Meine Großmutter war immer mein Vorbild.|Moje babička byla vždy mým vzorem.
+die Gelassenheit|Sie reagierte mit bewundernswerter Gelassenheit.|Reagovala s obdivuhodným klidem.
+die Hartnäckigkeit|Mit viel Hartnäckigkeit hat er sein Ziel erreicht.|S velkou houževnatostí dosáhl svého cíle.
+die Bescheidenheit|Trotz seines Erfolgs hat er seine Bescheidenheit bewahrt.|Navzdory úspěchu si zachoval skromnost.
+die Eitelkeit|Seine Eitelkeit geht mir auf die Nerven.|Jeho ješitnost mi leze na nervy.
+die Gleichgültigkeit|Die Gleichgültigkeit der Zuschauer hat mich schockiert.|Lhostejnost přihlížejících mě šokovala.
+die Hingabe|Sie pflegt ihre Mutter mit großer Hingabe.|Pečuje o svou matku s velkou oddaností.
+die Selbstdisziplin|Für das Fernstudium braucht man viel Selbstdisziplin.|Na dálkové studium je potřeba hodně sebekázně.
+die Sorgfalt|Diese Arbeit erfordert große Sorgfalt.|Tato práce vyžaduje velkou pečlivost.
+die Verlässlichkeit|Verlässlichkeit ist ihm in einer Freundschaft am wichtigsten.|Spolehlivost je pro něj v přátelství nejdůležitější.
+die Weitsicht|Mit Weitsicht hat sie schon früh vorgesorgt.|S prozíravostí se už brzy zajistila.
+die Zurückhaltung|Die Anleger üben sich derzeit in Zurückhaltung.|Investoři jsou momentálně zdrženliví.
+die Einfühlung|Als Therapeutin braucht man viel Einfühlung.|Jako terapeutka člověk potřebuje hodně empatie.
+die Ausdauer|Beim Marathon kommt es auf Ausdauer an.|V maratonu záleží na vytrvalosti.
+die Willenskraft|Mit reiner Willenskraft hat er das Rauchen aufgegeben.|Čistou silou vůle přestal kouřit.
+der Ehrgeiz|Ihr Ehrgeiz treibt sie zu Höchstleistungen.|Její ctižádost ji žene k nejvyšším výkonům.
+die Abneigung|Er hat eine tiefe Abneigung gegen Lügen.|Má hluboký odpor ke lžím.
+die Bestürzung|Die Nachricht löste große Bestürzung aus.|Zpráva vyvolala velké zděšení.
+die Ehrfurcht|Vor dem alten Dom empfand ich Ehrfurcht.|Před starou katedrálou jsem cítil(a) úctu.
+die Empörung|Die Entscheidung stieß auf breite Empörung.|Rozhodnutí narazilo na široké pobouření.
+die Genugtuung|Der Freispruch war für ihn eine große Genugtuung.|Osvobozující rozsudek pro něj byl velkým zadostiučiněním.
+die Gewissensbisse|Nach dem Streit hatte sie Gewissensbisse.|Po hádce měla výčitky svědomí.
+die Kränkung|Diese Kränkung hat er nie vergessen.|Tuto urážku nikdy nezapomněl.
+die Ratlosigkeit|Auf seinem Gesicht stand pure Ratlosigkeit.|Na jeho tváři byla čistá bezradnost.
+die Reue|Der Angeklagte zeigte keine Reue.|Obžalovaný neprojevil žádnou lítost.
+die Sehnsucht|Sie hat große Sehnsucht nach ihrer Heimat.|Má velký stesk po domově.
+die Verbitterung|Nach der Kündigung blieb nur Verbitterung.|Po výpovědi zůstala jen zahořklost.
+die Verlegenheit|Er wurde vor Verlegenheit ganz rot.|Rozpaky celý zrudl.
+die Verzweiflung|In ihrer Verzweiflung rief sie die Polizei.|V zoufalství zavolala policii.
+die Zuversicht|Wir blicken mit Zuversicht in die Zukunft.|Hledíme do budoucnosti s optimismem.
+die Wehmut|Mit Wehmut denke ich an meine Studienzeit zurück.|S nostalgií vzpomínám na svá studentská léta.
+die Schadenfreude|Seine Schadenfreude war nicht zu übersehen.|Jeho škodolibost se nedala přehlédnout.
+die Dankbarkeit|Ich möchte Ihnen meine Dankbarkeit aussprechen.|Rád(a) bych vám vyjádřil(a) svou vděčnost.
+der Groll|Sie hegt keinen Groll gegen ihn.|Nechová vůči němu žádnou zášť.
+die Ehre|Es ist mir eine große Ehre, hier zu sprechen.|Je pro mě velkou ctí zde promluvit.
+die Würde|Die Würde des Menschen ist unantastbar.|Lidská důstojnost je nedotknutelná.
+die Gesinnung|Seine politische Gesinnung spielt hier keine Rolle.|Jeho politické smýšlení tu nehraje roli.
+die Tugend|Geduld ist eine Tugend.|Trpělivost je ctnost.
+das Laster|Rauchen ist sein einziges Laster.|Kouření je jeho jediná neřest.
+die Aufrichtigkeit|Ich schätze deine Aufrichtigkeit sehr.|Velmi si cením tvé upřímnosti.
+die Fairness|Im Sport sollte Fairness an erster Stelle stehen.|Ve sportu by měla být férovost na prvním místě.
+die Barmherzigkeit|Die Geschichte handelt von Barmherzigkeit und Vergebung.|Příběh je o milosrdenství a odpuštění.
+der Naturschutz|Das Gebiet steht unter Naturschutz.|Území je chráněné.
+die Abholzung|Die Abholzung des Regenwaldes schreitet voran.|Kácení deštného pralesa postupuje.
+die Erderwärmung|Die Erderwärmung lässt die Gletscher schmelzen.|Globální oteplování způsobuje tání ledovců.
+der Lebensraum|Viele Tiere verlieren ihren Lebensraum.|Mnoho zvířat přichází o svůj životní prostor.
+der Meeresspiegel|Der Meeresspiegel steigt jedes Jahr ein wenig.|Hladina moře každý rok trochu stoupá.
+der Schadstoff|Das Wasser enthält gefährliche Schadstoffe.|Voda obsahuje nebezpečné škodliviny.
+die Treibhausgase|Die Treibhausgase müssen deutlich reduziert werden.|Skleníkové plyny se musí výrazně snížit.
+der Klimaschutz|Klimaschutz ist eine Aufgabe für alle.|Ochrana klimatu je úkol pro všechny.
+der Artenschutz|Der Artenschutz kostet viel Geld.|Ochrana druhů stojí hodně peněz.
+die Kreislaufwirtschaft|In der Kreislaufwirtschaft werden Materialien wiederverwendet.|V oběhovém hospodářství se materiály znovu využívají.
+die Wasserknappheit|Im Sommer droht in vielen Regionen Wasserknappheit.|V létě hrozí v mnoha oblastech nedostatek vody.
+das Ökosystem|Das Ökosystem des Sees ist sehr empfindlich.|Ekosystém jezera je velmi citlivý.
+die Gentechnik|Die Gentechnik ist in der Landwirtschaft umstritten.|Genetické inženýrství je v zemědělství sporné.
+die Raumfahrt|Die Raumfahrt hat viele technische Erfindungen hervorgebracht.|Kosmonautika přinesla mnoho technických vynálezů.
+die Schnittstelle|Die beiden Programme haben keine gemeinsame Schnittstelle.|Oba programy nemají společné rozhraní.
+die Steuerung|Die Steuerung der Heizung erfolgt per App.|Topení se ovládá přes aplikaci.
+die Vernetzung|Die Vernetzung der Geräte macht vieles einfacher.|Propojení zařízení mnoho věcí usnadňuje.
+die Wartung|Die Maschine ist morgen wegen Wartung außer Betrieb.|Stroj je zítra kvůli údržbě mimo provoz.
+die Störung|Wir bitten die Störung zu entschuldigen.|Omlouváme se za vyrušení.
+der Prototyp|Der Prototyp wird nächsten Monat getestet.|Prototyp se bude testovat příští měsíc.
+die Fertigung|Die Fertigung wurde nach Asien verlagert.|Výroba byla přesunuta do Asie.
+die Heilung|Die Heilung der Wunde dauert einige Wochen.|Hojení rány trvá několik týdnů.
+die Beeinträchtigung|Der Lärm stellt eine erhebliche Beeinträchtigung dar.|Hluk představuje značné omezení.
+die Belastbarkeit|Im Job wird hohe Belastbarkeit erwartet.|V práci se očekává vysoká odolnost vůči zátěži.
+die Früherkennung|Früherkennung kann Leben retten.|Včasné rozpoznání může zachránit život.
+die Rehabilitation|Nach der Operation folgt eine lange Rehabilitation.|Po operaci následuje dlouhá rehabilitace.
+die Unverträglichkeit|Sie hat eine Unverträglichkeit gegen Laktose.|Má nesnášenlivost laktózy.
+die Vorbeugung|Zur Vorbeugung sollte man sich regelmäßig bewegen.|Jako prevenci by se člověk měl pravidelně hýbat.
+der Eingriff|Der Eingriff verlief ohne Komplikationen.|Zákrok proběhl bez komplikací.
+die Ansteckung|Die Gefahr einer Ansteckung ist gering.|Nebezpečí nákazy je malé.
+das Immunsystem|Schlaf stärkt das Immunsystem.|Spánek posiluje imunitní systém.
+die Lebensweise|Eine gesunde Lebensweise schützt vor vielen Krankheiten.|Zdravý životní styl chrání před mnoha nemocemi.
+die Bildungseinrichtung|Die Stadt investiert in ihre Bildungseinrichtungen.|Město investuje do svých vzdělávacích institucí.
+die Begabung|Sie hat eine besondere Begabung für Sprachen.|Má zvláštní nadání na jazyky.
+die Allgemeinbildung|Diese Frage gehört zur Allgemeinbildung.|Tato otázka patří ke všeobecnému vzdělání.
+die Doktorarbeit|Er schreibt seine Doktorarbeit über Kafka.|Píše disertační práci o Kafkovi.
+die Fachrichtung|Welche Fachrichtung hast du studiert?|Jaký obor jsi studoval(a)?
+die Gliederung|Zuerst musst du eine klare Gliederung erstellen.|Nejdřív musíš vytvořit jasnou osnovu.
+die Hausarbeit|Die Hausarbeit muss bis Ende März abgegeben werden.|Seminární práce se musí odevzdat do konce března.
+das Lehrbuch|Das Lehrbuch ist leider nicht mehr aktuell.|Učebnice už bohužel není aktuální.
+der Lehrplan|Der neue Lehrplan legt mehr Wert auf Medienkompetenz.|Nová osnova klade větší důraz na mediální gramotnost.
+das Referat|Morgen muss ich ein Referat über Goethe halten.|Zítra musím mít referát o Goethovi.
+die Seminararbeit|Für die Seminararbeit habe ich zwanzig Quellen gelesen.|Na seminární práci jsem přečetl(a) dvacet zdrojů.
+die Wissbegierde|Kinder haben eine natürliche Wissbegierde.|Děti mají přirozenou zvídavost.
+das Gedankengut|Das Buch verbreitet gefährliches Gedankengut.|Kniha šíří nebezpečné myšlenky.
+die Gattung|Der Roman ist eine literarische Gattung.|Román je literární žánr.
+die Handlung|Die Handlung des Films spielt in Berlin.|Děj filmu se odehrává v Berlíně.
+der Höhepunkt|Der Höhepunkt des Abends war das Feuerwerk.|Vrcholem večera byl ohňostroj.
+die Hauptfigur|Die Hauptfigur ist ein junger Arzt.|Hlavní postavou je mladý lékař.
+das Kulturerbe|Die Altstadt gehört zum Kulturerbe der Menschheit.|Staré město patří ke kulturnímu dědictví lidstva.
+die Lesung|Die Autorin hält heute Abend eine Lesung.|Autorka má dnes večer autorské čtení.
+die Rezension|Die Rezension des Buches war sehr positiv.|Recenze knihy byla velmi pozitivní.
+die Uraufführung|Die Uraufführung des Stücks findet im Mai statt.|Premiéra hry se koná v květnu.
+die Vorlage|Der Film basiert auf einer literarischen Vorlage.|Film vychází z literární předlohy.
+der Zeitgeist|Das Lied trifft genau den Zeitgeist.|Ta píseň přesně vystihuje ducha doby.
+die Ausdrucksweise|Achte bitte auf deine Ausdrucksweise!|Dávej si prosím pozor na to, jak se vyjadřuješ!
+die Aufarbeitung|Die Aufarbeitung der Vergangenheit ist noch nicht abgeschlossen.|Vyrovnání se s minulostí ještě není ukončené.
+der Umbruch|Das Land befindet sich in einem tiefen Umbruch.|Země prochází hlubokým zlomem.
+die Wende|Nach der Wende zog die Familie nach Leipzig.|Po pádu komunismu (v NDR) se rodina přestěhovala do Lipska.
+der Ablauf|Der genaue Ablauf wird noch besprochen.|Přesný průběh se ještě probere.
+die Bestandsaufnahme|Zunächst brauchen wir eine ehrliche Bestandsaufnahme.|Nejdřív potřebujeme upřímné zhodnocení stavu.
+die Durchführung|Die Durchführung des Projekts dauert zwei Jahre.|Provedení projektu trvá dva roky.
+der Eckpunkt|Die Eckpunkte des Vertrags stehen bereits fest.|Klíčové body smlouvy jsou už stanoveny.
+der Entwurf|Schick mir bitte den ersten Entwurf.|Pošli mi prosím první koncept.
+die Etappe|Die erste Etappe ist geschafft.|První etapa je za námi.
+die Federführung|Die Federführung liegt bei unserer Abteilung.|Vedení projektu má na starosti naše oddělení.
+die Fristverlängerung|Ich habe eine Fristverlängerung beantragt.|Požádal(a) jsem o prodloužení lhůty.
+der Leitfaden|Der Leitfaden erklärt alle Schritte.|Příručka vysvětluje všechny kroky.
+der Meilenstein|Die Erfindung war ein Meilenstein der Medizin.|Ten vynález byl milníkem medicíny.
+der Rahmen|Im Rahmen des Projekts finden mehrere Workshops statt.|V rámci projektu se koná několik workshopů.
+der Spielraum|Beim Preis gibt es noch etwas Spielraum.|U ceny je ještě trochu prostor.
+die Umsetzung|Die Umsetzung der Reform verzögert sich.|Realizace reformy se zpožďuje.
+die Vorgabe|Wir müssen die Vorgaben der EU erfüllen.|Musíme splnit požadavky EU.
+der Zeitplan|Der Zeitplan ist sehr eng.|Harmonogram je velmi napjatý.
+die Grundlage|Diese Daten bilden die Grundlage unserer Entscheidung.|Tato data tvoří základ našeho rozhodnutí.
+der Kerngedanke|Der Kerngedanke des Konzepts ist einfach.|Hlavní myšlenka konceptu je jednoduchá.
+der Trugschluss|Es ist ein Trugschluss zu glauben, dass Geld glücklich macht.|Je mylné si myslet, že peníze dělají šťastným.
+die Untermauerung|Zur Untermauerung seiner These zitierte er mehrere Studien.|Na podložení své teze citoval několik studií.
+der Vorbehalt|Wir stimmen unter Vorbehalt zu.|Souhlasíme s výhradou.
+die Gegenüberstellung|Die Gegenüberstellung der Zahlen zeigt einen klaren Trend.|Srovnání čísel ukazuje jasný trend.
+die Haltung|Ihre Haltung zu diesem Thema ist bekannt.|Její postoj k tomuto tématu je známý.
+die Herangehensweise|Wir brauchen eine neue Herangehensweise.|Potřebujeme nový přístup.
+die Sichtweise|Aus meiner Sichtweise ist das problematisch.|Z mého pohledu je to problematické.
+die Stichhaltigkeit|Die Stichhaltigkeit der Argumente wurde bezweifelt.|Průkaznost argumentů byla zpochybněna.
+die Tragfähigkeit|Die Tragfähigkeit der Brücke wurde geprüft.|Únosnost mostu byla prověřena.
+die Voreingenommenheit|Der Richter wurde wegen Voreingenommenheit abgelehnt.|Soudce byl odmítnut kvůli zaujatosti.
+die Widersprüchlichkeit|Die Widersprüchlichkeit seiner Aussagen fiel sofort auf.|Rozpornost jeho výpovědí byla hned patrná.
+die Zweideutigkeit|Die Zweideutigkeit des Satzes führte zu Missverständnissen.|Dvojznačnost věty vedla k nedorozuměním.
+abwandeln|Das Rezept kann man leicht abwandeln.|Recept se dá snadno obměnit.
+anprangern|Die Zeitung prangert die Missstände an.|Noviny pranýřují nešvary.
+beipflichten|Da muss ich dir beipflichten.|V tom ti musím dát za pravdu.
+beschönigen|Man sollte die Lage nicht beschönigen.|Situace by se neměla přikrášlovat.
+bekräftigen|Der Minister bekräftigte seine Unterstützung.|Ministr znovu potvrdil svou podporu.
+einräumen|Er räumte ein, einen Fehler gemacht zu haben.|Připustil, že udělal chybu.
+entgegnen|Darauf entgegnete sie nur ein kurzes „Nein“.|Na to odvětila jen krátké „Ne“.
+erläutern|Können Sie das bitte genauer erläutern?|Můžete to prosím blíže vysvětlit?
+ermahnen|Die Lehrerin ermahnte die Schüler zur Ruhe.|Učitelka napomenula žáky, aby byli zticha.
+schildern|Schildern Sie bitte, was passiert ist.|Popište prosím, co se stalo.
+umschreiben|Wenn dir das Wort fehlt, kannst du es umschreiben.|Když ti chybí slovo, můžeš ho opsat.
+unterstellen|Willst du mir etwa Absicht unterstellen?|Chceš mi snad podsouvat úmysl?
+veranschaulichen|Das Diagramm veranschaulicht die Entwicklung.|Graf znázorňuje vývoj.
+verharmlosen|Man darf die Gefahr nicht verharmlosen.|Nebezpečí se nesmí zlehčovat.
+vorbringen|Haben Sie noch Einwände vorzubringen?|Chcete ještě přednést nějaké námitky?
+zusichern|Die Firma hat uns schnelle Hilfe zugesichert.|Firma nám přislíbila rychlou pomoc.
+anzweifeln|Niemand zweifelt die Ergebnisse an.|Nikdo nezpochybňuje výsledky.
+entkräften|Es gelang ihr, alle Vorwürfe zu entkräften.|Podařilo se jí vyvrátit všechna obvinění.
+erörtern|Wir sollten das Problem in Ruhe erörtern.|Měli bychom ten problém v klidu probrat.
+gegenüberstellen|Stellen Sie die Vor- und Nachteile gegenüber.|Porovnejte výhody a nevýhody.
+hinterfragen|Man sollte Nachrichten kritisch hinterfragen.|Zprávy by se měly kriticky zkoumat.
+relativieren|Diese Zahlen relativieren den Erfolg.|Tato čísla úspěch relativizují.
+untermauern|Er untermauerte seine These mit konkreten Zahlen.|Svou tezi podložil konkrétními čísly.
+verallgemeinern|Man sollte einzelne Erfahrungen nicht verallgemeinern.|Jednotlivé zkušenosti by se neměly zobecňovat.
+abschätzen|Die Folgen lassen sich noch nicht abschätzen.|Následky se zatím nedají odhadnout.
+ableiten|Aus den Daten kann man einen klaren Trend ableiten.|Z dat se dá odvodit jasný trend.
+auswerten|Die Fragebögen werden anonym ausgewertet.|Dotazníky se vyhodnocují anonymně.
+erfassen|Die Kamera erfasst jedes Fahrzeug.|Kamera zaznamená každé vozidlo.
+ergründen|Die Forscher wollen die Ursache ergründen.|Vědci chtějí vyzkoumat příčinu.
+erheben|Die Stadt erhebt eine Gebühr für das Parken.|Město vybírá poplatek za parkování.
+quantifizieren|Der Schaden lässt sich kaum quantifizieren.|Škodu lze jen těžko vyčíslit.
+verifizieren|Bitte verifizieren Sie Ihre E-Mail-Adresse.|Ověřte prosím svou e-mailovou adresu.
+abwickeln|Die Bestellung wird innerhalb von zwei Tagen abgewickelt.|Objednávka se vyřídí do dvou dnů.
+anstreben|Die Regierung strebt eine Einigung an.|Vláda usiluje o dohodu.
+ausarbeiten|Wir müssen bis Montag ein Konzept ausarbeiten.|Do pondělí musíme vypracovat koncept.
+bündeln|Wir sollten unsere Kräfte bündeln.|Měli bychom spojit své síly.
+einleiten|Die Polizei hat ein Verfahren eingeleitet.|Policie zahájila řízení.
+gliedern|Der Text ist in drei Teile gegliedert.|Text je členěn na tři části.
+priorisieren|Bei so vielen Aufgaben muss man priorisieren.|Při tolika úkolech je třeba stanovit priority.
+veranlassen|Ich werde veranlassen, dass Sie eine Kopie bekommen.|Zařídím, abyste dostal(a) kopii.
+vorziehen|Wir ziehen den Termin um eine Woche vor.|Termín o týden uspíšíme.
+zurückstellen|Persönliche Wünsche muss man manchmal zurückstellen.|Osobní přání musí člověk někdy odložit.
+beanstanden|Der Kunde beanstandete die Qualität der Ware.|Zákazník reklamoval kvalitu zboží.
+erwirtschaften|Das Unternehmen erwirtschaftete einen Gewinn von zwei Millionen.|Podnik vydělal zisk dva miliony.
+fusionieren|Die beiden Banken wollen fusionieren.|Obě banky se chtějí sloučit.
+sanieren|Das alte Schulgebäude wird saniert.|Stará budova školy se rekonstruuje.
+abmahnen|Der Mitarbeiter wurde wegen Verspätung abgemahnt.|Zaměstnanec dostal kvůli zpoždění písemné napomenutí.
+anfechten|Er will das Testament anfechten.|Chce napadnout závěť.
+beglaubigen|Die Kopie muss notariell beglaubigt werden.|Kopie musí být notářsky ověřena.
+erlassen|Die Regierung hat neue Vorschriften erlassen.|Vláda vydala nové předpisy.
+widerrufen|Sie können den Vertrag innerhalb von 14 Tagen widerrufen.|Smlouvu můžete do 14 dnů odvolat.
+anstiften|Er hat seine Freunde zu dem Streich angestiftet.|Navedl své kamarády k tomu žertu.
+ausgrenzen|Niemand sollte wegen seiner Herkunft ausgegrenzt werden.|Nikdo by neměl být vyloučen kvůli svému původu.
+benachteiligen|Das neue Gesetz benachteiligt Familien mit Kindern.|Nový zákon znevýhodňuje rodiny s dětmi.
+eingliedern|Die Flüchtlinge sollen schnell in den Arbeitsmarkt eingegliedert werden.|Uprchlíci mají být rychle začleněni na trh práce.
+mitgestalten|Die Bürger dürfen den Park mitgestalten.|Občané se mohou podílet na podobě parku.
+spalten|Die Frage spaltet das ganze Land.|Ta otázka rozděluje celou zemi.
+sich auflehnen|Die Arbeiter lehnten sich gegen die Ungerechtigkeit auf.|Dělníci se vzepřeli nespravedlnosti.
+sich bewähren|Die neue Methode hat sich bewährt.|Nová metoda se osvědčila.
+sich zurückziehen|Nach dem Skandal zog er sich aus der Politik zurück.|Po skandálu se stáhl z politiky.
+sich überwinden|Ich musste mich überwinden, ihn anzurufen.|Musel(a) jsem se přemoci, abych mu zavolal(a).
+sich abfinden|Mit dieser Entscheidung kann ich mich nicht abfinden.|S tímto rozhodnutím se nemůžu smířit.
+sich empören|Viele empörten sich über die hohen Preise.|Mnoho lidí se pohoršovalo nad vysokými cenami.
+sich sehnen|Sie sehnt sich nach Ruhe.|Touží po klidu.
+bereuen|Ich bereue keine einzige Minute.|Nelituji ani jediné minuty.
+kränken|Seine Worte haben sie tief gekränkt.|Jeho slova ji hluboce ranila.
+verdrängen|Er hat die schlimmen Erinnerungen verdrängt.|Vytěsnil ty zlé vzpomínky.
+verkraften|Sie hat den Verlust nur schwer verkraftet.|Se ztrátou se vyrovnávala jen těžko.
+aufblühen|Seit sie den neuen Job hat, blüht sie richtig auf.|Od té doby, co má novou práci, úplně rozkvetla.
+ausfallen|Der Unterricht fällt heute aus.|Vyučování dnes odpadá.
+beheben|Der Fehler wurde inzwischen behoben.|Chyba byla mezitím odstraněna.
+steuern|Das System wird zentral gesteuert.|Systém je řízen centrálně.
+vernetzen|Auf der Konferenz kann man sich gut vernetzen.|Na konferenci se dají dobře navázat kontakty.
+abklingen|Die Schmerzen klingen langsam ab.|Bolest pomalu odeznívá.
+anstecken|Pass auf, dass du die anderen nicht ansteckst.|Dávej pozor, ať nenakazíš ostatní.
+lindern|Das Medikament lindert die Beschwerden.|Lék zmírňuje potíže.
+erschöpfen|Die lange Reise hat ihn völlig erschöpft.|Dlouhá cesta ho úplně vyčerpala.
+abholzen|Für die Straße wurde ein ganzer Wald abgeholzt.|Kvůli silnici byl vykácen celý les.
+ausstoßen|Ältere Autos stoßen mehr CO2 aus.|Starší auta vypouštějí víc CO2.
+eindämmen|Man versucht, die Ausbreitung des Virus einzudämmen.|Snaží se omezit šíření viru.
+schonen|Mit dem Rad schonst du die Umwelt.|Na kole šetříš životní prostředí.
+aufarbeiten|Das Land muss seine Geschichte aufarbeiten.|Země se musí vyrovnat se svou historií.
+inszenieren|Er hat das Stück modern inszeniert.|Inscenoval hru moderně.
+verkörpern|Sie verkörpert die Rolle mit großer Überzeugung.|Ztvárňuje tu roli velmi přesvědčivě.
+würdigen|Der Bürgermeister würdigte ihre Verdienste.|Starosta ocenil její zásluhy.
+anregen|Das Buch regt zum Nachdenken an.|Kniha podněcuje k zamyšlení.
+aneignen|Er hat sich die Sprache selbst angeeignet.|Jazyk si osvojil sám.
+vertiefen|Im Kurs können Sie Ihre Kenntnisse vertiefen.|V kurzu si můžete prohloubit znalosti.
+nachholen|Den verpassten Stoff muss ich nachholen.|Zameškanou látku musím dohnat.
+ausharren|Die Bergsteiger mussten die Nacht im Zelt ausharren.|Horolezci museli vydržet noc ve stanu.
+beherrschen|Sie beherrscht vier Sprachen fließend.|Ovládá plynně čtyři jazyky.
+bewerkstelligen|Wie sollen wir das bis morgen bewerkstelligen?|Jak to máme do zítřka zařídit?
+einbüßen|Die Partei hat viele Stimmen eingebüßt.|Strana přišla o mnoho hlasů.
+entbehren|Die Behauptung entbehrt jeder Grundlage.|Tvrzení postrádá jakýkoli základ.
+heranziehen|Für die Analyse wurden mehrere Studien herangezogen.|Pro analýzu bylo použito několik studií.
+innehaben|Sie hat den Posten seit fünf Jahren inne.|Tu funkci zastává pět let.
+nachlassen|Der Regen lässt langsam nach.|Déšť pomalu slábne.
+scheuen|Er scheut keine Mühe.|Nebojí se žádné námahy.
+überbrücken|Mit dem Nebenjob überbrückt sie die Zeit bis zum Studium.|Brigádou si překlenuje čas do začátku studia.
+unterlaufen|Bei der Berechnung ist mir ein Fehler unterlaufen.|Při výpočtu se mi vloudila chyba.
+verfehlen|Der Ball verfehlte das Tor nur knapp.|Míč jen těsně minul bránu.
+vergewissern|Ich wollte mich nur vergewissern, dass alles in Ordnung ist.|Chtěl(a) jsem se jen ujistit, že je všechno v pořádku.
+verkennen|Man darf die Gefahr nicht verkennen.|Nebezpečí se nesmí podceňovat.
+verschärfen|Die Regierung will die Regeln verschärfen.|Vláda chce zpřísnit pravidla.
+verwerfen|Der Plan wurde schließlich verworfen.|Plán byl nakonec zavržen.
+zuspitzen|Die Lage hat sich weiter zugespitzt.|Situace se dál vyostřila.
+zuvorkommen|Er wollte der Konkurrenz zuvorkommen.|Chtěl předběhnout konkurenci.
+ausschöpfen|Wir haben noch nicht alle Möglichkeiten ausgeschöpft.|Ještě jsme nevyčerpali všechny možnosti.
+beibringen|Mein Vater hat mir das Schwimmen beigebracht.|Táta mě naučil plavat.
+einhergehen|Mehr Freiheit geht mit mehr Verantwortung einher.|Víc svobody jde ruku v ruce s větší odpovědností.
+erübrigen|Damit erübrigt sich jede weitere Diskussion.|Tím je jakákoli další diskuse zbytečná.
+gewähren|Die Bank gewährte ihm einen Kredit.|Banka mu poskytla úvěr.
+hervorrufen|Die Nachricht rief große Unruhe hervor.|Zpráva vyvolala velký neklid.
+standhalten|Das Gebäude hat dem Sturm standgehalten.|Budova odolala bouři.
+abwegig|Dieser Gedanke ist gar nicht so abwegig.|Ta myšlenka není vůbec tak scestná.
+angebracht|Eine Entschuldigung wäre hier angebracht.|Omluva by tu byla na místě.
+ausgewogen|Achte auf eine ausgewogene Ernährung.|Dbej na vyváženou stravu.
+bahnbrechend|Die Erfindung war bahnbrechend.|Ten vynález byl průkopnický.
+bedenklich|Die Entwicklung ist äußerst bedenklich.|Vývoj je velmi znepokojivý.
+belanglos|Diese Details sind völlig belanglos.|Tyto detaily jsou zcela bezvýznamné.
+beachtlich|Sie hat beachtliche Fortschritte gemacht.|Udělala pozoruhodné pokroky.
+dürftig|Die Beweise sind ziemlich dürftig.|Důkazy jsou dost chabé.
+einschlägig|Er hat einschlägige Erfahrung im Vertrieb.|Má příslušnou praxi v prodeji.
+fundiert|Sie hat fundierte Kenntnisse in Statistik.|Má podložené znalosti statistiky.
+gravierend|Das hätte gravierende Folgen.|To by mělo závažné následky.
+hinfällig|Durch die neue Regelung ist der alte Plan hinfällig.|Novou úpravou je starý plán neplatný.
+lückenhaft|Seine Angaben waren lückenhaft.|Jeho údaje byly neúplné.
+maßgeblich|Sie war maßgeblich an dem Erfolg beteiligt.|Na úspěchu se rozhodující měrou podílela.
+naheliegend|Die Lösung ist eigentlich naheliegend.|Řešení je vlastně nasnadě.
+plausibel|Seine Erklärung klingt plausibel.|Jeho vysvětlení zní věrohodně.
+stichhaltig|Haben Sie stichhaltige Beweise?|Máte průkazné důkazy?
+tiefgreifend|Die Reform bringt tiefgreifende Veränderungen.|Reforma přináší zásadní změny.
+triftig|Er hatte einen triftigen Grund, abzusagen.|Měl pádný důvod to odřeknout.
+unabdingbar|Gute Deutschkenntnisse sind unabdingbar.|Dobrá znalost němčiny je nezbytná.
+unerlässlich|Für die Stelle ist ein Führerschein unerlässlich.|Pro tuto pozici je řidičský průkaz nezbytný.
+unzulänglich|Die Sicherheitsmaßnahmen waren unzulänglich.|Bezpečnostní opatření byla nedostačující.
+vertretbar|Der Preis ist gerade noch vertretbar.|Cena je ještě obhajitelná.
+vielversprechend|Die ersten Ergebnisse sind vielversprechend.|První výsledky jsou slibné.
+weitreichend|Die Entscheidung hat weitreichende Folgen.|Rozhodnutí má dalekosáhlé následky.
+zweckmäßig|Die Einrichtung ist einfach, aber zweckmäßig.|Zařízení je jednoduché, ale účelné.
+zweifelhaft|Es ist zweifelhaft, ob das funktioniert.|Je pochybné, jestli to bude fungovat.
+zutreffend|Bitte kreuzen Sie Zutreffendes an.|Označte prosím křížkem, co platí.
+aufgeschlossen|Sie ist neuen Ideen gegenüber sehr aufgeschlossen.|Je velmi otevřená novým nápadům.
+beharrlich|Beharrlich verfolgte er sein Ziel.|Vytrvale šel za svým cílem.
+besonnen|In der Krise reagierte sie besonnen.|V krizi reagovala rozvážně.
+einfühlsam|Er ist ein einfühlsamer Zuhörer.|Je empatický posluchač.
+gelassen|Trotz des Stresses blieb er gelassen.|Navzdory stresu zůstal klidný.
+gewandt|Sie ist im Umgang mit Kunden sehr gewandt.|V jednání se zákazníky je velmi obratná.
+hartnäckig|Die Erkältung ist ziemlich hartnäckig.|To nachlazení je dost vytrvalé.
+redegewandt|Der Anwalt ist äußerst redegewandt.|Advokát je nesmírně výřečný.
+souverän|Sie hat die Prüfung souverän bestanden.|Zkoušku složila suverénně.
+taktvoll|Er hat das Thema taktvoll angesprochen.|To téma otevřel taktně.
+unbeholfen|Er wirkte etwas unbeholfen.|Působil trochu nešikovně.
+verbindlich|Die Anmeldung ist verbindlich.|Přihláška je závazná.
+vorausschauend|Vorausschauendes Fahren spart Benzin.|Předvídavá jízda šetří benzín.
+weitsichtig|Das war eine weitsichtige Entscheidung.|To bylo prozíravé rozhodnutí.
+zielstrebig|Sie ist sehr zielstrebig und fleißig.|Je velmi cílevědomá a pilná.
+zuvorkommend|Das Personal im Hotel war sehr zuvorkommend.|Personál v hotelu byl velmi ochotný.
+bestürzt|Wir sind zutiefst bestürzt über die Nachricht.|Ta zpráva nás hluboce zděsila.
+empört|Die Anwohner sind empört über den Lärm.|Obyvatelé jsou pobouřeni hlukem.
+gekränkt|Sie war gekränkt, weil niemand ihr gratuliert hatte.|Byla uražená, protože jí nikdo nepogratuloval.
+ratlos|Die Ärzte stehen vor einem Rätsel und sind ratlos.|Lékaři stojí před záhadou a jsou bezradní.
+verbittert|Nach der Scheidung wurde er verbittert.|Po rozvodu zahořkl.
+verlegen|Sie lächelte verlegen.|Rozpačitě se usmála.
+wehmütig|Wehmütig blickte sie auf das alte Haus.|Nostalgicky se dívala na starý dům.
+zuversichtlich|Ich bin zuversichtlich, dass wir es schaffen.|Jsem optimista, že to zvládneme.
+angespannt|Die Stimmung im Raum war angespannt.|Nálada v místnosti byla napjatá.
+ehrenamtlich|Sie arbeitet ehrenamtlich im Tierheim.|Dobrovolně pracuje v útulku.
+rechtskräftig|Das Urteil ist noch nicht rechtskräftig.|Rozsudek ještě není pravomocný.
+rechtswidrig|Die Kündigung war rechtswidrig.|Výpověď byla protiprávní.
+strafbar|Das ist in Deutschland strafbar.|To je v Německu trestné.
+unverbindlich|Fordern Sie ein unverbindliches Angebot an.|Vyžádejte si nezávaznou nabídku.
+zulässig|Die Höchstgeschwindigkeit ist hier nicht zulässig.|Tato rychlost tu není přípustná.
+gemeinnützig|Der Verein ist als gemeinnützig anerkannt.|Spolek je uznán jako obecně prospěšný.
+benachteiligt|Kinder aus armen Familien sind oft benachteiligt.|Děti z chudých rodin jsou často znevýhodněné.
+gleichberechtigt|Alle Partner sind gleichberechtigt.|Všichni partneři jsou rovnoprávní.
+multikulturell|Berlin ist eine multikulturelle Stadt.|Berlín je multikulturní město.
+klimaneutral|Die Stadt will bis 2040 klimaneutral werden.|Město chce být do roku 2040 klimaticky neutrální.
+erneuerbar|Der Anteil erneuerbarer Energien wächst.|Podíl obnovitelných energií roste.
+störanfällig|Die alte Anlage ist sehr störanfällig.|Staré zařízení je velmi poruchové.
+benutzerfreundlich|Die neue App ist sehr benutzerfreundlich.|Nová aplikace je velmi uživatelsky přívětivá.
+zukunftsweisend|Das Projekt gilt als zukunftsweisend.|Projekt je považován za perspektivní.
+ansteckend|Ihr Lachen ist ansteckend.|Její smích je nakažlivý.
+chronisch|Er leidet an chronischen Rückenschmerzen.|Trpí chronickými bolestmi zad.
+heilbar|Die Krankheit ist heute gut heilbar.|Ta nemoc je dnes dobře vyléčitelná.
+zeitgenössisch|Das Museum zeigt zeitgenössische Kunst.|Muzeum vystavuje současné umění.
+vielschichtig|Das Problem ist vielschichtiger, als es scheint.|Problém je mnohovrstevnatější, než se zdá.
+anschaulich|Die Lehrerin erklärt alles sehr anschaulich.|Učitelka vysvětluje všechno velmi názorně.
+wissenschaftlich|Das ist wissenschaftlich nicht bewiesen.|To není vědecky prokázané.
+lehrreich|Der Ausflug war sehr lehrreich.|Výlet byl velmi poučný.
+beiläufig|Er erwähnte beiläufig, dass er kündigen will.|Mimochodem zmínil, že chce dát výpověď.
+demnach|Demnach hätten wir mehr Zeit gebraucht.|Podle toho bychom bývali potřebovali víc času.
+diesbezüglich|Diesbezüglich gibt es noch offene Fragen.|V tomto ohledu jsou ještě otevřené otázky.
+ebenso|Sie spricht Deutsch ebenso gut wie Englisch.|Mluví německy stejně dobře jako anglicky.
+fortan|Fortan wollte er nur noch Rad fahren.|Napříště chtěl už jen jezdit na kole.
+gleichwohl|Die Aufgabe war schwer, gleichwohl haben wir sie gelöst.|Úkol byl těžký, nicméně jsme ho vyřešili.
+hierdurch|Hierdurch sparen wir viel Zeit.|Díky tomu ušetříme hodně času.
+immerhin|Immerhin hat es nicht geregnet.|Aspoň že nepršelo.
+insofern|Insofern hast du recht.|V tomto smyslu máš pravdu.
+mitunter|Mitunter dauert es etwas länger.|Občas to trvá trochu déle.
+nichtsdestotrotz|Nichtsdestotrotz bleibt das Risiko bestehen.|Přesto riziko trvá.
+schlichtweg|Das ist schlichtweg falsch.|To je prostě špatně.
+somit|Somit ist das Problem gelöst.|Tím je problém vyřešen.
+umso|Umso besser, wenn du früher kommst.|Tím lépe, když přijdeš dřív.
+unterdessen|Unterdessen hatte es angefangen zu schneien.|Mezitím začalo sněžit.
+vielmehr|Es geht nicht um Geld, vielmehr um Respekt.|Nejde o peníze, spíš o respekt.
+zudem|Die Wohnung ist günstig und zudem zentral gelegen.|Byt je levný a navíc v centru.
+zwangsläufig|Das führt zwangsläufig zu Problemen.|To nevyhnutelně vede k problémům.
+zweifellos|Das ist zweifellos ihr bestes Buch.|To je nepochybně její nejlepší kniha.
+es sei denn|Wir treffen uns um acht, es sei denn, es regnet.|Sejdeme se v osm, ledaže by pršelo.
+geschweige denn|Ich habe keine Zeit, geschweige denn Lust.|Nemám čas, natož chuť.
+anhand|Anhand dieses Beispiels wird das Prinzip klar.|Na tomto příkladu je princip jasný.
+binnen|Die Antwort kommt binnen einer Woche.|Odpověď přijde do týdne.
+kraft|Kraft seines Amtes darf er das entscheiden.|Na základě svého úřadu o tom smí rozhodnout.
+mangels|Mangels Interesse wurde der Kurs abgesagt.|Pro nedostatek zájmu byl kurz zrušen.
+seitens|Seitens der Firma gab es keine Reaktion.|Ze strany firmy nepřišla žádná reakce.
+ungeachtet|Ungeachtet aller Warnungen fuhr er los.|Bez ohledu na všechna varování vyjel.
+unweit|Das Hotel liegt unweit des Bahnhofs.|Hotel leží nedaleko nádraží.
+zwecks|Zwecks besserer Planung bitten wir um Anmeldung.|Za účelem lepšího plánování prosíme o přihlášení.
+zufolge|Einem Bericht zufolge sind die Mieten gestiegen.|Podle jedné zprávy vzrostly nájmy.
+etwas in Kauf nehmen|Für die schöne Lage nehmen wir den langen Weg in Kauf.|Kvůli krásné poloze se smíříme s dlouhou cestou.
+zur Sprache bringen|Ich möchte heute ein Problem zur Sprache bringen.|Dnes bych rád(a) nadhodil(a) jeden problém.
+in Frage stellen|Er stellt die ganze Methode in Frage.|Zpochybňuje celou metodu.
+zur Verfügung stellen|Die Firma stellt uns einen Raum zur Verfügung.|Firma nám poskytne místnost.
+in Betracht ziehen|Wir ziehen auch andere Möglichkeiten in Betracht.|Bereme v úvahu i jiné možnosti.
+Rücksicht nehmen|Bitte nehmen Sie Rücksicht auf die Nachbarn.|Berte prosím ohled na sousedy.
+zum Ausdruck bringen|Er brachte seine Enttäuschung deutlich zum Ausdruck.|Své zklamání jasně vyjádřil.
+Bescheid geben|Gib mir bitte Bescheid, wenn du ankommst.|Dej mi prosím vědět, až dorazíš.
+den Ausschlag geben|Am Ende gab der Preis den Ausschlag.|Nakonec rozhodla cena.
+ins Gewicht fallen|Diese kleinen Fehler fallen kaum ins Gewicht.|Tyto drobné chyby skoro nemají váhu.
+auf der Hand liegen|Die Vorteile liegen auf der Hand.|Výhody jsou nasnadě.
+in Kraft treten|Das Gesetz tritt im Januar in Kraft.|Zákon vstoupí v platnost v lednu.
+zur Rechenschaft ziehen|Die Verantwortlichen müssen zur Rechenschaft gezogen werden.|Odpovědní musí být pohnáni k odpovědnosti.
+Abstand nehmen|Wir haben von dem Plan Abstand genommen.|Od plánu jsme upustili.
+einen Beitrag leisten|Jeder kann einen Beitrag zum Klimaschutz leisten.|Každý může přispět k ochraně klimatu.
+Maßnahmen ergreifen|Die Stadt muss sofort Maßnahmen ergreifen.|Město musí okamžitě přijmout opatření.
+eine Rolle spielen|Das Alter spielt dabei keine Rolle.|Věk při tom nehraje roli.
+Wert legen auf|Wir legen großen Wert auf Qualität.|Klademe velký důraz na kvalitu.
+im Vordergrund stehen|Bei uns steht der Mensch im Vordergrund.|U nás je v popředí člověk.
+unter Druck setzen|Lass dich nicht unter Druck setzen.|Nenech se dotlačit.
+die Weichen stellen|Mit dieser Entscheidung werden die Weichen für die Zukunft gestellt.|Tímto rozhodnutím se nastavuje směr do budoucna.
+auf Augenhöhe|Wir wollen mit unseren Partnern auf Augenhöhe verhandeln.|S partnery chceme jednat jako rovný s rovným.
+im Großen und Ganzen|Im Großen und Ganzen bin ich zufrieden.|Celkově vzato jsem spokojený(á).
+nach wie vor|Das Problem besteht nach wie vor.|Problém stále trvá.
+im Nachhinein|Im Nachhinein war es die richtige Entscheidung.|Zpětně to bylo správné rozhodnutí.
+auf Anhieb|Sie hat die Prüfung auf Anhieb bestanden.|Zkoušku složila napoprvé.
+unter Umständen|Unter Umständen dauert es länger.|Za určitých okolností to potrvá déle.
+in erster Linie|Es geht in erster Linie um die Sicherheit.|Jde především o bezpečnost.
+im Zuge|Im Zuge der Renovierung wurde auch die Heizung erneuert.|V rámci rekonstrukce se obnovilo i topení.
+von Grund auf|Das Haus wurde von Grund auf renoviert.|Dům byl zrekonstruován od základu.
+der Teufelskreis|Schulden können zu einem Teufelskreis werden.|Dluhy se mohou stát bludným kruhem.
+die Zwickmühle|Ich stecke in einer echten Zwickmühle.|Jsem ve skutečném dilematu.
+der Knackpunkt|Der Knackpunkt ist die Finanzierung.|Jádrem problému je financování.
+der Stolperstein|Die Bürokratie ist oft ein Stolperstein.|Byrokracie bývá často kamenem úrazu.
+die Durststrecke|Nach einer langen Durststrecke hat die Mannschaft wieder gewonnen.|Po dlouhém těžkém období tým zase vyhrál.
+der Lichtblick|Die guten Zahlen sind ein Lichtblick.|Dobrá čísla jsou zábleskem naděje.
+der Wendepunkt|Das Treffen war ein Wendepunkt in ihrem Leben.|To setkání bylo bodem obratu v jejím životě.
+die Kehrseite|Jede Medaille hat ihre Kehrseite.|Každá mince má dvě strany.
+der Handlungsbedarf|Hier besteht dringender Handlungsbedarf.|Tady je naléhavě potřeba jednat.
+die Eigenverantwortung|Im Homeoffice ist viel Eigenverantwortung gefragt.|Při práci z domova je potřeba hodně vlastní odpovědnosti.
+die Zumutung|Diese Wartezeit ist eine echte Zumutung.|Tahle čekací doba je skutečně neúnosná.
+die Gegebenheit|Wir müssen uns den örtlichen Gegebenheiten anpassen.|Musíme se přizpůsobit místním podmínkám.
+die Begebenheit|Der Film beruht auf einer wahren Begebenheit.|Film vychází ze skutečné události.
+die Hinterlassenschaft|Die Hinterlassenschaft des Künstlers wird im Museum gezeigt.|Pozůstalost umělce je vystavena v muzeu.
+der Werdegang|Erzählen Sie uns etwas über Ihren beruflichen Werdegang.|Řekněte nám něco o své profesní dráze.
+die Laufbahn|Er begann seine Laufbahn als Journalist.|Svou kariéru začal jako novinář.
+die Anlaufstelle|Die Beratungsstelle ist die erste Anlaufstelle für Fragen.|Poradna je prvním kontaktním místem pro dotazy.
+der Ansprechpartner|Ihr Ansprechpartner ist Herr Müller.|Vaší kontaktní osobou je pan Müller.
+die Rücksprache|Nach Rücksprache mit dem Chef kann ich zusagen.|Po konzultaci se šéfem můžu potvrdit.
+die Nachbesserung|Das Gesetz braucht dringend eine Nachbesserung.|Zákon naléhavě potřebuje dodatečnou opravu.
+die Rückerstattung|Die Rückerstattung des Betrags erfolgt in fünf Tagen.|Vrácení částky proběhne do pěti dnů.
+die Anzahlung|Für die Reservierung ist eine Anzahlung nötig.|Pro rezervaci je nutná záloha.

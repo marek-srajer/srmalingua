@@ -1,0 +1,28 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ const click=async(t)=>p.evaluate((t)=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.includes(t)&&!x.disabled);if(b){b.click();return true}return false},t);
+ const txt=()=>p.evaluate(()=>document.body.innerText);
+ global.apiHook=async(u,r)=>{ if(!u.pathname.includes('quiz.php'))return null;
+   const res=await fetch('http://127.0.0.1:8765/api/quiz.php'+u.search,{method:r.method(),headers:{'Content-Type':'application/json',...(r.headers()['x-srma-request']?{'X-SRMA-Request':r.headers()['x-srma-request']}:{})},body:r.method()==='POST'?r.postData():undefined});
+   return {status:res.status,body:await res.json()}; };
+ const A=async(a,body)=>{const res=await fetch('http://127.0.0.1:8765/api/quiz.php?action='+a,{method:body?'POST':'GET',headers:{'Content-Type':'application/json','X-SRMA-Request':'1','X-Test-User':'1'},body:body?JSON.stringify(body):undefined});return res.json();};
+ const Q=[{p:'Jak se řekne pes?',o:['der Hund','die Katze','das Haus'],c:0,t:10},{p:'Jak se řekne dům?',o:['der Hund','das Haus'],c:1,t:10}];
+ const s=await A('save',{title:'Živý test',course:'de',level:'A1',questions:Q}); const g=await A('start',{quizId:s.id,mode:'live'});
+ const R={};
+ await p.setViewport({width:390,height:844});
+ await p.goto('http://test.local/?kviz='+g.code,{waitUntil:'networkidle0'}); await sleep(1200);
+ await p.type('#quiz-nick','Ema'); await click('Hrát jako host'); await sleep(1500);
+ let t=await txt(); R.lobby=t.includes('Jsi ve hře jako Ema');
+ await A('host_next',{id:g.id}); await sleep(1500);
+ t=await txt(); R.q1=[t.includes('Jak se řekne pes'), t.includes('Otázka 1/2')];
+ await p.evaluate(()=>{const b=[...document.querySelectorAll('.grid button')].find(x=>x.textContent.includes('der Hund'));b&&b.click();}); await sleep(2000);
+ // jediný hráč odpověděl → hned vyhodnocení
+ t=await txt(); R.reveal=[t.includes('Správně! +'), t.includes('Jsi 1. z 1')];
+ await A('host_next',{id:g.id}); await sleep(1500);
+ t=await txt(); R.q2=[t.includes('Jak se řekne dům'), !t.includes('Správně! +')];
+ await sleep(12000); t=await txt(); R.timeout=t.includes('Nestihl(a) jsi odpovědět');
+ await A('host_next',{id:g.id}); await sleep(1500);
+ t=await txt(); R.done=[t.includes('1. místo'), t.includes('Založit účet zdarma')];
+ console.log('LIVE',JSON.stringify(R));
+ global.apiHook=null;
+ const ok=[R.lobby,...R.q1,...R.reveal,...R.q2,R.timeout,...R.done];
+ if(ok.includes(false)) throw new Error('LIVE FAIL '+JSON.stringify(R));};

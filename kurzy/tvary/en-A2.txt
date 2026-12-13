@@ -1,0 +1,204 @@
+go (went)|went · gone|
+buy (bought)|bought · bought|
+see (saw, seen)|saw · seen|
+meet (met)|met · met|
+forget (forgot)|forgot · forgotten|
+should||
+have to|had to · had to|
+thing|Pl. things|
+box|Pl. boxes|
+letter|Pl. letters|písmeno
+a watch|Pl. watches|
+glasses|jen množné číslo: a pair of glasses|
+toy|Pl. toys|
+mister (Mr)|Pl. Messrs (zřídka)|
+become (became)|became · become|
+begin (began)|began · begun|
+break (broke)|broke · broken|přestávka (a break)
+build (built)|built · built|
+choose (chose)|chose · chosen|
+hold (held)|held · held|konat (hold a meeting)
+hurt (hurt)|hurt · hurt|bolet
+keep (kept)|kept · kept|pořád něco dělat (keep going)
+lend (lent)|lent · lent|
+let (let)|let · let|pronajmout (BrE: to let)
+mean (meant)|meant · meant|lakomý, zlý (příd. jm.)
+ride (rode)|rode · ridden|jízda
+shut (shut)|shut · shut|
+spend (spent)|spent · spent|
+win (won)|won · won|
+change|changed · changed|drobné (small change); změna
+cross|crossed · crossed|kříž; naštvaný
+decide|decided · decided|
+enjoy|enjoyed · enjoyed|
+fail|failed · failed|neuspět (u zkoušky)
+happen|happened · happened|
+hurry|hurried · hurried|
+invite|invited · invited|
+miss|missed · missed|zmeškat; stýskat se
+move|moved · moved|stěhovat se
+order|ordered · ordered|pořadí; rozkaz
+pass|passed · passed|projít (zkouškou); podat
+plan|planned · planned|
+practise|practised · practised|
+prefer|preferred · preferred|
+rest|rested · rested|zbytek (the rest)
+return|returned · returned|vrátit (něco)
+save|saved · saved|zachránit; uložit (soubor)
+turn|turned · turned|pořadí (It's your turn.)
+look for|looked for · looked for|
+look after|looked after · looked after|
+pick up|picked up · picked up|vyzvednout (někoho)
+put on|put on · put on|
+take off|took off · taken off|vzlétnout (o letadle)
+give up|gave up · given up|
+find out|found out · found out|
+come back|came back · come back|
+go out|went out · gone out|
+sit down|sat down · sat down|
+stand up|stood up · stood up|
+fill in|filled in · filled in|
+must|(had to)|
+could|(past of can)|
+would|(past of will)|
+will|would|vůle; závěť
+might|(past of may)|moc, síla
+journey|Pl. journeys|
+luggage|jen j. č.|
+traffic|jen j. č.|
+traffic lights|j. č. a traffic light|
+petrol|jen j. č.|
+bridge|Pl. bridges|
+pharmacy|Pl. pharmacies|
+medicine|Pl. medicines|lékařství
+a cold|Pl. colds|
+cough|Pl. coughs|kašlat
+health|jen j. č.|
+pain|Pl. pains|
+blood|jen j. č.|
+back|Pl. backs|zpět, zpátky
+company|Pl. companies|společnost (Thanks for the company.)
+salary|Pl. salaries|
+boss|Pl. bosses|
+match|Pl. matches|zápalka; hodit se k (match)
+mark|Pl. marks|skvrna; označit
+subject|Pl. subjects|podmět (ve větě)
+history|Pl. histories|
+art|jen j. č.|
+university|Pl. universities|
+course|Pl. courses|chod (jídla); of course = samozřejmě
+dictionary|Pl. dictionaries|
+information|jen j. č. (a piece of information)|
+knowledge|jen j. č.|
+series|Pl. series|
+story|Pl. stories|patro (AmE)
+hobby|Pl. hobbies|
+furniture|jen j. č. (a piece of furniture)|
+stairs|jen množné číslo|
+roof|Pl. roofs|
+dishes|j. č. dish|jídlo (a dish)
+knife|Pl. knives|
+bill|Pl. bills|bankovka (AmE); návrh zákona
+cash|jen j. č.|
+size|Pl. sizes|
+sale|Pl. sales|on sale = v prodeji / ve slevě
+shopping|jen j. č.|
+wallet|Pl. wallets|
+scarf|Pl. scarves|
+boots|j. č. boot|kufr auta (the boot, BrE)
+gloves|j. č. glove|
+socks|j. č. sock|
+a ring|Pl. rings|zavolat (ring me)
+sunny|sunnier · the sunniest|
+rainy|rainier · the rainiest|
+cloudy|cloudier · the cloudiest|
+windy|windier · the windiest|
+foggy|foggier · the foggiest|
+ice|jen j. č.|
+degree|Pl. degrees|titul (vysokoškolský)
+forecast|forecast · forecast|předpovědět
+nature|jen j. č.|povaha
+island|Pl. islands|
+grass|jen j. č.|
+plant|Pl. plants|závod, továrna; zasadit
+stone|Pl. stones|
+news|jen j. č. (The news is good.)|
+police|jen množné číslo (The police are here.)|
+fire|Pl. fires|vyhodit z práce; střílet
+danger|Pl. dangers|
+future|jen j. č.|
+past|jen j. č.|kolem (walk past); po (half past)
+century|Pl. centuries|
+date|Pl. dates|rande; datle
+better||lépe; zlepšit
+best||nejlépe
+worse||hůře
+worst||nejhůře
+less|the least|
+few|fewer · the fewest|
+half|Pl. halves|
+nothing|jen j. č.|
+myself|Pl. ourselves|
+angry|angrier · the angriest|
+afraid|more afraid · the most afraid|
+friendly|friendlier · the friendliest|
+kind|kinder · the kindest|druh (a kind of)
+polite|politer / more polite · the politest|
+rude|ruder · the rudest|
+funny|funnier · the funniest|zvláštní (a funny smell)
+lazy|lazier · the laziest|
+clever|cleverer · the cleverest|
+shy|shyer · the shyest|
+careful|more careful · the most careful|
+quiet|quieter · the quietest|
+loud|louder · the loudest|
+busy|busier · the busiest|obsazený (linka)
+free|freer · the freest|zdarma
+full|fuller · the fullest|sytý (I'm full.)
+empty|emptier · the emptiest|vyprázdnit
+heavy|heavier · the heaviest|silný (heavy rain)
+light|lighter · the lightest|světlo; zapálit (lit · lit)
+dark|darker · the darkest|tma
+wide|wider · the widest|
+narrow|narrower · the narrowest|
+deep|deeper · the deepest|
+high|higher · the highest|
+low|lower · the lowest|
+strong|stronger · the strongest|
+weak|weaker · the weakest|
+rich|richer · the richest|tučný (o jídle)
+poor|poorer · the poorest|chudák (poor thing)
+great|greater · the greatest|skvělý
+lovely|lovelier · the loveliest|
+simple|simpler · the simplest|
+ugly|uglier · the ugliest|
+wet|wetter · the wettest|
+dry|drier · the driest|sušit
+soft|softer · the softest|
+hard|harder · the hardest|pilně (work hard)
+fat|fatter · the fattest|tuk
+thin|thinner · the thinnest|
+pretty|prettier · the prettiest|docela (pretty good)
+handsome|more handsome · the most handsome|
+strange|stranger · the strangest|cizí
+real|more real · the most real|
+true|truer · the truest|
+advice|jen j. č. (a piece of advice)|
+reason|Pl. reasons|rozum
+form|Pl. forms|tvar; tvořit
+note|Pl. notes|bankovka (BrE); nota
+life|Pl. lives|
+dream|Pl. dreams|snít (dreamt · dreamt)
+luck|jen j. č.|
+experience|Pl. experiences|zážitek; zažít
+fun|jen j. č.|
+piece|Pl. pieces|
+side|Pl. sides|
+a kind of|Pl. kinds of|
+sign|Pl. signs|podepsat
+smell|Pl. smells|čichat, vonět (smelt · smelt)
+taste|Pl. tastes|chutnat; vkus
+diary|Pl. diaries|
+grandchildren|j. č. grandchild|
+twins|j. č. twin|
+teenager|Pl. teenagers|

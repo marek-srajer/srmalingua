@@ -1,0 +1,500 @@
+accountability|There is a lack of accountability in the government.|Ve vládě chybí odpovědnost.
+adversity|She showed great courage in the face of adversity.|Tváří v tvář nepřízni osudu projevila velkou odvahu.
+advocacy|The charity focuses on advocacy for children's rights.|Charita se zaměřuje na prosazování práv dětí.
+affluence|The town's affluence is obvious from the big houses.|Blahobyt města je zřejmý z velkých domů.
+allegation|He denied all the allegations.|Popřel všechna obvinění.
+allocation|The allocation of funds will be decided next week.|O rozdělení peněz se rozhodne příští týden.
+ambiguity|The ambiguity of the contract caused problems.|Dvojznačnost smlouvy způsobila problémy.
+amendment|Parliament voted on the amendment.|Parlament hlasoval o pozměňovacím návrhu.
+anecdote|He told a funny anecdote about his first job.|Vyprávěl vtipnou historku o své první práci.
+apprehension|She felt some apprehension before the interview.|Před pohovorem cítila jistou obavu.
+aptitude|He has a natural aptitude for languages.|Má přirozené nadání na jazyky.
+assertion|There is no evidence for this assertion.|Pro toto tvrzení neexistuje žádný důkaz.
+asset|She is a real asset to the team.|Je pro tým skutečným přínosem.
+autonomy|The region wants more autonomy.|Region chce větší autonomii.
+backlash|The decision caused a huge backlash on social media.|Rozhodnutí vyvolalo na sociálních sítích obrovský odpor.
+bargain|This jacket was a real bargain.|Tahle bunda byla opravdu výhodná koupě.
+benchmark|These results set a new benchmark for the industry.|Tyto výsledky stanovily pro odvětví nové měřítko.
+bias|The report shows a clear bias against young people.|Zpráva vykazuje jasnou zaujatost vůči mladým lidem.
+blueprint|The plan could be a blueprint for other cities.|Plán by mohl být vzorem pro jiná města.
+breakthrough|Scientists have made a major breakthrough.|Vědci dosáhli velkého průlomu.
+candour|I appreciate your candour.|Vážím si tvé upřímnosti.
+casualty|There were no casualties in the accident.|Při nehodě nebyly žádné oběti.
+caveat|There is one caveat: the offer ends on Friday.|Je tu jedna výhrada: nabídka končí v pátek.
+censorship|The film was banned because of censorship.|Film byl kvůli cenzuře zakázán.
+clarity|The instructions lack clarity.|Pokynům chybí jasnost.
+clause|Read every clause of the contract carefully.|Přečti si pozorně každou klauzuli smlouvy.
+coherence|The essay lacks coherence.|Eseji chybí souvislost.
+coincidence|What a coincidence to meet you here!|Jaká náhoda, že tě tu potkávám!
+collaboration|The book was written in collaboration with a journalist.|Kniha vznikla ve spolupráci s novinářem.
+compassion|She treats her patients with compassion.|Ke svým pacientům se chová se soucitem.
+compensation|The victims received compensation.|Oběti dostaly odškodnění.
+compliance|The company must ensure compliance with the new rules.|Firma musí zajistit dodržování nových pravidel.
+complacency|Complacency is the biggest danger after a success.|Samolibost je po úspěchu největším nebezpečím.
+composure|She kept her composure despite the pressure.|Navzdory tlaku si zachovala klid.
+compromise|After long talks they reached a compromise.|Po dlouhých jednáních dospěli ke kompromisu.
+concession|The government made several concessions to the strikers.|Vláda udělala stávkujícím několik ústupků.
+conformity|The school demands strict conformity to the rules.|Škola vyžaduje přísné dodržování pravidel.
+consensus|There is a broad consensus on this issue.|V této otázce panuje široká shoda.
+constraint|We have to work within tight budget constraints.|Musíme pracovat v rámci přísných rozpočtových omezení.
+contempt|He spoke about his rivals with contempt.|O svých soupeřích mluvil s pohrdáním.
+contention|The new road is a point of contention.|Nová silnice je předmětem sporu.
+contingency|We need a plan for every contingency.|Potřebujeme plán pro každou nepředvídanou situaci.
+controversy|The decision caused a lot of controversy.|Rozhodnutí vyvolalo velkou kontroverzi.
+conviction|She spoke with great conviction.|Mluvila s velkým přesvědčením.
+correlation|There is a strong correlation between sleep and health.|Mezi spánkem a zdravím existuje silná souvislost.
+credibility|The scandal damaged his credibility.|Skandál poškodil jeho důvěryhodnost.
+curiosity|Children are full of curiosity.|Děti jsou plné zvědavosti.
+deficiency|Vitamin D deficiency is common in winter.|Nedostatek vitaminu D je v zimě běžný.
+deficit|The country has a large budget deficit.|Země má velký rozpočtový schodek.
+deliberation|After much deliberation, the jury reached a verdict.|Po dlouhém uvažování porota vynesla verdikt.
+depletion|The depletion of natural resources is alarming.|Vyčerpávání přírodních zdrojů je alarmující.
+deterioration|Doctors noticed a deterioration in his health.|Lékaři zaznamenali zhoršení jeho zdraví.
+deterrent|High fines act as a deterrent.|Vysoké pokuty působí odstrašujícím účinkem.
+dilemma|She faced a difficult dilemma.|Stála před těžkým dilematem.
+diligence|His diligence was rewarded with a promotion.|Jeho píle byla odměněna povýšením.
+discrepancy|There is a discrepancy between the two reports.|Mezi oběma zprávami je nesrovnalost.
+disposition|He has a cheerful disposition.|Má veselou povahu.
+dissent|The regime does not tolerate dissent.|Režim netoleruje nesouhlas.
+downturn|Many firms closed during the economic downturn.|Během hospodářského poklesu mnoho firem zavřelo.
+drawback|The main drawback is the price.|Hlavní nevýhodou je cena.
+eloquence|Everyone admired the eloquence of her speech.|Všichni obdivovali výřečnost jejího projevu.
+empathy|A good doctor needs empathy.|Dobrý lékař potřebuje empatii.
+encounter|It was a strange encounter.|Bylo to podivné setkání.
+endeavour|Starting a company is a risky endeavour.|Založit firmu je riskantní podnik.
+endorsement|The project has the endorsement of the mayor.|Projekt má podporu starosty.
+enforcement|Stricter enforcement of the law is needed.|Je třeba přísnější vymáhání zákona.
+enterprise|The government supports small enterprises.|Vláda podporuje malé podniky.
+entitlement|Every employee has an entitlement to holiday pay.|Každý zaměstnanec má nárok na náhradu mzdy za dovolenou.
+erosion|Trees protect the soil from erosion.|Stromy chrání půdu před erozí.
+ethics|The scientist was criticised for his ethics.|Vědec byl kritizován za svou etiku.
+exemption|Students can apply for an exemption from the fee.|Studenti mohou požádat o osvobození od poplatku.
+expenditure|Public expenditure on health has risen.|Veřejné výdaje na zdravotnictví vzrostly.
+expertise|We need someone with technical expertise.|Potřebujeme někoho s technickou odborností.
+exploitation|The film is about the exploitation of workers.|Film je o vykořisťování dělníků.
+fallacy|It is a fallacy that money brings happiness.|Je klam, že peníze přinášejí štěstí.
+feasibility|We are doing a feasibility study.|Provádíme studii proveditelnosti.
+fluctuation|There are big fluctuations in the price of oil.|Cena ropy hodně kolísá.
+foresight|She had the foresight to save money.|Byla natolik prozíravá, že šetřila peníze.
+fortitude|He bore the pain with great fortitude.|Bolest snášel s velkou statečností.
+friction|There is some friction between the two departments.|Mezi oběma odděleními panují určité neshody.
+grievance|Employees can raise a grievance with HR.|Zaměstnanci mohou podat stížnost personálnímu oddělení.
+guidance|New students receive guidance from a mentor.|Noví studenti dostávají rady od mentora.
+hardship|The war brought great hardship to the region.|Válka přinesla regionu velké strádání.
+hindrance|The noise was a hindrance to my work.|Hluk byl překážkou v mé práci.
+hostility|There was open hostility between the neighbours.|Mezi sousedy panovalo otevřené nepřátelství.
+hypocrisy|His hypocrisy annoys me.|Jeho pokrytectví mě rozčiluje.
+implication|What are the implications of this decision?|Jaké jsou důsledky tohoto rozhodnutí?
+incentive|Lower taxes are an incentive for investment.|Nižší daně jsou pobídkou k investicím.
+inclination|I have no inclination to argue.|Nemám chuť se hádat.
+incompetence|The accident was caused by incompetence.|Nehodu způsobila neschopnost.
+inconsistency|There are several inconsistencies in his story.|V jeho příběhu je několik nesouladů.
+indifference|His indifference to the problem shocked us.|Jeho lhostejnost k problému nás šokovala.
+infringement|This is an infringement of copyright.|To je porušení autorských práv.
+ingenuity|The solution shows real ingenuity.|Řešení ukazuje skutečný důmysl.
+inheritance|She used her inheritance to buy a flat.|Za své dědictví si koupila byt.
+injustice|They fought against social injustice.|Bojovali proti sociální nespravedlnosti.
+integrity|She is a woman of great integrity.|Je to žena velké bezúhonnosti.
+intervention|The situation requires immediate intervention.|Situace vyžaduje okamžitý zásah.
+intimidation|Witnesses complained of intimidation.|Svědci si stěžovali na zastrašování.
+intuition|Trust your intuition.|Věř své intuici.
+irony|The irony is that he never travelled himself.|Ironií je, že on sám nikdy necestoval.
+landmark|The tower is the city's most famous landmark.|Věž je nejslavnější dominantou města.
+lawsuit|The family filed a lawsuit against the hospital.|Rodina podala žalobu na nemocnici.
+legacy|The artist left a remarkable legacy.|Umělec zanechal pozoruhodný odkaz.
+legislation|New legislation will protect consumers.|Nová legislativa ochrání spotřebitele.
+liability|The company accepted liability for the damage.|Firma převzala odpovědnost za škodu.
+likelihood|There is little likelihood of rain today.|Dnes je malá pravděpodobnost deště.
+livelihood|Fishing is their only livelihood.|Rybaření je jejich jediné živobytí.
+loophole|They found a loophole in the tax law.|Našli kličku v daňovém zákoně.
+mandate|The government has a mandate to reform the system.|Vláda má mandát systém reformovat.
+merit|Each idea should be judged on its merits.|Každý nápad by se měl posuzovat podle svých kvalit.
+milestone|Finishing school is an important milestone.|Dokončení školy je důležitý milník.
+misconception|It is a common misconception that bats are blind.|Je to rozšířená mylná představa, že netopýři jsou slepí.
+momentum|The campaign is gaining momentum.|Kampaň nabírá na síle.
+morale|Morale in the team is very low.|Morálka v týmu je velmi nízká.
+nuance|Translators must understand every nuance.|Překladatelé musí rozumět každé nuanci.
+nuisance|The noise from the road is a real nuisance.|Hluk ze silnice je opravdová otrava.
+oversight|The error was due to an oversight.|Chyba vznikla přehlédnutím.
+paradox|It is a paradox that the richest countries are the unhappiest.|Je paradoxem, že nejbohatší země jsou nejnešťastnější.
+peer|Teenagers are strongly influenced by their peers.|Dospívající jsou silně ovlivněni svými vrstevníky.
+penalty|The penalty for speeding is a heavy fine.|Trestem za překročení rychlosti je vysoká pokuta.
+perseverance|Learning a language takes perseverance.|Naučit se jazyk vyžaduje vytrvalost.
+pitfall|The book warns about the pitfalls of online dating.|Kniha varuje před úskalími online seznamování.
+plight|The film highlights the plight of refugees.|Film upozorňuje na neutěšenou situaci uprchlíků.
+precedent|This case could set a dangerous precedent.|Tento případ by mohl vytvořit nebezpečný precedens.
+predicament|I found myself in an awkward predicament.|Ocitl(a) jsem se v nepříjemné nesnázi.
+prejudice|We must fight prejudice in society.|Musíme bojovat proti předsudkům ve společnosti.
+premise|The argument is based on a false premise.|Argument je založen na mylném předpokladu.
+prerequisite|A degree is a prerequisite for this job.|Vysokoškolský titul je podmínkou pro tuto práci.
+proficiency|The job requires proficiency in English.|Práce vyžaduje dobrou znalost angličtiny.
+prosperity|The new factory brought prosperity to the town.|Nová továrna přinesla městu prosperitu.
+provision|The contract includes a provision for early termination.|Smlouva obsahuje ustanovení o předčasném ukončení.
+rationale|What is the rationale behind this decision?|Jaké je zdůvodnění tohoto rozhodnutí?
+reconciliation|The meeting was a step towards reconciliation.|Setkání bylo krokem ke smíření.
+redundancy|The factory announced two hundred redundancies.|Továrna oznámila propuštění dvou set lidí.
+referendum|The country will hold a referendum next year.|Země uspořádá příští rok referendum.
+refuge|They found refuge in a church.|Našli útočiště v kostele.
+regime|The regime collapsed in 1989.|Režim se zhroutil v roce 1989.
+reluctance|She agreed, but with obvious reluctance.|Souhlasila, ale se zjevnou neochotou.
+remedy|There is no simple remedy for this problem.|Na tento problém neexistuje jednoduchá náprava.
+remorse|He showed no remorse for what he had done.|Neprojevil žádnou lítost nad tím, co udělal.
+remuneration|The remuneration is excellent.|Odměna je výborná.
+repercussion|The scandal had serious repercussions.|Skandál měl vážné dopady.
+resentment|There is growing resentment against the new tax.|Vůči nové dani roste nevole.
+resilience|Children often show remarkable resilience.|Děti často projevují pozoruhodnou odolnost.
+resolution|The UN passed a resolution.|OSN přijala rezoluci.
+restraint|The police showed great restraint.|Policie projevila velkou zdrženlivost.
+retaliation|The attack was in retaliation for the sanctions.|Útok byl odvetou za sankce.
+revenue|Tourism is the main source of revenue.|Cestovní ruch je hlavním zdrojem příjmů.
+rhetoric|His speech was full of empty rhetoric.|Jeho projev byl plný prázdné rétoriky.
+safeguard|We need safeguards against fraud.|Potřebujeme ochranu proti podvodům.
+sanction|The EU imposed sanctions on the country.|EU uvalila na zemi sankce.
+scrutiny|The minister's decisions are under close scrutiny.|Rozhodnutí ministra jsou pod drobnohledem.
+setback|The injury was a serious setback for his career.|Zranění bylo pro jeho kariéru vážným nezdarem.
+shortcoming|Every system has its shortcomings.|Každý systém má své nedostatky.
+skepticism|The plan was received with skepticism.|Plán byl přijat se skepsí.
+solidarity|Workers went on strike in solidarity.|Dělníci stávkovali ze solidarity.
+stagnation|The economy is in a period of stagnation.|Ekonomika je v období stagnace.
+stakeholder|All stakeholders were invited to the meeting.|Na schůzku byly pozvány všechny zainteresované strany.
+stigma|There is still a stigma attached to mental illness.|Na duševní nemoci stále ulpívá stigma.
+strain|The long hours put a strain on their marriage.|Dlouhá pracovní doba zatěžovala jejich manželství.
+subsidy|Farmers receive subsidies from the EU.|Zemědělci dostávají dotace od EU.
+surveillance|The building is under video surveillance.|Budova je pod kamerovým dohledem.
+sustainability|The company focuses on sustainability.|Firma se zaměřuje na udržitelnost.
+threshold|Prices have crossed a psychological threshold.|Ceny překročily psychologický práh.
+transparency|Citizens demand more transparency.|Občané požadují větší transparentnost.
+turmoil|The country was in political turmoil.|Země byla v politickém zmatku.
+turnover|The company has an annual turnover of ten million.|Firma má roční obrat deset milionů.
+unrest|There has been unrest in the capital.|V hlavním městě došlo k nepokojům.
+upheaval|Moving abroad was a huge upheaval for the children.|Stěhování do zahraničí bylo pro děti obrovským otřesem.
+validity|Some scientists question the validity of the study.|Někteří vědci zpochybňují platnost studie.
+venture|The joint venture was a great success.|Společný podnik byl velkým úspěchem.
+verdict|The jury reached a unanimous verdict.|Porota vynesla jednomyslný verdikt.
+viability|We doubt the viability of the project.|Pochybujeme o životaschopnosti projektu.
+vulnerability|The test revealed a vulnerability in the software.|Test odhalil zranitelnost softwaru.
+whereabouts|His whereabouts are unknown.|Jeho pobyt je neznámý.
+yield|This year's yield of wheat is lower.|Letošní úroda pšenice je nižší.
+zeal|She works with great zeal.|Pracuje s velkou horlivostí.
+abolish|Slavery was abolished in the 19th century.|Otroctví bylo zrušeno v 19. století.
+accommodate|The hotel can accommodate 200 guests.|Hotel může ubytovat 200 hostů.
+accumulate|Dust accumulates quickly in this room.|Prach se v této místnosti rychle hromadí.
+adhere to|All members must adhere to the rules.|Všichni členové musí dodržovat pravidla.
+advocate|She advocates equal rights for women.|Prosazuje rovná práva pro ženy.
+aggravate|Stress can aggravate the symptoms.|Stres může příznaky zhoršit.
+alleviate|The medicine helps to alleviate the pain.|Lék pomáhá zmírnit bolest.
+allocate|More money will be allocated to schools.|Školám bude přiděleno víc peněz.
+amend|The law was amended last year.|Zákon byl loni pozměněn.
+amplify|The microphone amplifies her voice.|Mikrofon zesiluje její hlas.
+articulate|He found it hard to articulate his feelings.|Bylo pro něj těžké vyjádřit své pocity.
+ascertain|The police are trying to ascertain the cause of the fire.|Policie se snaží zjistit příčinu požáru.
+aspire|She aspires to become a judge.|Touží stát se soudkyní.
+assert|He asserted that he was innocent.|Tvrdil, že je nevinný.
+attain|Few students attain such high grades.|Jen málo studentů dosáhne tak dobrých známek.
+attribute|Doctors attribute the illness to poor diet.|Lékaři připisují nemoc špatné stravě.
+augment|He works evenings to augment his income.|Večer pracuje, aby si zvýšil příjem.
+bolster|The good news bolstered her confidence.|Dobrá zpráva posílila její sebevědomí.
+circumvent|They tried to circumvent the rules.|Snažili se obejít pravidla.
+clamp down on|The police are clamping down on illegal parking.|Policie zakročuje proti nelegálnímu parkování.
+coerce|He was coerced into signing the contract.|Byl donucen smlouvu podepsat.
+coincide|My birthday coincides with the holiday.|Moje narozeniny připadají na svátek.
+commemorate|A statue was built to commemorate the victims.|Na památku obětí byla postavena socha.
+compile|We compiled a list of all members.|Sestavili jsme seznam všech členů.
+comply|All products must comply with safety standards.|Všechny výrobky musí splňovat bezpečnostní normy.
+comprise|The course comprises ten lessons.|Kurz se skládá z deseti lekcí.
+concede|He conceded that he had made a mistake.|Připustil, že udělal chybu.
+condemn|The attack was condemned by world leaders.|Útok odsoudili světoví lídři.
+condone|We cannot condone violence of any kind.|Nemůžeme tolerovat násilí jakéhokoli druhu.
+constitute|Women constitute half of the workforce.|Ženy tvoří polovinu pracovní síly.
+contemplate|She is contemplating a career change.|Zvažuje změnu kariéry.
+contend|Critics contend that the plan will fail.|Kritici tvrdí, že plán selže.
+convey|Words cannot convey how grateful I am.|Slova nedokážou vyjádřit, jak jsem vděčný(á).
+corroborate|A witness corroborated her story.|Svědek potvrdil její výpověď.
+counteract|The drug counteracts the effects of the poison.|Lék působí proti účinkům jedu.
+curb|The government wants to curb inflation.|Vláda chce omezit inflaci.
+curtail|The trip was curtailed because of the storm.|Výlet byl kvůli bouři zkrácen.
+deem|The building was deemed unsafe.|Budova byla považována za nebezpečnou.
+deflect|He tried to deflect attention from his mistakes.|Snažil se odvést pozornost od svých chyb.
+delegate|A good manager knows how to delegate.|Dobrý manažer umí delegovat.
+denounce|The minister denounced the violence.|Ministr odsoudil násilí.
+deplete|Overfishing has depleted fish stocks.|Nadměrný rybolov vyčerpal zásoby ryb.
+deprive|The prisoners were deprived of sleep.|Vězni byli připraveni o spánek.
+derive|Many English words are derived from Latin.|Mnoho anglických slov je odvozeno z latiny.
+deteriorate|Her health deteriorated rapidly.|Její zdraví se rychle zhoršovalo.
+deter|The cameras deter thieves.|Kamery odrazují zloděje.
+devise|They devised a clever plan.|Vymysleli chytrý plán.
+diminish|The pain will diminish over time.|Bolest časem zeslábne.
+discern|I could discern a figure in the fog.|V mlze jsem rozeznal(a) postavu.
+disclose|The company refused to disclose the details.|Firma odmítla zveřejnit podrobnosti.
+discredit|The newspaper tried to discredit the politician.|Noviny se snažily politika zdiskreditovat.
+disperse|The police dispersed the crowd.|Policie rozehnala dav.
+disrupt|The strike disrupted train services.|Stávka narušila železniční dopravu.
+dissuade|I tried to dissuade him from leaving.|Snažil(a) jsem se mu odchod rozmluvit.
+divert|Traffic was diverted because of the accident.|Doprava byla kvůli nehodě odkloněna.
+dwell on|Don't dwell on your mistakes.|Nezabývej se pořád svými chybami.
+elicit|The question elicited no response.|Otázka nevyvolala žádnou odpověď.
+embark on|She embarked on a new career.|Pustila se do nové kariéry.
+embrace|The company embraced the new technology.|Firma novou technologii přijala.
+endorse|The party endorsed her as their candidate.|Strana ji podpořila jako svou kandidátku.
+endure|They had to endure years of poverty.|Museli snášet roky chudoby.
+enhance|Good lighting enhances the room.|Dobré osvětlení místnost zkrášlí.
+entail|What does the job entail?|Co ta práce obnáší?
+envisage|We envisage opening a second shop next year.|Předpokládáme, že příští rok otevřeme druhý obchod.
+eradicate|The disease has been eradicated.|Nemoc byla vymýcena.
+escalate|The conflict escalated quickly.|Konflikt rychle eskaloval.
+evoke|The song evokes memories of my childhood.|Píseň vyvolává vzpomínky na mé dětství.
+exacerbate|The drought exacerbated the food crisis.|Sucho zhoršilo potravinovou krizi.
+exaggerate|Don't exaggerate, it wasn't that bad.|Nepřeháněj, nebylo to tak hrozné.
+exempt|Children are exempt from the fee.|Děti jsou od poplatku osvobozeny.
+exert|The lobby exerts strong pressure on politicians.|Lobby vyvíjí na politiky silný tlak.
+exploit|The workers were exploited for years.|Dělníci byli léta vykořisťováni.
+facilitate|The new software facilitates communication.|Nový software usnadňuje komunikaci.
+fluctuate|Prices fluctuate from month to month.|Ceny kolísají měsíc od měsíce.
+forfeit|If you cancel, you forfeit the deposit.|Pokud zrušíš, přijdeš o zálohu.
+formulate|We need to formulate a clear strategy.|Musíme formulovat jasnou strategii.
+foster|The school fosters creativity.|Škola podporuje kreativitu.
+frustrate|The rain frustrated our plans.|Déšť zmařil naše plány.
+hamper|Bad weather hampered the rescue.|Špatné počasí brzdilo záchranu.
+harness|We must harness the power of the sun.|Musíme využít sílu slunce.
+hinder|The injury hindered his progress.|Zranění brzdilo jeho pokrok.
+impair|Alcohol impairs your judgement.|Alkohol zhoršuje úsudek.
+impede|Fallen trees impeded traffic.|Popadané stromy bránily dopravě.
+implement|The new rules will be implemented in May.|Nová pravidla budou zavedena v květnu.
+incur|The company incurred heavy losses.|Firma utrpěla velké ztráty.
+induce|The drug may induce sleepiness.|Lék může vyvolat ospalost.
+infer|What can we infer from these results?|Co můžeme z těchto výsledků vyvodit?
+infringe|The law infringes on our freedom.|Zákon porušuje naši svobodu.
+instigate|Who instigated the fight?|Kdo vyvolal tu rvačku?
+intervene|The teacher intervened to stop the argument.|Učitel zasáhl, aby hádku ukončil.
+jeopardise|One mistake could jeopardise the whole project.|Jedna chyba by mohla ohrozit celý projekt.
+lament|Older people often lament the loss of traditions.|Starší lidé často naříkají nad ztrátou tradic.
+legitimise|The election legitimised the new government.|Volby legitimizovaly novou vládu.
+linger|The smell of smoke lingered for days.|Zápach kouře přetrvával několik dní.
+mitigate|Trees help to mitigate the effects of heat.|Stromy pomáhají zmírnit účinky horka.
+mobilise|The party mobilised thousands of volunteers.|Strana zmobilizovala tisíce dobrovolníků.
+necessitate|The changes will necessitate new training.|Změny si vyžádají nové školení.
+nurture|Parents should nurture their children's talents.|Rodiče by měli rozvíjet talent svých dětí.
+obscure|Clouds obscured the view.|Mraky zakryly výhled.
+offset|The higher costs were offset by increased sales.|Vyšší náklady byly vyrovnány vyššími prodeji.
+outweigh|The benefits outweigh the risks.|Přínosy převažují nad riziky.
+overhaul|The tax system needs a complete overhaul.|Daňový systém potřebuje úplné přepracování.
+overlook|It is easy to overlook small details.|Je snadné přehlédnout drobné detaily.
+override|Safety overrides all other concerns.|Bezpečnost má přednost před vším ostatním.
+overturn|The court overturned the decision.|Soud rozhodnutí zvrátil.
+perpetuate|The media often perpetuate stereotypes.|Média často udržují stereotypy.
+persevere|If you persevere, you will succeed.|Když vytrváš, uspěješ.
+pertain to|The rules pertain to all employees.|Pravidla se týkají všech zaměstnanců.
+pinpoint|Engineers pinpointed the cause of the failure.|Inženýři přesně určili příčinu poruchy.
+plead|He pleaded guilty to the charges.|Přiznal se k obviněním.
+ponder|She pondered the question for a long time.|Dlouho nad tou otázkou přemítala.
+precede|A short speech preceded the dinner.|Večeři předcházel krátký projev.
+preclude|His injury precludes him from playing.|Zranění mu znemožňuje hrát.
+prevail|In the end, common sense prevailed.|Nakonec zvítězil zdravý rozum.
+procure|The army procured new equipment.|Armáda opatřila nové vybavení.
+prohibit|Smoking is prohibited in the building.|V budově je kouření zakázáno.
+proliferate|Fake news proliferates on social media.|Falešné zprávy se na sociálních sítích množí.
+prompt|The accident prompted a new safety campaign.|Nehoda podnítila novou bezpečnostní kampaň.
+reconcile|It is hard to reconcile work and family.|Je těžké sladit práci a rodinu.
+rectify|We will rectify the mistake immediately.|Chybu okamžitě napravíme.
+refrain from|Please refrain from smoking.|Zdržte se prosím kouření.
+refute|She refuted the allegations.|Vyvrátila obvinění.
+reinforce|The experience reinforced her belief.|Ta zkušenost posílila její přesvědčení.
+relinquish|He refused to relinquish control.|Odmítl vzdát se kontroly.
+reprimand|He was reprimanded for being late.|Byl pokárán za pozdní příchod.
+resent|She resented being treated like a child.|Nesla nelibě, že s ní jednají jako s dítětem.
+retain|The company wants to retain its best staff.|Firma si chce udržet své nejlepší zaměstnance.
+retrieve|I managed to retrieve the lost files.|Podařilo se mi získat zpět ztracené soubory.
+revoke|His licence was revoked.|Jeho licence byla odebrána.
+scrutinise|The committee will scrutinise the plans.|Výbor plány důkladně prozkoumá.
+shun|After the scandal he was shunned by his friends.|Po skandálu se mu přátelé vyhýbali.
+soar|House prices have soared.|Ceny domů prudce stouply.
+speculate|It is too early to speculate about the cause.|Je příliš brzy spekulovat o příčině.
+stipulate|The contract stipulates a three-month notice period.|Smlouva stanoví tříměsíční výpovědní lhůtu.
+streamline|The company streamlined its processes.|Firma zefektivnila své procesy.
+substantiate|Can you substantiate your claim?|Můžete své tvrzení doložit?
+succumb|He finally succumbed to temptation.|Nakonec podlehl pokušení.
+supersede|The old model has been superseded.|Starý model byl nahrazen.
+sustain|The economy cannot sustain this growth.|Ekonomika nemůže tento růst udržet.
+tackle|We must tackle the problem of homelessness.|Musíme řešit problém bezdomovectví.
+thrive|The business is thriving.|Podniku se daří.
+undermine|The scandal undermined public trust.|Skandál podkopal důvěru veřejnosti.
+underpin|Research underpins all our decisions.|Výzkum je základem všech našich rozhodnutí.
+underscore|The accident underscores the need for better roads.|Nehoda zdůrazňuje potřebu lepších silnic.
+uphold|The court upheld the original verdict.|Soud potvrdil původní rozsudek.
+validate|The results were validated by another lab.|Výsledky ověřila jiná laboratoř.
+waive|The bank waived the fee.|Banka poplatek prominula.
+wane|Interest in the project began to wane.|Zájem o projekt začal slábnout.
+withstand|The building can withstand earthquakes.|Budova dokáže odolat zemětřesení.
+yield to|He refused to yield to pressure.|Odmítl ustoupit tlaku.
+abrupt|The meeting came to an abrupt end.|Schůzka náhle skončila.
+adamant|She was adamant that she was right.|Neústupně trvala na tom, že má pravdu.
+adept|He is adept at solving problems.|Je zběhlý v řešení problémů.
+adverse|The drug has no adverse effects.|Lék nemá žádné nežádoucí účinky.
+affluent|They live in an affluent suburb.|Žijí v zámožném předměstí.
+ambivalent|I feel ambivalent about the new job.|Z nové práce mám smíšené pocity.
+amiable|He is an amiable young man.|Je to přívětivý mladý muž.
+apprehensive|She was apprehensive about the exam.|Měla ze zkoušky obavy.
+arbitrary|The decision seemed completely arbitrary.|Rozhodnutí se zdálo úplně svévolné.
+astute|She is an astute businesswoman.|Je bystrá podnikatelka.
+authentic|The restaurant serves authentic Italian food.|Restaurace podává autentické italské jídlo.
+benevolent|He was a benevolent ruler.|Byl to laskavý vládce.
+blatant|That is a blatant lie!|To je nestoudná lež!
+candid|Let me be candid with you.|Dovol mi, abych byl(a) upřímný(á).
+coherent|He was too tired to give a coherent answer.|Byl příliš unavený, aby dal souvislou odpověď.
+commendable|Her honesty is commendable.|Její poctivost je chvályhodná.
+compelling|She made a compelling argument.|Předložila přesvědčivý argument.
+comprehensive|The guide gives a comprehensive overview.|Průvodce podává komplexní přehled.
+conducive|The quiet room is conducive to studying.|Klidná místnost je příznivá pro učení.
+conscientious|She is a conscientious worker.|Je svědomitá pracovnice.
+conspicuous|He felt conspicuous in his bright suit.|Ve svém nápadném obleku si připadal okatě.
+contentious|Immigration is a contentious issue.|Přistěhovalectví je sporné téma.
+credible|We need a credible witness.|Potřebujeme věrohodného svědka.
+cumbersome|The old system is slow and cumbersome.|Starý systém je pomalý a těžkopádný.
+daunting|Starting again was a daunting prospect.|Začít znovu byla skličující vyhlídka.
+detrimental|Smoking is detrimental to your health.|Kouření škodí tvému zdraví.
+diligent|He is a diligent student.|Je to pilný student.
+discreet|Please be discreet about this.|Buď prosím v tomhle diskrétní.
+dubious|The offer sounds dubious.|Nabídka zní pochybně.
+elusive|Success remained elusive.|Úspěch zůstával nepolapitelný.
+eminent|He is an eminent scientist.|Je to význačný vědec.
+empirical|There is no empirical evidence for this.|Pro to neexistuje žádný empirický důkaz.
+exemplary|Her conduct was exemplary.|Její chování bylo příkladné.
+exhaustive|The list is not exhaustive.|Seznam není úplný.
+explicit|The instructions were quite explicit.|Pokyny byly zcela výslovné.
+far-fetched|The story sounds rather far-fetched.|Ten příběh zní dost přitaženě za vlasy.
+feasible|Is it feasible to finish by Friday?|Dá se to stihnout do pátku?
+fervent|She is a fervent supporter of the club.|Je vášnivou fanynkou klubu.
+futile|All our efforts were futile.|Všechno naše úsilí bylo marné.
+gullible|He is so gullible that he believes everything.|Je tak důvěřivý, že všemu věří.
+hazardous|The chemicals are hazardous to health.|Chemikálie jsou zdraví nebezpečné.
+imminent|The storm is imminent.|Bouře je bezprostředně na spadnutí.
+impartial|A judge must be impartial.|Soudce musí být nestranný.
+impeccable|His English is impeccable.|Jeho angličtina je bezvadná.
+implicit|There was an implicit threat in his words.|V jeho slovech byla skrytá hrozba.
+inadvertent|It was an inadvertent mistake.|Byla to neúmyslná chyba.
+incessant|The incessant noise drove me mad.|Neustálý hluk mě přiváděl k šílenství.
+indispensable|A good dictionary is indispensable.|Dobrý slovník je nepostradatelný.
+inherent|There are risks inherent in every investment.|Každá investice s sebou nese riziko.
+innate|She has an innate sense of rhythm.|Má vrozený smysl pro rytmus.
+insightful|It was an insightful comment.|To byla bystrá poznámka.
+intricate|The carpet has an intricate pattern.|Koberec má spletitý vzor.
+intrinsic|Art has intrinsic value.|Umění má vnitřní hodnotu.
+judicious|We need a judicious use of resources.|Potřebujeme uvážlivé využívání zdrojů.
+lenient|The judge was too lenient.|Soudce byl příliš shovívavý.
+lucrative|It is a very lucrative business.|Je to velmi výnosný byznys.
+meticulous|She is meticulous about details.|Na detaily je velmi pečlivá.
+mundane|He was tired of his mundane job.|Měl dost své všední práce.
+negligent|The hospital was found negligent.|Nemocnice byla shledána nedbalou.
+notorious|The area is notorious for crime.|Čtvrť je nechvalně známá kriminalitou.
+oblivious|He was oblivious to the danger.|Nebezpečí si vůbec nevšímal.
+obsolete|This technology is now obsolete.|Tato technologie je dnes zastaralá.
+ominous|There was an ominous silence.|Panovalo zlověstné ticho.
+pervasive|Corruption is pervasive in the system.|Korupce je v systému všudypřítomná.
+plausible|Her explanation sounds plausible.|Její vysvětlení zní věrohodně.
+pragmatic|We need a pragmatic approach.|Potřebujeme pragmatický přístup.
+precarious|Their financial situation is precarious.|Jejich finanční situace je nejistá.
+prevalent|The disease is prevalent in tropical regions.|Nemoc je rozšířená v tropických oblastech.
+prolific|He was a prolific writer.|Byl to plodný spisovatel.
+prominent|She is a prominent lawyer.|Je to přední právnička.
+prudent|It would be prudent to wait.|Bylo by rozumné počkat.
+redundant|Two hundred workers were made redundant.|Dvě stě dělníků bylo propuštěno.
+resilient|Children are often more resilient than adults.|Děti jsou často odolnější než dospělí.
+robust|The economy remains robust.|Ekonomika zůstává silná.
+scrupulous|He is scrupulous about paying his debts.|Je úzkostlivě svědomitý ve splácení dluhů.
+seamless|The transition was seamless.|Přechod proběhl hladce.
+spontaneous|The audience burst into spontaneous applause.|Publikum propuklo ve spontánní potlesk.
+stringent|The rules are very stringent.|Pravidla jsou velmi přísná.
+subtle|There is a subtle difference between the two words.|Mezi těmi dvěma slovy je jemný rozdíl.
+superficial|His knowledge is rather superficial.|Jeho znalosti jsou spíš povrchní.
+susceptible|Young children are susceptible to infections.|Malé děti jsou náchylné k infekcím.
+tangible|We need tangible results.|Potřebujeme hmatatelné výsledky.
+tedious|Filling in forms is tedious.|Vyplňování formulářů je únavné.
+tentative|We made a tentative agreement.|Uzavřeli jsme předběžnou dohodu.
+tenacious|She is tenacious and never gives up.|Je houževnatá a nikdy se nevzdává.
+transient|The pain is only transient.|Bolest je jen přechodná.
+trivial|Don't worry about such trivial matters.|Nedělej si starosti s takovými maličkostmi.
+unprecedented|The crisis is unprecedented.|Krize je bezprecedentní.
+viable|Is this a viable alternative?|Je to životaschopná alternativa?
+vigilant|Stay vigilant at all times.|Zůstaňte vždy ostražití.
+volatile|The situation is highly volatile.|Situace je velmi nestálá.
+vulnerable|Elderly people are particularly vulnerable.|Starší lidé jsou obzvlášť zranitelní.
+accordingly|He was treated accordingly.|Podle toho s ním bylo zacházeno.
+admittedly|Admittedly, the plan has some weaknesses.|Nutno přiznat, že plán má určité slabiny.
+albeit|He agreed, albeit reluctantly.|Souhlasil, byť neochotně.
+arguably|She is arguably the best player in the world.|Je pravděpodobně nejlepší hráčkou na světě.
+conversely|Some people like the heat; conversely, others hate it.|Někteří lidé mají rádi horko, jiní ho naopak nesnášejí.
+consequently|He was ill and consequently missed the exam.|Byl nemocný, a proto zmeškal zkoušku.
+furthermore|The flat is cheap; furthermore, it is close to work.|Byt je levný a navíc je blízko práce.
+hence|The road was closed, hence the delay.|Silnice byla uzavřená, odtud to zpoždění.
+inevitably|Inevitably, prices will rise.|Ceny nevyhnutelně porostou.
+likewise|She is generous, and likewise her husband.|Je štědrá a stejně tak její manžel.
+moreover|The plan is cheap; moreover, it is easy.|Plán je levný, a kromě toho snadný.
+nevertheless|It was raining; nevertheless, we went out.|Pršelo, nicméně jsme šli ven.
+nonetheless|The task was difficult; nonetheless, they finished it.|Úkol byl těžký, přesto ho dokončili.
+notwithstanding|Notwithstanding the bad weather, the event was a success.|Navzdory špatnému počasí měla akce úspěch.
+presumably|Presumably, he forgot about the meeting.|Pravděpodobně na schůzku zapomněl.
+seemingly|It was a seemingly simple question.|Byla to zdánlivě jednoduchá otázka.
+thereby|He signed the contract, thereby accepting the terms.|Podepsal smlouvu, a tím přijal podmínky.
+whereas|He likes coffee, whereas she prefers tea.|On má rád kávu, zatímco ona dává přednost čaji.
+whereby|We set up a system whereby everyone can vote online.|Zavedli jsme systém, podle něhož může každý hlasovat online.
+in the wake of|In the wake of the scandal, the minister resigned.|Po skandálu ministr odstoupil.
+on the grounds that|He was refused entry on the grounds that he had no visa.|Byl mu odepřen vstup s odůvodněním, že nemá vízum.
+with regard to|With regard to your question, I will reply tomorrow.|Pokud jde o vaši otázku, odpovím zítra.
+in light of|In light of the new evidence, the case was reopened.|S ohledem na nové důkazy byl případ znovu otevřen.
+by virtue of|She got the job by virtue of her experience.|Práci získala díky své praxi.
+in accordance with|The work was done in accordance with the rules.|Práce byla provedena v souladu s pravidly.
+on behalf of|I am writing on behalf of my client.|Píšu jménem svého klienta.
+in the absence of|In the absence of the director, I will chair the meeting.|V nepřítomnosti ředitele povedu schůzi já.
+for the sake of|They stayed together for the sake of the children.|Zůstali spolu kvůli dětem.
+at the expense of|He succeeded at the expense of his health.|Uspěl na úkor svého zdraví.
+to the extent that|The noise increased to the extent that we had to leave.|Hluk zesílil do té míry, že jsme museli odejít.
+bear in mind|Bear in mind that the shops close early on Sundays.|Měj na paměti, že obchody v neděli zavírají brzy.
+come to terms with|It took her years to come to terms with the loss.|Trvalo jí roky, než se se ztrátou smířila.
+take into account|You should take the costs into account.|Měl(a) bys vzít v úvahu náklady.
+draw a conclusion|It is too early to draw a conclusion.|Je příliš brzy vyvodit závěr.
+raise awareness|The campaign aims to raise awareness of climate change.|Kampaň má zvýšit povědomí o změně klimatu.
+pose a threat|The virus poses a threat to public health.|Virus představuje hrozbu pro veřejné zdraví.
+play it by ear|We have no fixed plan, so let's play it by ear.|Nemáme pevný plán, tak budeme improvizovat.
+cut corners|Don't cut corners when it comes to safety.|Na bezpečnosti nešetři.
+get the hang of|After a few days you'll get the hang of it.|Po pár dnech se do toho dostaneš.
+keep a low profile|After the scandal he kept a low profile.|Po skandálu se nevystrkoval.
+make ends meet|Many families struggle to make ends meet.|Mnoho rodin má problém vyjít s penězi.
+miss the point|I think you have missed the point.|Myslím, že jsi nepochopil(a) podstatu.
+pull your weight|Everyone in the team must pull their weight.|Každý v týmu musí přiložit ruku k dílu.
+take for granted|We often take our health for granted.|Své zdraví často bereme jako samozřejmost.
+weigh up|You need to weigh up the pros and cons.|Musíš zvážit výhody a nevýhody.
+iron out|We still need to iron out a few problems.|Ještě musíme vyřešit pár problémů.
+phase out|Petrol cars will be phased out.|Auta na benzín budou postupně vyřazena.
+rule out|The police have ruled out murder.|Policie vyloučila vraždu.
+stem from|His problems stem from his childhood.|Jeho problémy pramení z dětství.
+brush up on|I need to brush up on my French.|Musím si oprášit francouzštinu.
+fall through|The deal fell through at the last minute.|Obchod na poslední chvíli zkrachoval.
+follow through|It's easy to make plans, but hard to follow through.|Plány je snadné dělat, ale těžké je dotáhnout.
+gloss over|The report glosses over the main problems.|Zpráva hlavní problémy zamlčuje.
+step down|The CEO stepped down after the crisis.|Generální ředitel po krizi odstoupil.
+the bottom line|The bottom line is that we need more money.|Podstata věci je, že potřebujeme víc peněz.
+a double-edged sword|Social media is a double-edged sword.|Sociální sítě jsou dvousečná zbraň.
+the tip of the iceberg|These cases are just the tip of the iceberg.|Tyto případy jsou jen špičkou ledovce.
+a vicious circle|Poverty and poor health form a vicious circle.|Chudoba a špatné zdraví tvoří bludný kruh.
+a grey area|The use of AI in schools is still a grey area.|Využití AI ve školách je stále šedou zónou.
+a blessing in disguise|Losing that job was a blessing in disguise.|Ztráta té práce bylo štěstí v neštěstí.
+a wake-up call|The flood was a wake-up call for the town.|Povodeň byla pro město varovným signálem.
+common ground|We need to find some common ground.|Musíme najít společnou řeč.
+the status quo|Many people prefer the status quo.|Mnoho lidí dává přednost současnému stavu.
+a catch-22|It's a catch-22: no job without experience, no experience without a job.|Je to bezvýchodná situace: bez praxe nedostaneš práci a bez práce nezískáš praxi.
+hindsight|With hindsight, I should have said no.|Zpětně vzato jsem měl(a) říct ne.
+the last straw|His rude comment was the last straw.|Jeho hrubá poznámka byla poslední kapkou.
+a red herring|The missing key was a red herring.|Chybějící klíč byl falešnou stopou.
+a learning curve|There is a steep learning curve with this software.|S tímto softwarem je ze začátku hodně učení.
+a turning point|The meeting was a turning point in her career.|Setkání bylo bodem obratu v její kariéře.
+the benefit of the doubt|I'll give him the benefit of the doubt.|Budu mu věřit, dokud se neprokáže opak.
+by and large|By and large, the trip was a success.|Celkově vzato byl výlet úspěšný.
+in the long run|In the long run, it will save money.|Z dlouhodobého hlediska to ušetří peníze.
+on the verge of|The company is on the verge of bankruptcy.|Firma je na pokraji bankrotu.
+off the record|Off the record, he admitted the mistake.|Neoficiálně chybu přiznal.
+to a certain extent|To a certain extent, I agree with you.|Do určité míry s tebou souhlasím.
+in retrospect|In retrospect, it was the right decision.|Zpětně to bylo správné rozhodnutí.
+at stake|Thousands of jobs are at stake.|V sázce jsou tisíce pracovních míst.
+up to date|Keep your software up to date.|Udržuj svůj software aktuální.
+out of the blue|She called me out of the blue.|Zavolala mi z čistého nebe.
+under way|Preparations are already under way.|Přípravy už probíhají.

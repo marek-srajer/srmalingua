@@ -1,0 +1,24 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const click=async(t)=>p.evaluate((t)=>{const b=[...document.querySelectorAll('button')].filter(x=>x.textContent.trim().includes(t)&&!x.disabled&&x.offsetParent);const e=b[0];if(e){e.click();return true}return false},t);
+const txt=()=>p.evaluate(()=>document.body.innerText);
+// založení cechu stojí 100 XP – testovací uživatel jich dostane 500, jinak je tlačítko „Založit za“ zakázané
+const base=require('./run3.js.user.json');
+global.apiHook=async(u)=>u.pathname.includes('auth.php')&&u.search.includes('action=me')?{ok:true,user:{...base,role:process.env.ROLE,xp:500,tourDone:true,tourV:Number(process.env.TOURV||0)}}:null;
+await p.reload({waitUntil:'networkidle0'}); await sleep(1200);
+await p.evaluate(()=>{window.confirm=()=>false;window.alert=()=>{};});
+const R={};
+await click('Komunita'); await sleep(600); await click('👥 Přátelé'); await sleep(600);
+R.odebrat=await click('Odebrat'); await sleep(300); let t=await txt();
+R.dlg=t.includes('Odebrat Jana z přátel?');
+await p.keyboard.press('Escape'); await sleep(200); R.escClosed=!(await txt()).includes('Odebrat Jana z přátel?'); R.noPost=!(global.socialPosts||[]).some(x=>x.includes('friend_remove'));
+await click('Odebrat'); await sleep(300); await click('Potvrdit'); await sleep(500);
+R.posted=(global.socialPosts||[]).some(x=>x.includes('friend_remove'));
+await click('🛡️ Cech'); await sleep(800);
+await p.type('input[placeholder^="Název cechu"]','Ahoj'); await click('Založit za'); await sleep(300);
+t=await txt(); R.guildDlg=t.includes('Založit cech „Ahoj“');
+R.style=await p.evaluate(()=>{const d=document.querySelector('[role=dialog]');return d&&getComputedStyle(d).backgroundColor+' '+getComputedStyle(d.firstChild).maxWidth});
+await click('Potvrdit'); await sleep(600); R.guildPosted=(global.guildPosts||[]).filter(x=>x.startsWith('?action=create'));
+console.log('DLG',JSON.stringify(R));
+const ok=[R.odebrat,R.dlg,R.escClosed,R.noPost,R.posted,R.guildDlg,!!R.style,R.guildPosted.length===1&&JSON.parse(R.guildPosted[0].slice('?action=create '.length)).name==='Ahoj'];
+if(ok.includes(false)) throw new Error('DLG FAIL '+JSON.stringify(ok)+' '+JSON.stringify(R));
+};

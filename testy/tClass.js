@@ -1,0 +1,12 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));const posts=[];const R={};
+p.on('request',r=>{if(r.url().includes('classes.php')&&r.method()==='POST')posts.push(r.url().split('?')[1]+' '+r.postData())});
+const click=async(t)=>p.evaluate((t)=>{const b=[...document.querySelectorAll('button')].filter(x=>x.textContent.trim().includes(t)&&!x.disabled&&x.offsetParent);if(b[0]){b[0].click();return true}return false},t);
+await click('Komunita');await sleep(600);R.tab=await click('🏫 Třída');console.log('tab',R.tab);await sleep(800);
+const t=await p.evaluate(()=>document.body.innerText);R.student=t.includes('Přidat se do třídy');R.teacher=t.includes('Moje třídy');console.log('student',R.student,'teacher',R.teacher);
+await p.type('input[placeholder^="Název třídy"]','8.A němčina');await click('Založit');await sleep(500);
+await p.type('input[placeholder^="Kód od učitele"]','k7pq2m');R.joinDisabled=await p.evaluate(()=>[...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='Přidat se').disabled);console.log('join disabled before consent',R.joinDisabled);
+await p.evaluate(()=>document.querySelector('input[type=checkbox]').click());await click('Přidat se');await sleep(500);
+console.log(JSON.stringify(posts));
+const ok=[R.tab,R.student,R.teacher,R.joinDisabled,posts.includes('action=create {"name":"8.A němčina","course":"de"}'),posts.includes('action=join {"code":"K7PQ2M"}')];
+if(ok.includes(false))throw new Error('CLASS FAIL '+JSON.stringify(ok)+' '+JSON.stringify(posts));
+};

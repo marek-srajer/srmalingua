@@ -1,0 +1,10 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ await p.setViewport({width:390,height:844});
+ await p.goto('http://test.local/?zobrazit=trezor',{waitUntil:'networkidle0'}); await sleep(1500);
+ const R=await p.evaluate(()=>({sw:!!document.querySelector('[aria-label="Jazyk Trezoru slovíček"]'), url:location.search}));
+ console.log('opened in trezor with switcher', R.sw, 'param removed', R.url==='');
+ await p.evaluate(()=>{const g=document.querySelector('[aria-label="Jazyk Trezoru slovíček"]');[...g.querySelectorAll('button')].find(b=>b.textContent.includes('Angličtina')).click();}); await sleep(2500);
+ R.switchUrl=p.url(); R.stillTrezor=await p.evaluate(()=>!!document.querySelector('[aria-label="Jazyk Trezoru slovíček"]')); R.pressed=await p.evaluate(()=>document.querySelector('[aria-label="Jazyk Trezoru slovíček"] [aria-pressed="true"]')?.textContent);
+ console.log('VAULT',JSON.stringify(R));
+ if(!R.sw||R.url!==''||!R.switchUrl.endsWith('/?kurz=en')||!R.stillTrezor||!/Angličtina/.test(R.pressed||'')) throw new Error('VAULT FAIL '+JSON.stringify(R));
+};

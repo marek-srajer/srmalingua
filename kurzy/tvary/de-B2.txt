@@ -1,0 +1,444 @@
+die Bedingung|Pl. die Bedingungen|okolnost
+die Herausforderung|Pl. die Herausforderungen|
+die Auswirkung|Pl. die Auswirkungen|účinek
+der Einfluss|Pl. die Einflüsse|
+die Maßnahme|Pl. die Maßnahmen|
+der Ansatz|Pl. die Ansätze|nástavec; náznak
+die Annahme|Pl. die Annahmen|příjem (zásilky)
+die Behauptung|Pl. die Behauptungen|
+die Begründung|Pl. die Begründungen|
+der Beweis|Pl. die Beweise|
+die Schlussfolgerung|Pl. die Schlussfolgerungen|
+der Zusammenhang|Pl. die Zusammenhänge|
+der Widerspruch|Pl. die Widersprüche|nesouhlas, odvolání
+die Einschätzung|Pl. die Einschätzungen|
+die Bewertung|Pl. die Bewertungen|recenze (online)
+die Stellungnahme|Pl. die Stellungnahmen|postoj
+der Kompromiss|Pl. die Kompromisse|
+die Übereinstimmung|Pl. die Übereinstimmungen|soulad
+die Ablehnung|Pl. die Ablehnungen|
+die Zustimmung|Pl. die Zustimmungen|
+der Einwand|Pl. die Einwände|
+die Ausnahme|Pl. die Ausnahmen|
+die Tatsache|Pl. die Tatsachen|fakt
+der Aspekt|Pl. die Aspekte|
+der Gesichtspunkt|Pl. die Gesichtspunkte|
+die Perspektive|Pl. die Perspektiven|
+das Ausmaß|Pl. die Ausmaße|
+die Tendenz|Pl. die Tendenzen|
+der Fortschritt|Pl. die Fortschritte|
+die Veränderung|Pl. die Veränderungen|
+der Wandel|jen j. č.|
+die Globalisierung|jen j. č.|
+die Digitalisierung|jen j. č.|
+die Nachhaltigkeit|jen j. č.|
+der Verbraucher|Pl. die Verbraucher|
+die Gleichberechtigung|jen j. č.|
+die Vielfalt|jen j. č.|
+die Ungleichheit|Pl. die Ungleichheiten|
+die Gerechtigkeit|jen j. č.|
+die Sicherheit|Pl. die Sicherheiten|jistota; záruka (u úvěru)
+die Verwaltung|Pl. die Verwaltungen|
+die Vorschrift|Pl. die Vorschriften|
+die Verordnung|Pl. die Verordnungen|předpis (od lékaře)
+der Beschluss|Pl. die Beschlüsse|
+die Verhandlung|Pl. die Verhandlungen|líčení (u soudu)
+das Abkommen|Pl. die Abkommen|
+die Vereinbarung|Pl. die Vereinbarungen|dohoda
+die Klausel|Pl. die Klauseln|
+der Anspruch|Pl. die Ansprüche|požadavek, nárok
+die Haftung|jen j. č.|
+der Schaden|Pl. die Schäden|poškození
+der Ersatz|jen j. č.|
+die Kündigungsfrist|Pl. die Kündigungsfristen|
+der Rechtsanwalt|Pl. die Rechtsanwälte|
+der Richter|Pl. die Richter|
+das Urteil|Pl. die Urteile|úsudek, posudek
+die Klage|Pl. die Klagen|nářek, stížnost
+der Datenschutz|jen j. č.|
+die Bilanz|Pl. die Bilanzen|
+der Umsatz|Pl. die Umsätze|
+die Investition|Pl. die Investitionen|
+die Konkurrenz|jen j. č.|soutěž
+der Wettbewerbsvorteil|Pl. die Wettbewerbsvorteile|
+die Nachfrage|Pl. die Nachfragen|dotaz
+der Lieferant|Pl. die Lieferanten|
+der Auftraggeber|Pl. die Auftraggeber|
+die Strategie|Pl. die Strategien|
+die Führungskraft|Pl. die Führungskräfte|
+das Personal|jen j. č.|
+die Belastung|Pl. die Belastungen|zatížení
+die Leistung|Pl. die Leistungen|služba, plnění
+die Effizienz|jen j. č.|účinnost
+die Kompetenz|Pl. die Kompetenzen|
+die Zuständigkeit|Pl. die Zuständigkeiten|
+die Verantwortlichkeit|Pl. die Verantwortlichkeiten|
+die Beförderung|Pl. die Beförderungen|
+die Karriere|Pl. die Karrieren|
+die Fortbildung|Pl. die Fortbildungen|
+die Arbeitsbedingungen|j. č. die Arbeitsbedingung|
+die Gewerkschaft|Pl. die Gewerkschaften|
+der Streik|Pl. die Streiks|
+die Selbstständigkeit|jen j. č.|nezávislost
+die Existenz|Pl. die Existenzen|
+die Forschungsergebnisse|j. č. das Forschungsergebnis|
+die Studie|Pl. die Studien|
+die Theorie|Pl. die Theorien|
+die Methode|Pl. die Methoden|
+die Analyse|Pl. die Analysen|rozbor
+die Quelle|Pl. die Quellen|pramen
+das Zitat|Pl. die Zitate|
+die Abschlussarbeit|Pl. die Abschlussarbeiten|
+der Abschnitt|Pl. die Abschnitte|odstavec, úsek
+die Zusammenfassung|Pl. die Zusammenfassungen|
+die Einleitung|Pl. die Einleitungen|zahájení
+der Schluss|Pl. die Schlüsse|konec
+der Begriff|Pl. die Begriffe|výraz
+die Definition|Pl. die Definitionen|
+die Fachsprache|Pl. die Fachsprachen|
+das Bewusstsein|jen j. č.|povědomí
+die Wahrnehmung|Pl. die Wahrnehmungen|
+die Vorstellungskraft|jen j. č.|
+die Überzeugung|Pl. die Überzeugungen|
+das Vorurteil|Pl. die Vorurteile|
+die Erwartung|Pl. die Erwartungen|
+die Befürchtung|Pl. die Befürchtungen|
+die Neigung|Pl. die Neigungen|náklon
+die Gewissheit|Pl. die Gewissheiten|
+die Unsicherheit|Pl. die Unsicherheiten|
+das Selbstbewusstsein|jen j. č.|
+die Anerkennung|Pl. die Anerkennungen|uznání (diplomu)
+die Rücksicht|jen j. č.|ohled
+die Toleranz|Pl. die Toleranzen|
+die Solidarität|jen j. č.|
+die Zuneigung|jen j. č.|
+die Eifersucht|jen j. č.|
+die Einsamkeit|jen j. č.|osamělost
+die Auseinandersetzung|Pl. die Auseinandersetzungen|
+das Missverständnis|Pl. die Missverständnisse|
+verhandeln|verhandelt · verhandelte · hat verhandelt|
+abschließen|schließt ab · schloss ab · hat abgeschlossen|zamknout; ukončit (studium)
+haften|haftet · haftete · hat gehaftet|lpět
+erstatten|erstattet · erstattete · hat erstattet|Anzeige erstatten = podat trestní oznámení
+investieren|investiert · investierte · hat investiert|
+finanzieren|finanziert · finanzierte · hat finanziert|
+ermöglichen|ermöglicht · ermöglichte · hat ermöglicht|
+beeinflussen|beeinflusst · beeinflusste · hat beeinflusst|
+bewirken|bewirkt · bewirkte · hat bewirkt|
+verursachen|verursacht · verursachte · hat verursacht|
+beitragen|trägt bei · trug bei · hat beigetragen|
+bevorzugen|bevorzugt · bevorzugte · hat bevorzugt|preferovat
+betonen|betont · betonte · hat betont|
+hervorheben|hebt hervor · hob hervor · hat hervorgehoben|zdůraznit
+erwähnen|erwähnt · erwähnte · hat erwähnt|
+darstellen|stellt dar · stellte dar · hat dargestellt|představovat (Das stellt ein Problem dar.)
+beurteilen|beurteilt · beurteilte · hat beurteilt|
+bewerten|bewertet · bewertete · hat bewertet|
+einschätzen|schätzt ein · schätzte ein · hat eingeschätzt|
+abwägen|wägt ab · wog ab · hat abgewogen|
+berücksichtigen|berücksichtigt · berücksichtigte · hat berücksichtigt|
+vernachlässigen|vernachlässigt · vernachlässigte · hat vernachlässigt|
+voraussetzen|setzt voraus · setzte voraus · hat vorausgesetzt|
+bezweifeln|bezweifelt · bezweifelte · hat bezweifelt|
+widerlegen|widerlegt · widerlegte · hat widerlegt|
+nachweisen|weist nach · wies nach · hat nachgewiesen|doložit
+belegen|belegt · belegte · hat belegt|obsadit; zapsat si (kurz)
+zusammenfassen|fasst zusammen · fasste zusammen · hat zusammengefasst|
+analysieren|analysiert · analysierte · hat analysiert|
+forschen|forscht · forschte · hat geforscht|
+erforschen|erforscht · erforschte · hat erforscht|
+definieren|definiert · definierte · hat definiert|
+zitieren|zitiert · zitierte · hat zitiert|
+anwenden|wendet an · wandte / wendete an · hat angewandt / angewendet|
+umsetzen|setzt um · setzte um · hat umgesetzt|
+durchführen|führt durch · führte durch · hat durchgeführt|
+gewährleisten|gewährleistet · gewährleistete · hat gewährleistet|
+optimieren|optimiert · optimierte · hat optimiert|
+delegieren|delegiert · delegierte · hat delegiert|
+koordinieren|koordiniert · koordinierte · hat koordiniert|
+beauftragen|beauftragt · beauftragte · hat beauftragt|
+befördern|befördert · beförderte · hat befördert|
+einstellen|stellt ein · stellte ein · hat eingestellt|zastavit (provoz)
+entlassen|entlässt · entließ · hat entlassen|propustit (z nemocnice)
+bewältigen|bewältigt · bewältigte · hat bewältigt|
+anpassen|passt an · passte an · hat angepasst|
+sich anpassen|passt sich an · passte sich an · hat sich angepasst|
+sich durchsetzen|setzt sich durch · setzte sich durch · hat sich durchgesetzt|
+sich einsetzen|setzt sich ein · setzte sich ein · hat sich eingesetzt|sich einsetzen für = zasazovat se o
+sich engagieren|engagiert sich · engagierte sich · hat sich engagiert|
+fördern|fördert · förderte · hat gefördert|těžit (uhlí)
+verbreiten|verbreitet · verbreitete · hat verbreitet|
+verringern|verringert · verringerte · hat verringert|
+vermeiden|vermeidet · vermied · hat vermieden|
+bekämpfen|bekämpft · bekämpfte · hat bekämpft|
+gefährden|gefährdet · gefährdete · hat gefährdet|
+bedrohen|bedroht · bedrohte · hat bedroht|
+regeln|regelt · regelte · hat geregelt|
+festlegen|legt fest · legte fest · hat festgelegt|určit
+vorschreiben|schreibt vor · schrieb vor · hat vorgeschrieben|
+verpflichten|verpflichtet · verpflichtete · hat verpflichtet|
+sich auswirken|wirkt sich aus · wirkte sich aus · hat sich ausgewirkt|
+sich ergeben|ergibt sich · ergab sich · hat sich ergeben|vzdát se (kapitulovat)
+sich herausstellen|stellt sich heraus · stellte sich heraus · hat sich herausgestellt|
+zurückführen|führt zurück · führte zurück · hat zurückgeführt|
+überwiegen|überwiegt · überwog · hat überwogen|
+übertreiben|übertreibt · übertrieb · hat übertrieben|
+andeuten|deutet an · deutete an · hat angedeutet|
+vorwerfen|wirft vor · warf vor · hat vorgeworfen|
+verteidigen|verteidigt · verteidigte · hat verteidigt|hájit
+überreden|überredet · überredete · hat überredet|
+ermutigen|ermutigt · ermutigte · hat ermutigt|
+respektieren|respektiert · respektierte · hat respektiert|
+schätzen|schätzt · schätzte · hat geschätzt|ocenit
+bewundern|bewundert · bewunderte · hat bewundert|
+beneiden|beneidet · beneidete · hat beneidet|
+verzeihen|verzeiht · verzieh · hat verziehen|prominout
+sich versöhnen|versöhnt sich · versöhnte sich · hat sich versöhnt|
+nachgeben|gibt nach · gab nach · hat nachgegeben|povolit (o materiálu)
+verzichten|verzichtet · verzichtete · hat verzichtet|verzichten auf = vzdát se čeho
+sich verlassen|verlässt sich · verließ sich · hat sich verlassen|sich verlassen auf = spolehnout se na
+zweifeln|zweifelt · zweifelte · hat gezweifelt|zweifeln an = pochybovat o
+begreifen|begreift · begriff · hat begriffen|
+wahrnehmen|nimmt wahr · nahm wahr · hat wahrgenommen|využít (příležitost)
+sich konzentrieren|konzentriert sich · konzentrierte sich · hat sich konzentriert|
+sich auskennen|kennt sich aus · kannte sich aus · hat sich ausgekannt|
+sich irren|irrt sich · irrte sich · hat sich geirrt|
+umweltfreundlich||ekologický
+wirtschaftlich||ekonomický; úsporný
+zuständig||oprávněný
+offensichtlich||zřejmě
+wesentlich||podstatně (wesentlich besser)
+entscheidend||rozhodný
+erheblich||podstatný
+zahlreich||početný
+vorläufig||předběžný
+dauerhaft||stálý
+vorübergehend||přechodný
+sachlich||objektivní
+ehrgeizig||ambiciózní
+vielseitig||mnohostranný
+bedeutend||značný
+offenbar||zřejmý
+hingegen||zato
+schließlich||konečně
+künftig||budoucí; příště
+bislang||doposud
+aufgrund|+ 2. pád|
+angesichts|+ 2. pád|
+bezüglich|+ 2. pád|
+hinsichtlich|+ 2. pád|co se týče
+mithilfe|+ 2. pád / mithilfe von + 3. pád|
+infolge|+ 2. pád|
+zugunsten|+ 2. pád|
+anstatt|+ 2. pád; anstatt zu + inf.|namísto
+gemäß|+ 3. pád (často za podst. jm.)|
+sofern|vedlejší věta, sloveso na konec|
+indem|vedlejší věta, sloveso na konec|
+sodass|vedlejší věta, sloveso na konec|
+wohingegen|vedlejší věta, sloveso na konec|
+zumal|vedlejší věta, sloveso na konec|
+die Ressource|Pl. die Ressourcen|
+der Rohstoff|Pl. die Rohstoffe|
+die Emission|Pl. die Emissionen|emise (cenných papírů)
+der Treibhauseffekt|jen j. č.|
+die Erwärmung|jen j. č.|
+der Umweltschutz|jen j. č.|
+die Artenvielfalt|jen j. č.|
+die Dürre|Pl. die Dürren|
+die Überschwemmung|Pl. die Überschwemmungen|záplava
+die Katastrophe|Pl. die Katastrophen|pohroma
+die Verschwendung|jen j. č.|
+der Verbrauch|jen j. č.|
+die Solarenergie|jen j. č.|
+die Windkraft|jen j. č.|
+das Kraftwerk|Pl. die Kraftwerke|
+die Infrastruktur|Pl. die Infrastrukturen|
+der Wohlstand|jen j. č.|
+die Lebensqualität|jen j. č.|
+die Arbeitslosenquote|Pl. die Arbeitslosenquoten|
+die Inflation|Pl. die Inflationen|
+die Krise|Pl. die Krisen|
+der Aufschwung|Pl. die Aufschwünge|
+das Wachstum|jen j. č.|
+die Zuwanderung|jen j. č.|
+die Auswanderung|jen j. č.|
+die Minderheit|Pl. die Minderheiten|
+die Mehrheit|Pl. die Mehrheiten|
+die Abstimmung|Pl. die Abstimmungen|sladění, koordinace
+das Parlament|Pl. die Parlamente|
+der Abgeordnete|Pl. die Abgeordneten|
+die Verfassung|Pl. die Verfassungen|stav (in guter Verfassung = v dobré kondici)
+die Behörden|j. č. die Behörde|
+die Bürokratie|Pl. die Bürokratien|
+das Ehrenamt|Pl. die Ehrenämter|
+die Spende|Pl. die Spenden|
+die Hilfsorganisation|Pl. die Hilfsorganisationen|
+die Öffentlichkeit|jen j. č.|
+die Pressefreiheit|jen j. č.|
+die Meinungsfreiheit|jen j. č.|
+die Zensur|Pl. die Zensuren|známka (ve škole)
+die Berichterstattung|jen j. č.|
+die Schlagzeile|Pl. die Schlagzeilen|
+der Leitartikel|Pl. die Leitartikel|
+die Glaubwürdigkeit|jen j. č.|
+die Falschmeldung|Pl. die Falschmeldungen|
+der Beitrag|Pl. die Beiträge|členský poplatek, pojistné
+die Reichweite|Pl. die Reichweiten|dojezd (auta)
+der Nutzer|Pl. die Nutzer|
+die Anwendung|Pl. die Anwendungen|užití
+die Künstliche Intelligenz|jen j. č.|
+der Algorithmus|Pl. die Algorithmen|
+die Daten|j. č. das Datum (= datum)|
+die Sicherheitslücke|Pl. die Sicherheitslücken|
+die Verschlüsselung|Pl. die Verschlüsselungen|
+die Erfindung|Pl. die Erfindungen|
+die Innovation|Pl. die Innovationen|
+die Automatisierung|jen j. č.|
+der Bildschirmarbeitsplatz|Pl. die Bildschirmarbeitsplätze|
+die Vorsorge|jen j. č.|
+die Impfung|Pl. die Impfungen|
+die Nebenwirkung|Pl. die Nebenwirkungen|
+die Beschwerden|j. č. die Beschwerde (= stížnost)|
+die Diagnose|Pl. die Diagnosen|
+die Therapie|Pl. die Therapien|léčba
+die Genesung|jen j. č.|
+die Krankenkasse|Pl. die Krankenkassen|
+die Sucht|Pl. die Süchte|
+das Übergewicht|jen j. č.|
+der Schlafmangel|jen j. č.|
+die Erschöpfung|jen j. č.|
+das Wohlbefinden|jen j. č.|
+die Psyche|Pl. die Psychen|
+das Selbstwertgefühl|jen j. č.|
+die Persönlichkeit|Pl. die Persönlichkeiten|
+die Motivation|Pl. die Motivationen|
+die Konzentration|Pl. die Konzentrationen|koncentrace (v chemii)
+die Aufmerksamkeit|Pl. die Aufmerksamkeiten|drobná pozornost (dárek)
+die Kreativität|jen j. č.|
+die Neugier|jen j. č.|
+die Vernunft|jen j. č.|
+der Verstand|jen j. č.|
+das Gewissen|jen j. č.|
+die Moral|jen j. č.|
+der Wert|Pl. die Werte|cena
+das Prinzip|Pl. die Prinzipien|zásada
+das Ideal|Pl. die Ideale|
+der Zweck|Pl. die Zwecke|
+die Absprache|Pl. die Absprachen|dohoda
+die Rückmeldung|Pl. die Rückmeldungen|
+die Anfrage|Pl. die Anfragen|
+die Mahnung|Pl. die Mahnungen|
+der Vertragspartner|Pl. die Vertragspartner|
+die Gewährleistung|Pl. die Gewährleistungen|zajištění
+die Rechnungsstellung|Pl. die Rechnungsstellungen|
+die Steuererklärung|Pl. die Steuererklärungen|
+das Finanzamt|Pl. die Finanzämter|
+die Rentenversicherung|Pl. die Rentenversicherungen|
+das Arbeitsamt|Pl. die Arbeitsämter|
+der Zuschuss|Pl. die Zuschüsse|
+die Förderung|Pl. die Förderungen|těžba (surovin)
+die Ersparnisse|j. č. die Ersparnis|
+die Anlage|Pl. die Anlagen|zařízení; nadání
+die Aktie|Pl. die Aktien|
+die Börse|Pl. die Börsen|
+die Hypothek|Pl. die Hypotheken|
+das Darlehen|Pl. die Darlehen|
+die Ratenzahlung|Pl. die Ratenzahlungen|
+die Lebenshaltungskosten|jen množné číslo|
+die Wohngemeinschaft|Pl. die Wohngemeinschaften (zkr. WG)|
+das Eigentum|jen j. č.|majetek
+die Eigentumswohnung|Pl. die Eigentumswohnungen|
+die Renovierung|Pl. die Renovierungen|
+die Hausverwaltung|Pl. die Hausverwaltungen|
+der Mietvertrag|Pl. die Mietverträge|
+die Kaltmiete|Pl. die Kaltmieten|
+die Warmmiete|Pl. die Warmmieten|
+der Pendler|Pl. die Pendler|
+der Nahverkehr|jen j. č.|
+die Verkehrswende|jen j. č.|
+das Elektroauto|Pl. die Elektroautos|
+die Ladestation|Pl. die Ladestationen|
+die Fernbeziehung|Pl. die Fernbeziehungen|
+die Partnerschaft|Pl. die Partnerschaften|
+die Kindererziehung|jen j. č.|
+die Elternzeit|jen j. č.|
+die Kinderbetreuung|jen j. č.|
+die Alleinerziehende|Pl. die Alleinerziehenden|
+die Großfamilie|Pl. die Großfamilien|
+der Ruhestand|jen j. č.|
+die Lebenserwartung|jen j. č.|
+die Pflegekraft|Pl. die Pflegekräfte|
+das Pflegeheim|Pl. die Pflegeheime|
+die Weltanschauung|Pl. die Weltanschauungen|
+das Kunstwerk|Pl. die Kunstwerke|
+die Aufführung|Pl. die Aufführungen|
+die Inszenierung|Pl. die Inszenierungen|
+der Regisseur|Pl. die Regisseure|
+das Werk|Pl. die Werke|závod (továrna)
+der Verlag|Pl. die Verlage|vydavatelství
+die Auflage|Pl. die Auflagen|podmínka, povinnost (úřední)
+das Denkmal|Pl. die Denkmäler|památka
+das Erbe|jen j. č.|der Erbe = dědic
+die Epoche|Pl. die Epochen|
+die Herkunft|Pl. die Herkünfte|
+der Brauch|Pl. die Bräuche|
+beabsichtigen|beabsichtigt · beabsichtigte · hat beabsichtigt|hodlat
+bedauern|bedauert · bedauerte · hat bedauert|
+befürworten|befürwortet · befürwortete · hat befürwortet|
+begrenzen|begrenzt · begrenzte · hat begrenzt|ohraničit
+behindern|behindert · behinderte · hat behindert|
+beibehalten|behält bei · behielt bei · hat beibehalten|
+bekanntgeben|gibt bekannt · gab bekannt · hat bekanntgegeben|
+benachrichtigen|benachrichtigt · benachrichtigte · hat benachrichtigt|
+beschleunigen|beschleunigt · beschleunigte · hat beschleunigt|
+beseitigen|beseitigt · beseitigte · hat beseitigt|
+bestimmen|bestimmt · bestimmte · hat bestimmt|stanovit
+beteiligen|beteiligt · beteiligte · hat beteiligt|sich beteiligen an = podílet se na
+betreuen|betreut · betreute · hat betreut|
+bevollmächtigen|bevollmächtigt · bevollmächtigte · hat bevollmächtigt|
+bewahren|bewahrt · bewahrte · hat bewahrt|chránit
+bezeichnen|bezeichnet · bezeichnete · hat bezeichnet|
+darlegen|legt dar · legte dar · hat dargelegt|
+einbeziehen|bezieht ein · bezog ein · hat einbezogen|
+einführen|führt ein · führte ein · hat eingeführt|dovážet (zboží)
+eingehen|geht ein · ging ein · ist eingegangen|dojít (o poště); uhynout (o rostlině)
+einhalten|hält ein · hielt ein · hat eingehalten|
+einreichen|reicht ein · reichte ein · hat eingereicht|
+einschränken|schränkt ein · schränkte ein · hat eingeschränkt|
+empfinden|empfindet · empfand · hat empfunden|
+entlasten|entlastet · entlastete · hat entlastet|
+entsprechen|entspricht · entsprach · hat entsprochen|vyhovět
+erfordern|erfordert · erforderte · hat erfordert|
+ergänzen|ergänzt · ergänzte · hat ergänzt|
+erleben|erlebt · erlebte · hat erlebt|
+ermitteln|ermittelt · ermittelte · hat ermittelt|
+erneuern|erneuert · erneuerte · hat erneuert|
+erschweren|erschwert · erschwerte · hat erschwert|
+erweitern|erweitert · erweiterte · hat erweitert|
+erzielen|erzielt · erzielte · hat erzielt|docílit
+gelten|gilt · galt · hat gegolten|gelten als = být považován za
+gestalten|gestaltet · gestaltete · hat gestaltet|
+hinweisen|weist hin · wies hin · hat hingewiesen|poukázat
+klären|klärt · klärte · hat geklärt|
+mitwirken|wirkt mit · wirkte mit · hat mitgewirkt|
+nutzen|nutzt · nutzte · hat genutzt|
+prägen|prägt · prägte · hat geprägt|razit (mince)
+profitieren|profitiert · profitierte · hat profitiert|
+sichern|sichert · sicherte · hat gesichert|zálohovat (data)
+steigern|steigert · steigerte · hat gesteigert|
+übernehmen|übernimmt · übernahm · hat übernommen|sich übernehmen = přetížit se
+überprüfen|überprüft · überprüfte · hat überprüft|
+überschreiten|überschreitet · überschritt · hat überschritten|
+unterscheiden|unterscheidet · unterschied · hat unterschieden|sich unterscheiden = lišit se
+unterstreichen|unterstreicht · unterstrich · hat unterstrichen|
+verdeutlichen|verdeutlicht · verdeutlichte · hat verdeutlicht|
+vereinfachen|vereinfacht · vereinfachte · hat vereinfacht|
+verfügen|verfügt · verfügte · hat verfügt|verfügen über = disponovat čím; nařídit
+verwirklichen|verwirklicht · verwirklichte · hat verwirklicht|
+vorantreiben|treibt voran · trieb voran · hat vorangetrieben|
+vorbeugen|beugt vor · beugte vor · hat vorgebeugt|předklonit se (sich vorbeugen)
+zögern|zögert · zögerte · hat gezögert|
+zurechtkommen|kommt zurecht · kam zurecht · ist zurechtgekommen|
+zusammenarbeiten|arbeitet zusammen · arbeitete zusammen · hat zusammengearbeitet|
+die Abwägung|Pl. die Abwägungen|
+die Tragweite|jen j. č.|

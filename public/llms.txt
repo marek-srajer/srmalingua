@@ -1,0 +1,54 @@
+# SrmaLingua
+
+> SrmaLingua (www.srma.cz) je bezplatná webová aplikace pro Čechy, kteří se učí němčinu, angličtinu nebo španělštinu. Pro každý jazyk učí 2500 nejdůležitějších slovíček (úrovně A1–C1) a větnou skladbu skládáním vět z barevných bloků, bez psaní na klávesnici. Je zdarma, bez reklam a bez sledovacích cookies. Provozovatel: Marek Šrajer (Česká republika).
+
+## Co aplikace nabízí
+
+- Výuka v češtině: zadání, vysvětlení i průvodce gramatikou jsou česky.
+- Němčina: 56 úrovní (A1–C1), angličtina: 53 úrovní (A1–C1), španělština: 60 úrovní (A1–C1), po každé kapitole nekonečný trénink s novými větami.
+- Příběhové úrovně podle klasických pohádek a knih: v němčině Červená Karkulka, Brémští muzikanti, Kannitverstan a Malý Muck, v angličtině Ezopovy bajky, Tři prasátka a Šťastný princ, ve španělštině Don Quijote.
+- Pevnost: hra, ve které si uživatel za správné odpovědi staví vlastní hrad.
+- Skládání vět z bloků: slova jsou barevně odlišená podle slovního druhu (sloveso, podstatné jméno, předložka…), takže je vidět stavba věty, např. pravidlo „sloveso na 2. místě“ (V2) v němčině.
+- Trezor slovíček s chytrým opakováním (slovíčka se připomenou těsně předtím, než by se zapomněla).
+- Chybovník: věty, ve kterých uživatel chyboval, se dají znovu procvičit.
+- Poslechová cvičení (výslovnost zajišťuje syntéza řeči v prohlížeči, ne nahrávky rodilých mluvčích).
+- Rozřazovací test a test úrovně, aby zkušenější mohli přeskočit to, co už umí.
+- Denní cíl, série dní, XP, žebříček, přátelé, výzvy a cechy (týmy, které sbírají XP společně).
+- Funguje v prohlížeči na počítači i mobilu, jde nainstalovat na plochu (PWA). Lze vyzkoušet i bez registrace (režim Host).
+
+## Pro koho
+
+- Začátečníci až pokročilí (A1–C1), kteří chtějí základní slovní zásobu a správný slovosled.
+- Lidé, kterým nevyhovuje psaní na klávesnici nebo drilování tabulek.
+- Čeští mluvčí: na rozdíl od mnoha mezinárodních aplikací se němčina ani španělština neučí přes angličtinu, ale přímo z češtiny.
+- Učitelé a školy: učitelský účet, školní třídy a kvízy pro žáky.
+
+## Přehledy zdarma (bez přihlášení)
+
+- [Německá slovíčka A1](https://www.srma.cz/nemecka-slovicka-a1/)
+- [Německá slovíčka A2](https://www.srma.cz/nemecka-slovicka-a2/)
+- [Německá slovíčka B1](https://www.srma.cz/nemecka-slovicka-b1/)
+- [Německá slovíčka B2](https://www.srma.cz/nemecka-slovicka-b2/)
+- [Německá slovíčka C1](https://www.srma.cz/nemecka-slovicka-c1/)
+- [Der, die, das – pravidla pro německé členy](https://www.srma.cz/der-die-das/)
+- [Slovosled V2 v němčině](https://www.srma.cz/slovosled-v2/)
+- [Perfektum](https://www.srma.cz/perfektum/)
+- [Vedlejší věty s weil a dass](https://www.srma.cz/vedlejsi-vety-weil-dass/)
+- [Třetí pád (dativ)](https://www.srma.cz/treti-pad-dativ/)
+- [Množné číslo](https://www.srma.cz/mnozne-cislo/)
+- [Pasivum](https://www.srma.cz/pasivum/)
+- [Konjunktiv II](https://www.srma.cz/konjunktiv-ii/)
+- [Anglická slovíčka A1](https://www.srma.cz/anglicka-slovicka-a1/)
+- [Anglická slovíčka A2](https://www.srma.cz/anglicka-slovicka-a2/)
+- [Anglická slovíčka B1](https://www.srma.cz/anglicka-slovicka-b1/)
+- [Anglická slovíčka B2](https://www.srma.cz/anglicka-slovicka-b2/)
+- [Anglická slovíčka C1](https://www.srma.cz/anglicka-slovicka-c1/)
+- [Španělská slovíčka A1](https://www.srma.cz/spanelska-slovicka-a1/)
+- [Španělská slovíčka A2](https://www.srma.cz/spanelska-slovicka-a2/)
+- [Španělská slovíčka B1](https://www.srma.cz/spanelska-slovicka-b1/)
+- [Španělská slovíčka B2](https://www.srma.cz/spanelska-slovicka-b2/)
+- [Španělská slovíčka C1](https://www.srma.cz/spanelska-slovicka-c1/)
+
+## Aplikace
+
+- [SrmaLingua – spustit aplikaci](https://www.srma.cz/)

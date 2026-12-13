@@ -1,0 +1,47 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ const click=async(t)=>p.evaluate((t)=>{const b=[...document.querySelectorAll('button')].reverse().find(x=>x.textContent.includes(t)&&!x.disabled);if(b){b.click();return true}return false},t);
+ const txt=()=>p.evaluate(()=>document.body.innerText);
+ // innerText vrací texty s CSS uppercase velkými písmeny → porovnávat bez ohledu na velikost
+ const has=(t,s)=>t.toLowerCase().includes(s.toLowerCase());
+ p.on('dialog',d=>d.accept());
+ global.TU=Number(process.env.TU||1);
+ global.apiHook=async(u,r)=>{ if(!u.pathname.includes('quiz.php'))return null;
+   const res=await fetch('http://127.0.0.1:8765/api/quiz.php'+u.search,{method:r.method(),headers:{'Content-Type':'application/json',...(r.headers()['x-srma-request']?{'X-SRMA-Request':r.headers()['x-srma-request']}:{}),'X-Test-User':String(global.TU)},body:r.method()==='POST'?r.postData():undefined});
+   return {status:res.status,body:await res.json()}; };
+ const api=async(a,body)=>{const res=await fetch('http://127.0.0.1:8765/api/quiz.php?action='+a,{method:body?'POST':'GET',headers:{'Content-Type':'application/json','X-SRMA-Request':'1'},body:body?JSON.stringify(body):undefined});return res.json();};
+ const R={};
+ await p.reload({waitUntil:'networkidle0'}); await sleep(1200);
+ let t=await txt(); R.sidebar=t.includes('Učitelský profil');
+ await click('Učitelský profil'); await sleep(800);
+ await click('Hotové kvízy'); await sleep(300); await click('Vzít si'); await sleep(1200);
+ t=await txt(); R.fromLesson=[t.includes('je mezi tvými kvízy'), /\d+ otázek/.test(t)];
+ await click('Upravit'); await sleep(400); t=await txt(); R.editor=[has(t,'Otázka 1'), t.includes('Doplnit otázky')];
+ await click('Zpět'); await sleep(300);
+ await click('Spustit živě'); await sleep(1500);
+ t=await txt(); const code=(t.match(/\b(\d{6})\b/)||[])[1]; R.lobby=[has(t,'Jdi na srma.cz'), !!code];
+ const P1=await api('enter',{code,nick:'Ema'}), P2=await api('enter',{code,nick:'Kuba'}); await sleep(1500);
+ t=await txt(); R.players=[t.includes('Ema'), t.includes('Kuba')];
+ await click('Začít kvíz'); await sleep(2000);
+ t=await txt(); R.hostQuestion=[t.includes('Otázka 1/'), t.includes('Odpovědí: 0/2')];
+ const s1=await api('play&token='+P1.token); R.player=[s1.phase==='question', !!s1.question&&s1.question.o.length>1, !('c' in (s1.question||{}))];
+ await api('answer',{token:P1.token,q:0,choice:0}); await api('answer',{token:P2.token,q:0,choice:1}); await sleep(1500);
+ t=await txt(); R.hostReveal=[t.includes('Další otázka')||t.includes('Výsledky'), /\d+ %/.test(t)];
+ const n=s1.count; for(let i=1;i<n;i++){ await click('Další otázka'); await sleep(1700); await api('answer',{token:P1.token,q:i,choice:0}); await api('answer',{token:P2.token,q:i,choice:0}); await sleep(1300);}
+ await click('Výsledky'); await sleep(1500);
+ t=await txt(); R.hostDone=[t.includes('🏁 Výsledky'), has(t,'Úspěšnost otázek')];
+ await p.evaluate(()=>{const b=document.querySelector('[aria-label="Zavřít"]');b&&b.click();}); await sleep(600);
+ await click('Kód na doma'); await sleep(1500);
+ t=await txt(); const code2=(t.match(/\b(\d{6})\b/)||[])[1]; R.self=[!!code2&&code2!==code, t.includes('Zkopírovat odkaz')];
+ require('fs').writeFileSync('/tmp/selfcode',code2||'');
+ await p.evaluate(()=>{const b=document.querySelector('[aria-label="Zavřít"]');b&&b.click();}); await sleep(600);
+ t=await txt(); R.lists=[t.includes('Právě běží'), t.includes('Odehrané kvízy')];
+ // záložka Žádosti (o učitelský účet) je jen pro Admina
+ await click('Žádosti'); await sleep(800); t=await txt(); R.requestsTab=t.includes('Zatím žádné žádosti');
+ await click('Profil'); await sleep(800); t=await txt(); R.profile=[t.includes('Otevřít učitelský profil'), t.includes('Učitelský účet')];
+ await click('Komunita'); await sleep(800); await click('Třída'); await sleep(500); t=await txt(); R.codeCard=has(t,'Máš kód od učitele');
+ await p.setViewport({width:390,height:844}); await click('Učitelský profil')||await click('Otevřít učitelský profil');
+ global.apiHook=null;
+ console.log('QUIZR',JSON.stringify(R));
+ const ok=[R.sidebar,...R.fromLesson,...R.editor,...R.lobby,...R.players,...R.hostQuestion,...R.player,...R.hostReveal,...R.hostDone,...R.self,...R.lists,R.requestsTab===(process.env.ROLE==='Admin'),...R.profile,R.codeCard];
+ if(ok.includes(false)) throw new Error('QUIZR FAIL '+JSON.stringify(R));
+};

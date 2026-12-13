@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, pdo_sqlite, sqlite3, curl, openssl
+
+      - name: Install tools (TypeScript 6.0.3, Puppeteer, React for typecheck)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq sqlite3
+          npm install -g typescript@6.0.3
+          # testy/run-all.sh expects TypeScript and Puppeteer in /opt/npm-tools
+          sudo mkdir -p /opt/npm-tools && sudo chown "$USER" /opt/npm-tools
+          (cd /opt/npm-tools && npm init -y >/dev/null && npm install typescript@6.0.3 puppeteer)
+          (cd testy && npm install --no-save --no-package-lock react@19.2.8)
+
+      - name: Build, typecheck, PHP lint and test suite
+        run: bash testy/run-all.sh "$PWD" | tee suite.txt
+
+      - name: Evaluate results
+        run: |
+          if grep -q "BUILD SELHAL" suite.txt; then echo "Build failed"; exit 1; fi
+          if grep -qE "Parse error|Fatal error" suite.txt; then echo "PHP lint failed"; exit 1; fi
+          # typecheck: at most 5 known legacy messages per language
+          awk '/^(de|en|es) +[0-9]+$/ { n++; if ($2 > 5) bad=1 } END { exit (n == 3 && !bad) ? 0 : 1 }' suite.txt \
+            || { echo "Typecheck regressed"; grep -E '^(de|en|es) ' suite.txt; exit 1; }
+          total=$(grep -c '^=== ' suite.txt || true)
+          failed=$(grep '^=== ' suite.txt | grep -vc 'rc=0 pe=0' || true)
+          echo "Tests: $total, failed: $failed"
+          [ "$total" -gt 100 ] || { echo "Suite did not run"; exit 1; }
+          if [ "$failed" -ne 0 ]; then grep '^=== ' suite.txt | grep -v 'rc=0 pe=0'; exit 1; fi
+
+      - name: Upload log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: suite-log
+          path: /tmp/srma-suite.log

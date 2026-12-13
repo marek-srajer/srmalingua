@@ -1,0 +1,485 @@
+you|Are you hungry?|Máš hlad?
+he|He works in a bank.|Pracuje (on) v bance.
+she|She lives in Brno.|Bydlí (ona) v Brně.
+it|It is very cold today.|Dnes je velká zima.
+we|We go to school by bus.|Jezdíme do školy autobusem.
+they|They have two children.|Mají (oni) dvě děti.
+me|Can you help me?|Můžeš mi pomoct?
+him|I see him every day.|Vidím ho každý den.
+her|I call her every evening.|Volám jí každý večer.
+us|Come with us!|Pojď s námi!
+them|I like them very much.|Mám je moc rád.
+my|My name is Jana.|Jmenuji se Jana.
+your|Is this your bag?|Je to tvoje taška?
+his|His car is red.|Jeho auto je červené.
+our|Our house is small.|Náš dům je malý.
+their|Their dog is very friendly.|Jejich pes je velmi přátelský.
+this|This book is interesting.|Tahle kniha je zajímavá.
+that|That house is very old.|Tamten dům je velmi starý.
+these|These shoes are new.|Tyto boty jsou nové.
+those|Those flowers are beautiful.|Tamty květiny jsou krásné.
+what|What is your name?|Jak se jmenuješ?
+who|Who is that man?|Kdo je ten muž?
+where|Where do you live?|Kde bydlíš?
+when|When does the film start?|Kdy začíná ten film?
+why|Why are you sad?|Proč jsi smutný?
+how|How are you?|Jak se máš?
+how much|How much is this T-shirt?|Kolik stojí to tričko?
+how many|How many brothers do you have?|Kolik máš bratrů?
+which|Which colour do you like?|Kterou barvu máš rád?
+do (does)|What do you do at the weekend?|Co děláš o víkendu?
+go|I go to work by bike.|Jezdím do práce na kole.
+come|Can you come to my party?|Můžeš přijít na můj večírek?
+want|I want a cup of tea.|Chci šálek čaje.
+love|I love my family.|Miluji svou rodinu.
+need|I need a new phone.|Potřebuji nový telefon.
+know|I don't know the answer.|Neznám odpověď.
+think|I think it is a good idea.|Myslím, že je to dobrý nápad.
+see|I can see the sea from my window.|Z okna vidím moře.
+look|Look at this photo!|Podívej se na tuhle fotku!
+watch|We watch TV in the evening.|Večer se díváme na televizi.
+hear|Can you hear me?|Slyšíš mě?
+listen|I listen to music every day.|Každý den poslouchám hudbu.
+say|What did you say?|Co jsi říkal?
+talk|We talk on the phone every Sunday.|Každou neděli si povídáme po telefonu.
+tell|Tell me about your holiday.|Vyprávěj mi o své dovolené.
+ask|Can I ask you a question?|Můžu se tě na něco zeptat?
+answer|Please answer the question.|Odpověz prosím na otázku.
+make|I make breakfast every morning.|Každé ráno dělám snídani.
+get|I get a lot of emails.|Dostávám hodně e-mailů.
+give|Give me the key, please.|Dej mi prosím klíč.
+take|Take an umbrella, it is raining.|Vezmi si deštník, prší.
+put|Put the book on the table.|Polož knihu na stůl.
+bring|Can you bring me a glass of water?|Můžeš mi přinést sklenici vody?
+eat|I eat an apple every day.|Každý den sním jablko.
+cook|My dad cooks on Sundays.|Táta vaří v neděli.
+buy|I want to buy a new jacket.|Chci si koupit novou bundu.
+pay|Can I pay by card?|Můžu zaplatit kartou?
+cost|How much does the ticket cost?|Kolik stojí lístek?
+sell|They sell fresh bread here.|Prodávají tu čerstvý chleba.
+work|I work in an office.|Pracuji v kanceláři.
+study|My sister studies in Prague.|Moje sestra studuje v Praze.
+learn|I learn English every day.|Každý den se učím anglicky.
+teach|She teaches maths at a school.|Učí matematiku na škole.
+read|I read a book in bed.|V posteli čtu knihu.
+write|I write an email to my teacher.|Píšu e-mail učiteli.
+open|Can you open the window?|Můžeš otevřít okno?
+close|Please close the door.|Zavři prosím dveře.
+start|The lesson starts at nine.|Lekce začíná v devět.
+finish|I finish work at five.|Končím v práci v pět.
+help|Can I help you?|Můžu vám pomoct?
+play|The children play in the garden.|Děti si hrají na zahradě.
+sing|She sings very well.|Zpívá (ona) velmi dobře.
+dance|Do you like to dance?|Rád tancuješ?
+swim|I swim in the lake in summer.|V létě plavu v jezeře.
+run|I run in the park every morning.|Každé ráno běhám v parku.
+walk|I walk to school.|Chodím do školy pěšky.
+sleep|The baby sleeps a lot.|Miminko hodně spí.
+wake up|I wake up at six o'clock.|Probouzím se v šest hodin.
+get up|I get up early on Mondays.|V pondělí vstávám brzy.
+wash|Wash your hands before dinner.|Před večeří si umyj ruce.
+clean|I clean my room on Saturday.|V sobotu uklízím svůj pokoj.
+sit|Sit down, please.|Posaďte se, prosím.
+stand|Don't stand in the door.|Nestůj ve dveřích.
+wait|Wait for me, please!|Počkej na mě, prosím!
+stay|I stay at home today.|Dnes zůstávám doma.
+leave|The train leaves at ten.|Vlak odjíždí v deset.
+arrive|We arrive in London at noon.|Do Londýna přijedeme v poledne.
+travel|I love to travel.|Moc rád cestuji.
+drive|My mum drives to work.|Máma jezdí do práce autem.
+fly|We fly to Spain in July.|V červenci letíme do Španělska.
+visit|I visit my grandma every week.|Každý týden navštěvuji babičku.
+meet|Let's meet at the café.|Sejdeme se v kavárně.
+call|I call my mum every day.|Každý den volám mámě.
+send|Send me a message.|Pošli mi zprávu.
+understand|I don't understand this word.|Nerozumím tomuto slovu.
+remember|Do you remember my name?|Pamatuješ si moje jméno?
+forget|Don't forget your ticket!|Nezapomeň si lístek!
+find|I can't find my keys.|Nemůžu najít klíče.
+lose|I always lose my pen.|Pořád ztrácím propisku.
+use|Can I use your phone?|Můžu použít tvůj telefon?
+try|Try this cake, it's delicious!|Ochutnej ten koláč, je výborný!
+wear|I wear jeans every day.|Každý den nosím džíny.
+carry|Can you carry my bag?|Můžeš mi nést tašku?
+show|Show me your photos!|Ukaž mi své fotky!
+feel|I feel tired today.|Dnes se cítím unavený.
+smile|She always smiles.|Vždycky se usmívá.
+laugh|We laugh a lot together.|Spolu se hodně nasmějeme.
+cry|The baby is crying.|Miminko pláče.
+man|That man is my teacher.|Tamten muž je můj učitel.
+woman|The woman in the red dress is my aunt.|Ta žena v červených šatech je moje teta.
+child (children)|The children are at school.|Děti jsou ve škole.
+boy|The boy plays football.|Ten chlapec hraje fotbal.
+girl|The girl has long hair.|Ta dívka má dlouhé vlasy.
+baby|The baby is two months old.|Miminku jsou dva měsíce.
+people|There are many people in the park.|V parku je hodně lidí.
+person|She is a very nice person.|Je to velmi milý člověk.
+friend|Tom is my best friend.|Tom je můj nejlepší kamarád.
+family|I have a big family.|Mám velkou rodinu.
+mother|My mother is a doctor.|Moje matka je lékařka.
+mum|My mum makes great pancakes.|Máma dělá skvělé palačinky.
+father|My father works in a factory.|Můj otec pracuje v továrně.
+dad|My dad likes football.|Táta má rád fotbal.
+parents|My parents live in a village.|Moji rodiče bydlí na vesnici.
+brother|My brother is twelve.|Mému bratrovi je dvanáct.
+sister|My sister lives in London.|Moje sestra bydlí v Londýně.
+son|Their son goes to school.|Jejich syn chodí do školy.
+daughter|My daughter likes horses.|Moje dcera má ráda koně.
+husband|Her husband is a teacher.|Její manžel je učitel.
+wife|His wife works in a hospital.|Jeho manželka pracuje v nemocnici.
+grandmother|My grandmother is eighty years old.|Mé babičce je osmdesát let.
+grandma|Grandma makes the best cakes.|Babička peče nejlepší koláče.
+grandfather|My grandfather reads the newspaper.|Můj dědeček čte noviny.
+grandad|Grandad has a big garden.|Děda má velkou zahradu.
+uncle|My uncle lives in Canada.|Můj strýc žije v Kanadě.
+aunt|My aunt has three cats.|Moje teta má tři kočky.
+cousin|My cousin is my best friend.|Můj bratranec je můj nejlepší kamarád.
+name|What's your name?|Jak se jmenuješ?
+age|Please write your name and age.|Napište prosím své jméno a věk.
+birthday|When is your birthday?|Kdy máš narozeniny?
+food|I love Italian food.|Miluji italské jídlo.
+water|Can I have a glass of water?|Můžu dostat sklenici vody?
+coffee|I drink coffee every morning.|Každé ráno piju kávu.
+milk|Do you take milk in your tea?|Dáváš si do čaje mléko?
+juice|I have orange juice for breakfast.|K snídani piju pomerančový džus.
+beer|He drinks a beer after work.|Po práci si dá pivo.
+wine|Would you like a glass of wine?|Dáte si sklenku vína?
+butter|I need bread and butter.|Potřebuji chleba a máslo.
+cheese|I like cheese sandwiches.|Mám rád sýrové sendviče.
+egg|I eat an egg for breakfast.|K snídani jím vejce.
+meat|She doesn't eat meat.|Nejí (ona) maso.
+chicken|We have chicken and rice for dinner.|K večeři máme kuře s rýží.
+fish|I eat fish on Fridays.|V pátek jím rybu.
+rice|Rice is cheap and good.|Rýže je levná a dobrá.
+pasta|The children love pasta.|Děti milují těstoviny.
+soup|The soup is very hot.|Polévka je velmi horká.
+salad|I'll have a green salad, please.|Dám si zelený salát, prosím.
+sandwich|I eat a sandwich for lunch.|K obědu jím sendvič.
+pizza|Let's order a pizza!|Objednejme si pizzu!
+cake|Mum makes a cake for my birthday.|Máma peče dort k mým narozeninám.
+sugar|I drink tea without sugar.|Piju čaj bez cukru.
+salt|Can you pass me the salt?|Můžeš mi podat sůl?
+fruit|Fruit is good for you.|Ovoce je zdravé.
+apple|An apple a day is healthy.|Jablko denně je zdravé.
+banana|Monkeys love bananas.|Opice milují banány.
+orange|This orange is very sweet.|Tenhle pomeranč je velmi sladký.
+lemon|I drink tea with lemon.|Piju čaj s citronem.
+strawberry|Strawberries are red and sweet.|Jahody jsou červené a sladké.
+vegetables|Eat more vegetables!|Jez víc zeleniny!
+potato|We have potatoes with fish.|Máme brambory s rybou.
+tomato|I put tomatoes in the salad.|Dávám do salátu rajčata.
+carrot|Rabbits like carrots.|Králíci mají rádi mrkev.
+onion|Cut the onion, please.|Nakrájej prosím cibuli.
+chocolate|I love dark chocolate.|Miluji hořkou čokoládu.
+ice cream|Let's have an ice cream!|Dáme si zmrzlinu!
+breakfast|I have breakfast at seven.|Snídám v sedm.
+lunch|What do you have for lunch?|Co máš k obědu?
+dinner|Dinner is ready!|Večeře je hotová!
+restaurant|We eat at a restaurant on Saturday.|V sobotu jíme v restauraci.
+café|Let's meet at the café.|Sejdeme se v kavárně.
+menu|Can I see the menu, please?|Můžu vidět jídelní lístek, prosím?
+cup|Would you like a cup of tea?|Dáš si šálek čaje?
+glass|A glass of milk, please.|Sklenici mléka, prosím.
+plate|Put the plates on the table.|Dej talíře na stůl.
+bottle|Can I have a bottle of water?|Můžu dostat láhev vody?
+house|They live in a big house.|Bydlí ve velkém domě.
+home|I am at home now.|Teď jsem doma.
+room|My room is small but nice.|Můj pokoj je malý, ale hezký.
+kitchen|Mum is in the kitchen.|Máma je v kuchyni.
+bedroom|The bedroom is upstairs.|Ložnice je nahoře.
+bathroom|Where is the bathroom?|Kde je koupelna?
+living room|We watch TV in the living room.|V obýváku se díváme na televizi.
+door|Somebody is at the door.|Někdo je u dveří.
+window|Open the window, please.|Otevři prosím okno.
+wall|There is a picture on the wall.|Na zdi visí obraz.
+floor|The cat is sleeping on the floor.|Kočka spí na podlaze.
+table|The keys are on the table.|Klíče jsou na stole.
+chair|This chair is very comfortable.|Tahle židle je velmi pohodlná.
+bed|I go to bed at ten.|Chodím spát v deset.
+sofa|Dad is sleeping on the sofa.|Táta spí na pohovce.
+lamp|Turn on the lamp, please.|Rozsviť prosím lampu.
+fridge|The milk is in the fridge.|Mléko je v lednici.
+key|I can't find my key.|Nemůžu najít klíč.
+street|I live in a quiet street.|Bydlím v klidné ulici.
+city|London is a big city.|Londýn je velké město.
+town|I live in a small town.|Bydlím v malém městě.
+village|My grandma lives in a village.|Babička bydlí na vesnici.
+shop|The shop opens at eight.|Obchod otevírá v osm.
+supermarket|I buy food at the supermarket.|Jídlo kupuji v supermarketu.
+market|We buy vegetables at the market.|Zeleninu kupujeme na trhu.
+bank|The bank is next to the post office.|Banka je vedle pošty.
+hotel|Our hotel is near the beach.|Náš hotel je blízko pláže.
+park|Let's go to the park.|Pojďme do parku.
+school|My son goes to school by bus.|Můj syn jezdí do školy autobusem.
+hospital|My sister works in a hospital.|Moje sestra pracuje v nemocnici.
+station|The station is five minutes from here.|Nádraží je odsud pět minut.
+airport|We take a taxi to the airport.|Na letiště jedeme taxíkem.
+church|There is an old church in the village.|Ve vesnici je starý kostel.
+museum|The museum is closed on Monday.|Muzeum je v pondělí zavřené.
+cinema|Let's go to the cinema tonight.|Pojďme dnes večer do kina.
+theatre|We go to the theatre once a month.|Do divadla chodíme jednou za měsíc.
+library|I borrow books from the library.|Půjčuji si knihy v knihovně.
+post office|Where is the post office?|Kde je pošta?
+bakery|I buy bread at the bakery.|Chleba kupuji v pekárně.
+car|My car is very old.|Moje auto je velmi staré.
+bus|The bus is late again.|Autobus má zase zpoždění.
+train|I go to Prague by train.|Do Prahy jezdím vlakem.
+bike|I ride my bike to work.|Do práce jezdím na kole.
+plane|The plane leaves at six.|Letadlo odlétá v šest.
+taxi|Let's take a taxi.|Vezměme si taxi.
+ticket|I need a ticket to Brno.|Potřebuji lístek do Brna.
+map|Can you show me on the map?|Můžete mi to ukázat na mapě?
+holiday|We are on holiday in Italy.|Jsme na dovolené v Itálii.
+trip|We have a school trip tomorrow.|Zítra máme školní výlet.
+job|I have a new job.|Mám novou práci.
+office|My office is on the second floor.|Moje kancelář je ve druhém patře.
+teacher|Our teacher is very nice.|Naše učitelka je velmi milá.
+student|He is a student at the university.|Je studentem na univerzitě.
+doctor|I need to see a doctor.|Musím k lékaři.
+nurse|The nurse is very kind.|Ta zdravotní sestra je velmi laskavá.
+class|There are twenty students in my class.|V mé třídě je dvacet studentů.
+lesson|The English lesson starts at ten.|Hodina angličtiny začíná v deset.
+homework|I do my homework after school.|Domácí úkoly dělám po škole.
+book|I am reading a good book.|Čtu dobrou knihu.
+pen|Can I borrow your pen?|Můžu si půjčit tvou propisku?
+pencil|Write your name with a pencil.|Napiš své jméno tužkou.
+paper|I need a piece of paper.|Potřebuji kousek papíru.
+word|What does this word mean?|Co znamená to slovo?
+question|I have a question.|Mám otázku.
+an answer|I don't have an answer.|Nemám odpověď.
+language|English is an international language.|Angličtina je mezinárodní jazyk.
+English|I speak a little English.|Mluvím trochu anglicky.
+computer|I work on the computer all day.|Celý den pracuji na počítači.
+phone|My phone is in my bag.|Můj telefon je v tašce.
+email|I'll send you an email.|Pošlu ti e-mail.
+message|I have a message from Tom.|Mám zprávu od Toma.
+internet|I read the news on the internet.|Zprávy čtu na internetu.
+TV|There is a good film on TV tonight.|Dnes večer dávají v televizi dobrý film.
+music|What music do you like?|Jakou hudbu máš rád?
+song|This is my favourite song.|To je moje oblíbená písnička.
+film|The film is very funny.|Ten film je velmi vtipný.
+game|Let's play a game!|Pojďme si zahrát hru!
+football|My brother plays football.|Můj bratr hraje fotbal.
+tennis|We play tennis on Wednesdays.|Ve středu hrajeme tenis.
+sport|What is your favourite sport?|Jaký je tvůj oblíbený sport?
+party|Come to my birthday party!|Přijď na moji narozeninovou oslavu!
+picture|The child is drawing a picture.|Dítě kreslí obrázek.
+photo|Can you take a photo of us?|Můžete nás vyfotit?
+guitar|My friend plays the guitar.|Můj kamarád hraje na kytaru.
+piano|She plays the piano very well.|Hraje velmi dobře na klavír.
+dog|Our dog is black and white.|Náš pes je černobílý.
+cat|The cat is sleeping on my bed.|Kočka spí na mé posteli.
+bird|A bird is singing in the tree.|Na stromě zpívá pták.
+horse|My daughter rides a horse.|Moje dcera jezdí na koni.
+cow|There are cows on the farm.|Na farmě jsou krávy.
+mouse|The cat is looking at a mouse.|Kočka se dívá na myš.
+animal|What is your favourite animal?|Jaké je tvoje oblíbené zvíře?
+clothes|I need new clothes.|Potřebuji nové oblečení.
+shirt|He is wearing a white shirt.|Má na sobě bílou košili.
+T-shirt|I wear a T-shirt in summer.|V létě nosím tričko.
+jacket|Take your jacket, it's cold.|Vezmi si bundu, je zima.
+coat|I wear a warm coat in winter.|V zimě nosím teplý kabát.
+dress|She has a beautiful red dress.|Má krásné červené šaty.
+skirt|This skirt is too short.|Tahle sukně je moc krátká.
+trousers|These trousers are too long.|Tyhle kalhoty jsou moc dlouhé.
+jeans|I like my old jeans.|Mám rád svoje staré džíny.
+shoes|Take off your shoes, please.|Zuj si prosím boty.
+hat|He is wearing a black hat.|Má na hlavě černý klobouk.
+bag|My bag is very heavy.|Moje taška je velmi těžká.
+money|I don't have much money.|Nemám moc peněz.
+price|The price is very good.|Ta cena je velmi dobrá.
+pound|The book costs ten pounds.|Ta kniha stojí deset liber.
+card|Can I pay by card?|Můžu platit kartou?
+present|This present is for you.|Tenhle dárek je pro tebe.
+day|Have a nice day!|Hezký den!
+night|I sleep eight hours every night.|Každou noc spím osm hodin.
+morning|I drink coffee in the morning.|Ráno piju kávu.
+afternoon|I play tennis in the afternoon.|Odpoledne hraji tenis.
+evening|We watch films in the evening.|Večer se díváme na filmy.
+week|I go swimming twice a week.|Plavat chodím dvakrát týdně.
+weekend|What are you doing at the weekend?|Co děláš o víkendu?
+month|My holiday is next month.|Dovolenou mám příští měsíc.
+year|I am twenty years old.|Je mi dvacet let.
+hour|The lesson is one hour long.|Lekce trvá hodinu.
+minute|Wait a minute, please.|Počkej chvilku, prosím.
+time|What time is it?|Kolik je hodin?
+today|Today is Monday.|Dnes je pondělí.
+tomorrow|See you tomorrow!|Uvidíme se zítra!
+yesterday|I was at home yesterday.|Včera jsem byl doma.
+now|I am busy now.|Teď nemám čas.
+Monday|I start work on Monday.|V pondělí začínám v práci.
+Tuesday|We have English on Tuesday.|V úterý máme angličtinu.
+Wednesday|The shop is closed on Wednesday.|Obchod je ve středu zavřený.
+Thursday|I visit my grandma on Thursday.|Ve čtvrtek navštěvuji babičku.
+Friday|On Friday we go to the cinema.|V pátek jdeme do kina.
+Saturday|I don't work on Saturday.|V sobotu nepracuji.
+Sunday|On Sunday we have lunch with my parents.|V neděli obědváme s rodiči.
+January|January is a cold month.|Leden je studený měsíc.
+February|My birthday is in February.|Narozeniny mám v únoru.
+March|Spring starts in March.|Jaro začíná v březnu.
+April|It often rains in April.|V dubnu často prší.
+May|We have exams in May.|V květnu máme zkoušky.
+June|School ends in June.|Škola končí v červnu.
+July|We go to the sea in July.|V červenci jezdíme k moři.
+August|August is very hot.|Srpen je velmi horký.
+September|School starts in September.|Škola začíná v září.
+October|The leaves are yellow in October.|V říjnu jsou listy žluté.
+November|November is often grey.|Listopad je často šedivý.
+December|Christmas is in December.|Vánoce jsou v prosinci.
+spring|In spring the trees are green.|Na jaře jsou stromy zelené.
+summer|In summer we go swimming.|V létě chodíme plavat.
+autumn|I love the colours of autumn.|Miluji barvy podzimu.
+winter|In winter it snows.|V zimě sněží.
+weather|What's the weather like today?|Jaké je dnes počasí?
+sun|The sun is shining.|Svítí slunce.
+rain|I don't like rain.|Nemám rád déšť.
+snow|The children are playing in the snow.|Děti si hrají ve sněhu.
+wind|The wind is very strong today.|Vítr je dnes velmi silný.
+one|I have one brother.|Mám jednoho bratra.
+two|I have two cats.|Mám dvě kočky.
+three|We stay for three days.|Zůstaneme tři dny.
+four|There are four people in my family.|Moje rodina má čtyři členy.
+five|The bus comes in five minutes.|Autobus přijede za pět minut.
+six|I get up at six.|Vstávám v šest.
+seven|A week has seven days.|Týden má sedm dní.
+eight|I work eight hours a day.|Pracuji osm hodin denně.
+nine|The shop opens at nine.|Obchod otevírá v devět.
+ten|It costs ten pounds.|Stojí to deset liber.
+eleven|My son is eleven.|Mému synovi je jedenáct.
+twelve|A year has twelve months.|Rok má dvanáct měsíců.
+twenty|There are twenty students in the class.|Ve třídě je dvacet studentů.
+thirty|My mum is thirty-five.|Mámě je třicet pět.
+forty|The trip takes forty minutes.|Cesta trvá čtyřicet minut.
+fifty|My dad is fifty years old.|Tátovi je padesát let.
+hundred|The ticket costs a hundred crowns.|Lístek stojí sto korun.
+thousand|There are a thousand people at the concert.|Na koncertě je tisíc lidí.
+first|This is my first English lesson.|To je moje první hodina angličtiny.
+second|We live on the second floor.|Bydlíme ve druhém patře.
+red|I have a red car.|Mám červené auto.
+blue|The sky is blue.|Nebe je modré.
+green|The grass is green.|Tráva je zelená.
+yellow|Bananas are yellow.|Banány jsou žluté.
+black|I like black coffee.|Mám rád černou kávu.
+white|Snow is white.|Sníh je bílý.
+brown|She has brown eyes.|Má hnědé oči.
+grey|The sky is grey today.|Nebe je dnes šedé.
+pink|My daughter loves pink.|Moje dcera miluje růžovou.
+purple|She is wearing a purple dress.|Má na sobě fialové šaty.
+good|This is a good book.|To je dobrá kniha.
+bad|The weather is bad today.|Dnes je špatné počasí.
+big|They have a big garden.|Mají velkou zahradu.
+small|I live in a small flat.|Bydlím v malém bytě.
+little|Can I have a little milk?|Můžu dostat trochu mléka?
+new|I have a new phone.|Mám nový telefon.
+old|This is a very old church.|To je velmi starý kostel.
+young|My teacher is young.|Můj učitel je mladý.
+hot|It's very hot today.|Dnes je velké horko.
+cold|The water is cold.|Voda je studená.
+warm|It's warm in the kitchen.|V kuchyni je teplo.
+nice|Have a nice weekend!|Hezký víkend!
+beautiful|Prague is a beautiful city.|Praha je krásné město.
+happy|I am very happy today.|Dnes jsem velmi šťastný.
+sad|Why are you so sad?|Proč jsi tak smutný?
+tired|I am tired after work.|Po práci jsem unavený.
+hungry|Are you hungry?|Máš hlad?
+thirsty|I am thirsty, can I have some water?|Mám žízeň, můžu dostat vodu?
+ill|My son is ill today.|Můj syn je dnes nemocný.
+fine|I'm fine, thank you.|Mám se dobře, děkuji.
+tall|My brother is very tall.|Můj bratr je velmi vysoký.
+short|The film is very short.|Ten film je velmi krátký.
+long|She has long hair.|Má dlouhé vlasy.
+fast|This train is very fast.|Tenhle vlak je velmi rychlý.
+slow|The bus is very slow.|Ten autobus je velmi pomalý.
+easy|English is easy for me.|Angličtina je pro mě snadná.
+difficult|This exercise is difficult.|Tohle cvičení je těžké.
+cheap|The tickets are cheap.|Lístky jsou levné.
+closed|The bank is closed on Sunday.|Banka je v neděli zavřená.
+dirty|My shoes are dirty.|Mám špinavé boty.
+interesting|This book is very interesting.|Tahle kniha je velmi zajímavá.
+boring|The film was boring.|Ten film byl nudný.
+favourite|Pizza is my favourite food.|Pizza je moje oblíbené jídlo.
+fresh|I buy fresh bread every morning.|Každé ráno kupuji čerstvý chleba.
+sweet|This cake is too sweet.|Ten dort je moc sladký.
+delicious|The soup is delicious!|Ta polévka je výborná!
+right|You are right.|Máš pravdu.
+wrong|Sorry, that's the wrong answer.|Promiň, to je špatná odpověď.
+left|Turn left at the bank.|U banky zahněte doleva.
+same|We are in the same class.|Jsme ve stejné třídě.
+different|My sister and I are very different.|Já a moje sestra jsme velmi rozdílné.
+in|My keys are in my bag.|Klíče mám v tašce.
+on|The cup is on the table.|Hrnek je na stole.
+at|I'll meet you at the station at six.|Sejdeme se na nádraží v šest.
+under|The cat is under the bed.|Kočka je pod postelí.
+next to|The bank is next to the café.|Banka je vedle kavárny.
+near|I live near the park.|Bydlím blízko parku.
+behind|The garden is behind the house.|Zahrada je za domem.
+in front of|I'll wait in front of the cinema.|Počkám před kinem.
+between|The shop is between the bank and the hotel.|Obchod je mezi bankou a hotelem.
+from|I am from the Czech Republic.|Jsem z Česka.
+to|I go to work by tram.|Do práce jezdím tramvají.
+with|I live with my parents.|Bydlím s rodiči.
+without|I drink coffee without sugar.|Piju kávu bez cukru.
+for|This present is for my mum.|Tenhle dárek je pro mámu.
+about|This book is about a dog.|Tahle kniha je o psovi.
+after|I go to the gym after work.|Po práci chodím do posilovny.
+before|Wash your hands before lunch.|Před obědem si umyj ruce.
+and|I have a dog and a cat.|Mám psa a kočku.
+but|The hotel is nice, but expensive.|Hotel je hezký, ale drahý.
+or|Tea or coffee?|Čaj, nebo kávu?
+because|I'm at home because I'm ill.|Jsem doma, protože jsem nemocný.
+so|It was raining, so we stayed at home.|Pršelo, takže jsme zůstali doma.
+very|Thank you very much!|Moc děkuji!
+too|This bag is too heavy.|Tahle taška je příliš těžká.
+also|I also speak German.|Mluvím také německy.
+here|Come here, please.|Pojď sem, prosím.
+there|Look, there is the bus!|Podívej, tam je autobus!
+usually|I usually get up at seven.|Obvykle vstávám v sedm.
+often|We often go to the cinema.|Často chodíme do kina.
+sometimes|Sometimes I cook dinner.|Někdy vařím večeři.
+again|Can you say that again, please?|Můžeš to prosím zopakovat?
+well|She speaks English very well.|Mluví anglicky velmi dobře.
+yes|Yes, I would love to come.|Ano, moc rád přijdu.
+no|No, thank you.|Ne, děkuji.
+not|I am not tired.|Nejsem unavený.
+please|A coffee, please.|Kávu, prosím.
+thank you|Thank you for your help.|Děkuji za pomoc.
+sorry|Sorry, I'm late.|Promiň, jdu pozdě.
+hello|Hello, my name is Petr.|Dobrý den, jmenuji se Petr.
+goodbye|Goodbye, see you tomorrow!|Na shledanou, uvidíme se zítra!
+good morning|Good morning, how are you?|Dobré ráno, jak se máš?
+good night|Good night, sleep well!|Dobrou noc, dobře se vyspi!
+excuse me|Excuse me, where is the station?|Promiňte, kde je nádraží?
+of course|Of course I can help you.|Samozřejmě ti můžu pomoct.
+all|All my friends are here.|Všichni moji kamarádi jsou tady.
+some|I need some milk.|Potřebuji trochu mléka.
+any|Do you have any brothers?|Máš nějaké bratry?
+many|There are many shops in this street.|V této ulici je mnoho obchodů.
+much|I don't have much time.|Nemám moc času.
+a lot of|She has a lot of friends.|Má hodně kamarádů.
+every|I swim every Saturday.|Každou sobotu plavu.
+only|I have only five pounds.|Mám jen pět liber.
+more|Can I have more tea?|Můžu dostat víc čaje?
+head|My head hurts.|Bolí mě hlava.
+hand|Raise your hand, please.|Zvedni prosím ruku.
+arm|I broke my arm.|Zlomil jsem si ruku.
+leg|My leg hurts after the run.|Po běhu mě bolí noha.
+foot (feet)|My feet are cold.|Mám studené nohy.
+eye|She has green eyes.|Má zelené oči.
+ear|My ear hurts.|Bolí mě ucho.
+nose|The baby has a small nose.|Miminko má malý nos.
+mouth|Open your mouth, please.|Otevři prosím pusu.
+hair|My sister has short hair.|Moje sestra má krátké vlasy.
+face|Wash your face!|Umyj si obličej!
+tooth (teeth)|I brush my teeth twice a day.|Čistím si zuby dvakrát denně.
+world|I want to travel around the world.|Chci cestovat kolem světa.
+country|Which country are you from?|Z jaké země jsi?
+sea|The sea is warm in August.|V srpnu je moře teplé.
+river|There is a river in our town.|V našem městě je řeka.
+mountain|We climb the mountain in summer.|V létě lezeme na horu.
+lake|We swim in the lake.|Plaveme v jezeře.
+tree|There is a big tree in our garden.|Na naší zahradě je velký strom.
+flower|I bring flowers for my mum.|Nesu mámě květiny.
+beach|We spend all day on the beach.|Celý den trávíme na pláži.
+sky|The sky is blue today.|Obloha je dnes modrá.
+the Czech Republic|I live in the Czech Republic.|Žiju v Česku.
+England|My friend lives in England.|Můj kamarád žije v Anglii.

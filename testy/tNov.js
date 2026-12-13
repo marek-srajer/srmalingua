@@ -1,0 +1,12 @@
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ await p.setViewport({width:1280,height:900}); await p.reload({waitUntil:'networkidle0'}); await sleep(2200);
+ await p.evaluate(()=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.includes('Chceš')||x.textContent.includes('Teď ne')); if(b) b.click();});
+ await p.evaluate(()=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.startsWith('Teď ne')); if(b) b.click();}); await sleep(400);
+ const side=await p.evaluate(()=>[...document.querySelectorAll('button')].find(x=>x.textContent.startsWith('Novinky a aktualizace'))?.textContent);
+ await p.evaluate(()=>[...document.querySelectorAll('button')].find(x=>x.textContent.startsWith('Novinky a aktualizace')).click()); await sleep(800);
+ const t=await p.evaluate(()=>document.body.innerText); const i=t.indexOf('SrmaLingua 1.0:');
+ const top=await p.evaluate(()=>INITIAL_CHANGELOG[0]);
+ const R={side, top:top.version, sideVersion:(side||'').endsWith(top.version), modal:t.includes('Novinky a aktualizace SrmaLingua'), newest:t.includes(top.title), found:i>=0, v4left:/v4\.\d/.test(t)};
+ console.log('NOV',JSON.stringify(R)); console.log(t.slice(i-40,i+300));
+ if(!R.sideVersion||!R.modal||!R.newest||!R.found||R.v4left) throw new Error('NOV FAIL '+JSON.stringify(R));
+};

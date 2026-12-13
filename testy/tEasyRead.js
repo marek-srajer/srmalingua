@@ -1,0 +1,20 @@
+// Snadnější čtení: přepínač v Profilu přidá html.easy-read (větší písmo), pamatuje si ho prohlížeč
+module.exports=async(p)=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));const R={};
+ const fail=m=>{throw new Error('EASYREAD FAIL '+m+' '+JSON.stringify(R))};
+ const q=(f,...a)=>p.evaluate(f,...a);
+ await q(()=>localStorage.removeItem('srma_easy_read')); await p.reload({waitUntil:'networkidle0'}); await sleep(1200);
+ await q(()=>[...document.querySelectorAll('button,a')].find(b=>/^Profil/.test(b.textContent.trim())&&b.offsetParent)?.click()); await sleep(800);
+ const fs=()=>q(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));
+ R.before=await fs();
+ if(!await q(()=>!!document.querySelector('[data-easy-read] [role=switch]'))) fail('přepínač');
+ R.push=await q(()=>!!document.querySelector('[data-push]'));
+ if(!R.push) fail('upozornění v Profilu');
+ await q(()=>document.querySelector('[data-easy-read] [role=switch]').click()); await sleep(200);
+ R.after=await fs(); R.cls=await q(()=>document.documentElement.classList.contains('easy-read'));
+ if(!R.cls||!(R.after>R.before)) fail('zapnutí');
+ await p.reload({waitUntil:'networkidle0'}); await sleep(800);
+ R.persist=await q(()=>document.documentElement.classList.contains('easy-read'));
+ if(!R.persist) fail('po načtení');
+ await q(()=>localStorage.removeItem('srma_easy_read'));
+ console.log('EASYREAD',JSON.stringify(R));
+};

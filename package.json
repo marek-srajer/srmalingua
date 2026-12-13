@@ -1,0 +1,8 @@
+{
+  "name": "srmalingua",
+  "private": true,
+  "description": "SrmaLingua – build: python3 build-production.py (potřebuje Node.js a TypeScript 6.0.3 globálně)",
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}

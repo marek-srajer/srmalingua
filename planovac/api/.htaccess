@@ -1,0 +1,9 @@
+# Zvenku je dostupný jen router index.php. Konfigurace, klíče, knihovny a relace ne.
+Require all denied
+<FilesMatch "^(index|cron|meta-callback)\.php$">
+  Require all granted
+</FilesMatch>
+<FilesMatch "^$">
+  Require all granted
+</FilesMatch>
+DirectoryIndex index.php

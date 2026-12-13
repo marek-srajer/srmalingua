@@ -1,0 +1,5 @@
+# Dočasná videa pro Metu: jen soubory s náhodnými názvy, žádný výpis složky, žádné skripty.
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>

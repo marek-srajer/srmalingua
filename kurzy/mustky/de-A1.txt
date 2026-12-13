@@ -1,0 +1,105 @@
+# Oslí můstky – němčina A1 (jen SCHVÁLENÉ věty, ze kterých se staví aplikace)
+# Formát: slovo přesně jako ve slovníku kurzu|věta|česky podobně znějící slovo z věty (podtrhne se)
+# Slovo, které ve slovníku kurzu není, má navíc 4. pole s překladem (ukáže se jen v sekci Oslí můstky).
+# Dávka 1 (slova 1–100) schválena 19. 11. 2026.
+ja|Máma se zeptala, kdo chce palačinky, tak jsem zakřičel: „Ja, já!“|já
+nein|Babička mi nabízela další knedlík, tak jsem řekl nein, už jsem se najedl.|najedl
+nicht|Učitel se ptal na vzorec, tak jsem řekl ich weiß nicht, protože jsem nevěděl nic.|nic
+kein / keine|V půjčovně měli kein Kajak, tak jsme na vodu vyrazili na lehátku.|Kajak
+bitte|V restauraci jsem řekl bitte, tak mi číšník přinesl pití.|pití
+danke|Danka mi půjčila gumu, tak jsem jí řekl danke.|Danka
+hallo|Kamarád mi zavolal hallo, tak jsme šli na halušky.|halušky
+tschüss|Řekl jsem kamarádům tschüss a sjel kopec šusem.|šusem
+auf Wiedersehen|Řekl jsem auf Wiedersehen a nasedl do vlaku do Vídně.|Vídně
+guten Morgen|Ráno jsem řekl guten Morgen a morče mi zapištělo zpátky.|morče
+guten Tag|V herně jsem řekl guten Tag, tak mi půjčili tágo.|tágo
+guten Abend|Večer jsem sousedce řekl guten Abend a z okna jí zrovna hrála ABBA.|ABBA
+gute Nacht|Řekl jsem gute Nacht a v posteli ještě dojedl nachos.|nachos
+Entschuldigung|V kině jsem se šoulal k sedadlu a každému říkal Entschuldigung.|šoulal
+hier|Hier je ta zahrada, kde jsme včera hýřili až do rána.|hýřili
+dort|Dort na stole stál dort, tak jsem si ukrojil.|dort
+da|Da stojí babička a dává mi buchtu.|dává
+links|Kuchyňská linka je hned links od dveří.|linka
+rechts|Náš pes Rex na procházce vždycky táhne rechts.|Rex
+geradeaus|Vyjel jsem z garáže geradeaus a zastavil až o sousedův plot.|garáže
+oben|Babička volá, že oběd je oben, tak běžím po schodech.|oběd
+unten|Děda Anton bydlí unten v přízemí, do schodů už nechodí.|Anton
+nach Hause|Večer jsem šel nach Hause a doma voněla pečená husa.|husa
+zu Hause|Zu Hause máme v troubě husu.|husu
+der Tag|Celý der Tag jsem tahal tašky z nákupu.|tahal
+die Woche|Celou die Woche jsem nezamhouřil voko.|voko
+der Monat|Celý der Monat jsem proseděl u monitoru.|monitoru
+das Jahr|Celé das Jahr se těším na jaro.|jaro
+die Stunde|Celou die Stunde jsem tahal vodu ze studny.|studny
+die Minute|Kuchař slíbil, že minutka bude hotová za jednu die Minute.|minutka
+die Uhr|Die Uhr ukazovala šest, tak jsem šel s dědou na úhoře.|úhoře
+die Zeit|Konečně mám die Zeit, tak jdu k rybníku na cejny.|cejny
+der Morgen|Na dovolené jsem se každý der Morgen koupal v moři.|moři
+der Vormittag|Celý der Vormittag mi kolega vyprávěl fóry.|fóry
+der Mittag|Na der Mittag chci mít tácek plný řízků.|mít tácek
+der Nachmittag|Na der Nachmittag si nachystám kafe a buchtu.|nachystám
+der Abend|Každý der Abend si táta pouští ABBU.|ABBU
+die Nacht|Celou die Nacht jsme jeli autobusem do Náchoda.|Náchoda
+das Wochenende|Celý týden makám, ale na das Wochenende zamhouřím voko až do oběda.|voko
+der Montag|V der Montag přijde montér opravit kotel.|montér
+der Dienstag|V der Dienstag vaří máma dýňovou polévku.|dýňovou
+der Mittwoch|Na der Mittwoch si beru dovolenou, chci mít volno.|mít volno
+der Donnerstag|V der Donnerstag mi soused vždycky donese vajíčka.|donese
+der Freitag|V der Freitag mám fraj, tak jdu na koupák.|fraj
+der Samstag|V der Samstag jsem doma sám, tak vyjídám ledničku.|sám
+der Sonntag|V der Sonntag hraje babička na piano sonátu.|sonátu
+der Januar|Strejda Jan se každý der Januar otužuje v ledové řece.|Jan
+der Sommer|V der Sommer jsem na rybách chytil sumce.|sumce
+der Winter|V der Winter fouká ledový vítr.|vítr
+der Frühling|Na der Frühling si nechám udělat novou frizúru.|frizúru
+der Herbst|Na der Herbst sbírám barevné listí do herbáře.|herbáře
+der Geburtstag|Na der Geburtstag jsme slavili na zahradě, dokud nepřišla bouřka.|bouřka
+das Kind|Das Kind chce každou neděli do kina.|kina
+die Kinder|Die Kinder se perou o poslední kynutý knedlík.|kynutý
+die Eltern|Die Eltern po mně zhasínají, abych neplýtval elektřinou.|elektřinou
+die Mutter|Die Mutter je MUDr., takže mě doma léčí sama.|MUDr.
+der Vater|Der Vater si dal do uší vatu, když jsem začal bubnovat.|vatu
+der Sohn|Der Sohn si z pokoje udělal zónu, kam rodiče nesmí.|zónu
+die Tochter|Die Tochter si celé odpoledne hraje na doktorku.|doktorku
+die Familie|O Vánocích se u babičky sejde celá die Familie.|
+die Oma|Die Oma vaří nejlepší svíčkovou omáčku.|omáčku
+der Opa|Der Opa leze po třešni jako opice.|opice
+der Freund|Der Freund z lavice je velký frajer.|frajer
+die Freundin|Die Freundin ze třídy je pěkná frajerka.|frajerka
+der Mensch|Každý der Mensch na kolejích chodí na oběd do menzy.|menzy
+die Leute|Die Leute v létě letí k moři.|letí
+der Herr|Ten der Herr v klobouku je slavný herec.|herec
+das Baby|Das Baby nám přes den hlídá babička.|babička
+der Junge|Der Junge si na zahradě hraje na džungli.|džungli
+das Mädchen|Das Mädchen si maže rohlík medem.|medem
+der Name|Paní učitelka přečetla můj der Name a ukázala na mě.|na mě
+der Vorname|Máma na mě volá mým der Vorname, táta příjmením.|na mě
+die Adresse|Na obálku jsem napsal die Adresse babičky.|
+die Telefonnummer|Die Telefonnummer jsem si napsal propiskou na ruku.|
+das Alter|U oltáře se na das Alter nikdo neptá.|oltáře
+das Land|Na das Land má strejda celý lán pole.|lán
+die Sprache|Ve sprše si opakuju cizí die Sprache.|sprše
+Deutsch|Babička si při dojení krávy opakuje Deutsch.|dojení
+Tschechisch|V Mnichově jsme potkali Čechy a mluvili jsme spolu Tschechisch.|Čechy
+Englisch|Na hodině Englisch si brácha pod lavicí hraje s angličáky.|angličáky
+das Zimmer|V das Zimmer je zima, zavři okno.|zima
+die Küche|V die Küche táta kuchtí guláš.|kuchtí
+das Bad|Das Bad máme velké skoro jako bazén.|bazén
+das Schlafzimmer|V das Schlafzimmer visí na dveřích dědův šlafrok.|šlafrok
+der Tisch|U der Tisch sedíme tiše, když táta čte noviny.|tiše
+der Stuhl|Der Stuhl je tak nízký, že vypadá jako stolička.|stolička
+das Bett|Das Bett na chatě je tvrdé jako beton.|beton
+das Sofa|Na das Sofa se rozvalil pes a nechce slézt.|
+der Schrank|O der Schrank jsem se praštil a mám šrám.|šrám
+die Tür|Zabouchl jsem die Tür a vyrazil na túru.|túru
+das Fenster|U das Fenster si ségra fénuje vlasy.|fénuje
+die Lampe|Die Lampe nad stolem pořád bliká.|
+der Schlüssel|Ztratil jsem der Schlüssel a byl šlus.|šlus
+der Garten|Na konci der Garten stojí stará garáž.|garáž
+der Balkon|Na der Balkon suší máma prádlo.|
+die Straße|Přes die Straße přeskákala straka.|straka
+der Platz|Na der Platz prodávají bramborové placky.|placky
+das Dorf|V das Dorf peče babička nejlepší dorty.|dorty
+die Schule|Ve die Schule se při testu nesmí šulit.|šulit
+der Supermarkt|V der Supermarkt jsem koupil veku.|
+der Wecker|Ráno mi zazvonil der Wecker, tak jsem po něm hodil veku.|veku|budík

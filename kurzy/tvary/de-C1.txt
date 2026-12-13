@@ -1,0 +1,371 @@
+das Anliegen|Pl. die Anliegen|
+die Andeutung|Pl. die Andeutungen|
+die Anspielung|Pl. die Anspielungen|
+die Äußerung|Pl. die Äußerungen|
+die Ausrede|Pl. die Ausreden|
+die Beanstandung|Pl. die Beanstandungen|
+die Bemerkung|Pl. die Bemerkungen|
+die Darstellung|Pl. die Darstellungen|
+die Ermahnung|Pl. die Ermahnungen|
+die Floskel|Pl. die Floskeln|
+das Gerücht|Pl. die Gerüchte|
+die Kernaussage|Pl. die Kernaussagen|
+die Rechtfertigung|Pl. die Rechtfertigungen|
+die Redewendung|Pl. die Redewendungen|
+der Sachverhalt|Pl. die Sachverhalte|
+die Schilderung|Pl. die Schilderungen|
+die Unterstellung|Pl. die Unterstellungen|
+der Vorwurf|Pl. die Vorwürfe|
+die Zusage|Pl. die Zusagen|
+die Absage|Pl. die Absagen|
+das Zugeständnis|Pl. die Zugeständnisse|
+die Abweichung|Pl. die Abweichungen|
+die Annäherung|Pl. die Annäherungen|
+die Auswertung|Pl. die Auswertungen|
+der Befund|Pl. die Befunde|
+die Beobachtung|Pl. die Beobachtungen|
+die Erkenntnis|Pl. die Erkenntnisse|
+die Erhebung|Pl. die Erhebungen|
+die Fragestellung|Pl. die Fragestellungen|
+die Gesetzmäßigkeit|Pl. die Gesetzmäßigkeiten|
+die Größenordnung|Pl. die Größenordnungen|
+die Hypothese|Pl. die Hypothesen|
+die Messung|Pl. die Messungen|
+das Modell|Pl. die Modelle|
+die Stichprobe|Pl. die Stichproben|
+der Versuch|Pl. die Versuche|
+die Wechselwirkung|Pl. die Wechselwirkungen|
+die Wirksamkeit|jen j. č.|
+die Zuverlässigkeit|jen j. č.|
+der Zusammenschluss|Pl. die Zusammenschlüsse|
+die Übernahme|Pl. die Übernahmen|
+die Fusion|Pl. die Fusionen|
+die Rezession|Pl. die Rezessionen|
+die Kaufkraft|jen j. č.|
+der Marktanteil|Pl. die Marktanteile|
+die Insolvenz|Pl. die Insolvenzen|
+der Haushalt|Pl. die Haushalte|
+die Subvention|Pl. die Subventionen|
+der Geschäftsführer|Pl. die Geschäftsführer|
+die Niederlassung|Pl. die Niederlassungen|
+der Standort|Pl. die Standorte|
+die Lieferkette|Pl. die Lieferketten|
+der Engpass|Pl. die Engpässe|
+die Vergütung|Pl. die Vergütungen|
+die Abfindung|Pl. die Abfindungen|
+die Arbeitsbelastung|Pl. die Arbeitsbelastungen|
+der Aufgabenbereich|Pl. die Aufgabenbereiche|
+die Dienstreise|Pl. die Dienstreisen|
+die Probezeit|Pl. die Probezeiten|
+die Vorgesetzte|Pl. die Vorgesetzten|
+der Vorgesetzte|Pl. die Vorgesetzten (ein Vorgesetzter)|
+die Zielvereinbarung|Pl. die Zielvereinbarungen|
+die Unternehmenskultur|Pl. die Unternehmenskulturen|
+das Arbeitsklima|jen j. č.|
+das Gutachten|Pl. die Gutachten|
+der Gutachter|Pl. die Gutachter|
+die Anordnung|Pl. die Anordnungen|
+der Bescheid|Pl. die Bescheide|Bescheid wissen = vědět o tom
+die Berufung|Pl. die Berufungen|
+die Bestimmung|Pl. die Bestimmungen|
+die Ermittlung|Pl. die Ermittlungen|
+die Gesetzgebung|jen j. č.|
+die Rechtsprechung|jen j. č.|
+die Vollmacht|Pl. die Vollmachten|
+der Verstoß|Pl. die Verstöße|
+die Ausschreibung|Pl. die Ausschreibungen|
+der Ausschuss|Pl. die Ausschüsse|zmetek (výroba)
+das Bündnis|Pl. die Bündnisse|
+der Gesetzentwurf|Pl. die Gesetzentwürfe|
+die Koalition|Pl. die Koalitionen|
+die Opposition|Pl. die Oppositionen|
+der Rücktritt|Pl. die Rücktritte|
+die Volksabstimmung|Pl. die Volksabstimmungen|
+der Wahlkampf|Pl. die Wahlkämpfe|
+die Grundrechte|j. č. das Grundrecht|
+das Gleichgewicht|jen j. č.|
+die Benachteiligung|Pl. die Benachteiligungen|
+die Chancengleichheit|jen j. č.|
+der Zusammenhalt|jen j. č.|
+die Zivilgesellschaft|Pl. die Zivilgesellschaften|
+die Ausgrenzung|Pl. die Ausgrenzungen|
+die Teilhabe|jen j. č.|
+die Vereinsamung|jen j. č.|
+die Spaltung|Pl. die Spaltungen|
+das Wertesystem|Pl. die Wertesysteme|
+der Wohlfahrtsstaat|Pl. die Wohlfahrtsstaaten|
+der Fachkräftemangel|jen j. č.|
+die Überalterung|jen j. č.|
+das Vorbild|Pl. die Vorbilder|
+die Gelassenheit|jen j. č.|
+die Hartnäckigkeit|jen j. č.|
+die Bescheidenheit|jen j. č.|
+die Eitelkeit|Pl. die Eitelkeiten|
+die Gleichgültigkeit|jen j. č.|
+die Hingabe|jen j. č.|
+die Selbstdisziplin|jen j. č.|
+die Sorgfalt|jen j. č.|
+die Verlässlichkeit|jen j. č.|
+die Weitsicht|jen j. č.|
+die Zurückhaltung|jen j. č.|
+die Einfühlung|jen j. č.|
+die Ausdauer|jen j. č.|
+die Willenskraft|jen j. č.|
+der Ehrgeiz|jen j. č.|
+die Abneigung|Pl. die Abneigungen|
+die Bestürzung|jen j. č.|
+die Ehrfurcht|jen j. č.|
+die Empörung|jen j. č.|
+die Genugtuung|jen j. č.|
+die Gewissensbisse|jen množné číslo|
+die Kränkung|Pl. die Kränkungen|
+die Ratlosigkeit|jen j. č.|
+die Reue|jen j. č.|
+die Sehnsucht|Pl. die Sehnsüchte|
+die Verbitterung|jen j. č.|
+die Verlegenheit|Pl. die Verlegenheiten|in Verlegenheit bringen = uvést do rozpaků
+die Verzweiflung|jen j. č.|
+die Zuversicht|jen j. č.|
+die Wehmut|jen j. č.|
+die Schadenfreude|jen j. č.|
+die Dankbarkeit|jen j. č.|
+der Groll|jen j. č.|
+die Ehre|Pl. die Ehren|
+die Würde|jen j. č.|
+die Gesinnung|Pl. die Gesinnungen|
+die Tugend|Pl. die Tugenden|
+das Laster|Pl. die Laster|der Laster = nákladní auto (hovor.)
+die Aufrichtigkeit|jen j. č.|
+die Fairness|jen j. č.|
+die Barmherzigkeit|jen j. č.|
+der Naturschutz|jen j. č.|
+die Abholzung|Pl. die Abholzungen|
+die Erderwärmung|jen j. č.|
+der Lebensraum|Pl. die Lebensräume|
+der Meeresspiegel|jen j. č.|
+der Schadstoff|Pl. die Schadstoffe|
+die Treibhausgase|j. č. das Treibhausgas|
+der Klimaschutz|jen j. č.|
+der Artenschutz|jen j. č.|
+die Kreislaufwirtschaft|jen j. č.|
+die Wasserknappheit|jen j. č.|
+das Ökosystem|Pl. die Ökosysteme|
+die Gentechnik|jen j. č.|
+die Raumfahrt|jen j. č.|
+die Schnittstelle|Pl. die Schnittstellen|
+die Steuerung|Pl. die Steuerungen|
+die Vernetzung|Pl. die Vernetzungen|
+die Wartung|Pl. die Wartungen|
+die Störung|Pl. die Störungen|
+der Prototyp|Pl. die Prototypen|
+die Fertigung|jen j. č.|
+die Heilung|Pl. die Heilungen|
+die Beeinträchtigung|Pl. die Beeinträchtigungen|
+die Belastbarkeit|jen j. č.|
+die Früherkennung|jen j. č.|
+die Rehabilitation|Pl. die Rehabilitationen|
+die Unverträglichkeit|Pl. die Unverträglichkeiten|
+die Vorbeugung|jen j. č.|
+der Eingriff|Pl. die Eingriffe|zásah
+die Ansteckung|Pl. die Ansteckungen|
+das Immunsystem|Pl. die Immunsysteme|
+die Lebensweise|Pl. die Lebensweisen|
+die Bildungseinrichtung|Pl. die Bildungseinrichtungen|
+die Begabung|Pl. die Begabungen|
+die Allgemeinbildung|jen j. č.|
+die Doktorarbeit|Pl. die Doktorarbeiten|
+die Fachrichtung|Pl. die Fachrichtungen|
+die Gliederung|Pl. die Gliederungen|
+die Hausarbeit|Pl. die Hausarbeiten|
+das Lehrbuch|Pl. die Lehrbücher|
+der Lehrplan|Pl. die Lehrpläne|
+das Referat|Pl. die Referate|
+die Seminararbeit|Pl. die Seminararbeiten|
+die Wissbegierde|jen j. č.|
+das Gedankengut|jen j. č.|
+die Gattung|Pl. die Gattungen|
+die Handlung|Pl. die Handlungen|
+der Höhepunkt|Pl. die Höhepunkte|
+die Hauptfigur|Pl. die Hauptfiguren|
+das Kulturerbe|jen j. č.|
+die Lesung|Pl. die Lesungen|čtení (zákona v parlamentu)
+die Rezension|Pl. die Rezensionen|
+die Uraufführung|Pl. die Uraufführungen|
+die Vorlage|Pl. die Vorlagen|šablona; nahrávka (sport)
+der Zeitgeist|jen j. č.|
+die Ausdrucksweise|Pl. die Ausdrucksweisen|
+die Aufarbeitung|jen j. č.|
+der Umbruch|Pl. die Umbrüche|
+die Wende|Pl. die Wenden|
+der Ablauf|Pl. die Abläufe|
+die Bestandsaufnahme|Pl. die Bestandsaufnahmen|
+die Durchführung|Pl. die Durchführungen|
+der Eckpunkt|Pl. die Eckpunkte|
+der Entwurf|Pl. die Entwürfe|
+die Etappe|Pl. die Etappen|
+die Federführung|jen j. č.|
+die Fristverlängerung|Pl. die Fristverlängerungen|
+der Leitfaden|Pl. die Leitfäden|
+der Meilenstein|Pl. die Meilensteine|
+der Rahmen|Pl. die Rahmen|rám
+der Spielraum|Pl. die Spielräume|
+die Umsetzung|Pl. die Umsetzungen|
+die Vorgabe|Pl. die Vorgaben|
+der Zeitplan|Pl. die Zeitpläne|
+die Grundlage|Pl. die Grundlagen|
+der Kerngedanke|Pl. die Kerngedanken|
+der Trugschluss|Pl. die Trugschlüsse|
+die Untermauerung|jen j. č.|
+der Vorbehalt|Pl. die Vorbehalte|
+die Gegenüberstellung|Pl. die Gegenüberstellungen|
+die Haltung|Pl. die Haltungen|držení těla; chov (zvířat)
+die Herangehensweise|Pl. die Herangehensweisen|
+die Sichtweise|Pl. die Sichtweisen|
+die Stichhaltigkeit|jen j. č.|
+die Tragfähigkeit|jen j. č.|
+die Voreingenommenheit|jen j. č.|
+die Widersprüchlichkeit|Pl. die Widersprüchlichkeiten|
+die Zweideutigkeit|Pl. die Zweideutigkeiten|
+abwandeln|wandelt ab · wandelte ab · hat abgewandelt|
+anprangern|prangert an · prangerte an · hat angeprangert|
+beipflichten|pflichtet bei · pflichtete bei · hat beigepflichtet|
+beschönigen|beschönigt · beschönigte · hat beschönigt|
+bekräftigen|bekräftigt · bekräftigte · hat bekräftigt|
+einräumen|räumt ein · räumte ein · hat eingeräumt|uklidit dovnitř (do skříně)
+entgegnen|entgegnet · entgegnete · hat entgegnet|
+erläutern|erläutert · erläuterte · hat erläutert|
+ermahnen|ermahnt · ermahnte · hat ermahnt|
+schildern|schildert · schilderte · hat geschildert|
+umschreiben|schreibt um · schrieb um · hat umgeschrieben (přepsat) / umschreibt · umschrieb · hat umschrieben (opsat)|
+unterstellen|unterstellt · unterstellte · hat unterstellt|stellt unter · hat untergestellt = schovat pod (před deštěm)
+veranschaulichen|veranschaulicht · veranschaulichte · hat veranschaulicht|
+verharmlosen|verharmlost · verharmloste · hat verharmlost|
+vorbringen|bringt vor · brachte vor · hat vorgebracht|
+zusichern|sichert zu · sicherte zu · hat zugesichert|
+anzweifeln|zweifelt an · zweifelte an · hat angezweifelt|
+entkräften|entkräftet · entkräftete · hat entkräftet|
+erörtern|erörtert · erörterte · hat erörtert|
+gegenüberstellen|stellt gegenüber · stellte gegenüber · hat gegenübergestellt|
+hinterfragen|hinterfragt · hinterfragte · hat hinterfragt|
+relativieren|relativiert · relativierte · hat relativiert|
+untermauern|untermauert · untermauerte · hat untermauert|
+verallgemeinern|verallgemeinert · verallgemeinerte · hat verallgemeinert|
+abschätzen|schätzt ab · schätzte ab · hat abgeschätzt|
+ableiten|leitet ab · leitete ab · hat abgeleitet|
+auswerten|wertet aus · wertete aus · hat ausgewertet|
+erfassen|erfasst · erfasste · hat erfasst|pochopit
+ergründen|ergründet · ergründete · hat ergründet|
+erheben|erhebt · erhob · hat erhoben|sich erheben = povstat
+quantifizieren|quantifiziert · quantifizierte · hat quantifiziert|
+verifizieren|verifiziert · verifizierte · hat verifiziert|
+abwickeln|wickelt ab · wickelte ab · hat abgewickelt|
+anstreben|strebt an · strebte an · hat angestrebt|
+ausarbeiten|arbeitet aus · arbeitete aus · hat ausgearbeitet|
+bündeln|bündelt · bündelte · hat gebündelt|
+einleiten|leitet ein · leitete ein · hat eingeleitet|vypouštět (do řeky)
+gliedern|gliedert · gliederte · hat gegliedert|
+priorisieren|priorisiert · priorisierte · hat priorisiert|
+veranlassen|veranlasst · veranlasste · hat veranlasst|
+vorziehen|zieht vor · zog vor · hat vorgezogen|
+zurückstellen|stellt zurück · stellte zurück · hat zurückgestellt|
+beanstanden|beanstandet · beanstandete · hat beanstandet|
+erwirtschaften|erwirtschaftet · erwirtschaftete · hat erwirtschaftet|
+fusionieren|fusioniert · fusionierte · hat fusioniert|
+sanieren|saniert · sanierte · hat saniert|
+abmahnen|mahnt ab · mahnte ab · hat abgemahnt|
+anfechten|ficht an · focht an · hat angefochten|
+beglaubigen|beglaubigt · beglaubigte · hat beglaubigt|
+erlassen|erlässt · erließ · hat erlassen|
+widerrufen|widerruft · widerrief · hat widerrufen|
+anstiften|stiftet an · stiftete an · hat angestiftet|
+ausgrenzen|grenzt aus · grenzte aus · hat ausgegrenzt|
+benachteiligen|benachteiligt · benachteiligte · hat benachteiligt|
+eingliedern|gliedert ein · gliederte ein · hat eingegliedert|
+mitgestalten|gestaltet mit · gestaltete mit · hat mitgestaltet|
+spalten|spaltet · spaltete · hat gespalten / gespaltet|štípat (dřevo)
+sich auflehnen|lehnt sich auf · lehnte sich auf · hat sich aufgelehnt|
+sich bewähren|bewährt sich · bewährte sich · hat sich bewährt|
+sich zurückziehen|zieht sich zurück · zog sich zurück · hat sich zurückgezogen|
+sich überwinden|überwindet sich · überwand sich · hat sich überwunden|
+sich abfinden|findet sich ab · fand sich ab · hat sich abgefunden|
+sich empören|empört sich · empörte sich · hat sich empört|
+sich sehnen|sehnt sich · sehnte sich · hat sich gesehnt|sich sehnen nach = toužit po
+bereuen|bereut · bereute · hat bereut|
+kränken|kränkt · kränkte · hat gekränkt|
+verdrängen|verdrängt · verdrängte · hat verdrängt|vytlačit
+verkraften|verkraftet · verkraftete · hat verkraftet|
+aufblühen|blüht auf · blühte auf · ist aufgeblüht|
+ausfallen|fällt aus · fiel aus · ist ausgefallen|dopadnout (gut ausfallen)
+beheben|behebt · behob · hat behoben|
+steuern|steuert · steuerte · hat gesteuert|
+vernetzen|vernetzt · vernetzte · hat vernetzt|sich vernetzen = navazovat kontakty
+abklingen|klingt ab · klang ab · ist abgeklungen|
+anstecken|steckt an · steckte an · hat angesteckt|připnout (odznak); zapálit
+lindern|lindert · linderte · hat gelindert|
+erschöpfen|erschöpft · erschöpfte · hat erschöpft|
+abholzen|holzt ab · holzte ab · hat abgeholzt|
+ausstoßen|stößt aus · stieß aus · hat ausgestoßen|vyloučit (z kolektivu)
+eindämmen|dämmt ein · dämmte ein · hat eingedämmt|
+schonen|schont · schonte · hat geschont|sich schonen = šetřit se
+aufarbeiten|arbeitet auf · arbeitete auf · hat aufgearbeitet|
+inszenieren|inszeniert · inszenierte · hat inszeniert|
+verkörpern|verkörpert · verkörperte · hat verkörpert|
+würdigen|würdigt · würdigte · hat gewürdigt|
+anregen|regt an · regte an · hat angeregt|navrhnout
+aneignen|eignet sich an · eignete sich an · hat sich angeeignet|přivlastnit si
+vertiefen|vertieft · vertiefte · hat vertieft|
+nachholen|holt nach · holte nach · hat nachgeholt|
+ausharren|harrt aus · harrte aus · hat ausgeharrt|
+beherrschen|beherrscht · beherrschte · hat beherrscht|sich beherrschen = ovládnout se
+bewerkstelligen|bewerkstelligt · bewerkstelligte · hat bewerkstelligt|
+einbüßen|büßt ein · büßte ein · hat eingebüßt|
+entbehren|entbehrt · entbehrte · hat entbehrt|
+heranziehen|zieht heran · zog heran · hat herangezogen|vychovat (generaci)
+innehaben|hat inne · hatte inne · hat innegehabt|
+nachlassen|lässt nach · ließ nach · hat nachgelassen|
+scheuen|scheut · scheute · hat gescheut|splašit se (kůň)
+überbrücken|überbrückt · überbrückte · hat überbrückt|
+unterlaufen|unterläuft · unterlief · ist unterlaufen|
+verfehlen|verfehlt · verfehlte · hat verfehlt|
+vergewissern|vergewissert sich · vergewisserte sich · hat sich vergewissert|
+verkennen|verkennt · verkannte · hat verkannt|
+verschärfen|verschärft · verschärfte · hat verschärft|
+verwerfen|verwirft · verwarf · hat verworfen|
+zuspitzen|spitzt zu · spitzte zu · hat zugespitzt|
+zuvorkommen|kommt zuvor · kam zuvor · ist zuvorgekommen|
+ausschöpfen|schöpft aus · schöpfte aus · hat ausgeschöpft|
+beibringen|bringt bei · brachte bei · hat beigebracht|
+einhergehen|geht einher · ging einher · ist einhergegangen|
+erübrigen|erübrigt · erübrigte · hat erübrigt|
+gewähren|gewährt · gewährte · hat gewährt|
+hervorrufen|ruft hervor · rief hervor · hat hervorgerufen|
+standhalten|hält stand · hielt stand · hat standgehalten|
+etwas in Kauf nehmen|nimmt in Kauf · nahm in Kauf · hat in Kauf genommen|
+zur Sprache bringen|bringt zur Sprache · brachte zur Sprache · hat zur Sprache gebracht|
+in Frage stellen|stellt in Frage · stellte in Frage · hat in Frage gestellt|
+zur Verfügung stellen|stellt zur Verfügung · stellte zur Verfügung · hat zur Verfügung gestellt|
+in Betracht ziehen|zieht in Betracht · zog in Betracht · hat in Betracht gezogen|
+in Kraft treten|tritt in Kraft · trat in Kraft · ist in Kraft getreten|
+Maßnahmen ergreifen|ergreift · ergriff · hat ergriffen|
+der Teufelskreis|Pl. die Teufelskreise|
+die Zwickmühle|Pl. die Zwickmühlen|
+der Knackpunkt|Pl. die Knackpunkte|
+der Stolperstein|Pl. die Stolpersteine|pamětní dlažební kámen (obětem nacismu)
+die Durststrecke|Pl. die Durststrecken|
+der Lichtblick|Pl. die Lichtblicke|
+der Wendepunkt|Pl. die Wendepunkte|
+die Kehrseite|Pl. die Kehrseiten|
+der Handlungsbedarf|jen j. č.|
+die Eigenverantwortung|jen j. č.|
+die Zumutung|Pl. die Zumutungen|
+die Gegebenheit|Pl. die Gegebenheiten|
+die Begebenheit|Pl. die Begebenheiten|
+die Hinterlassenschaft|Pl. die Hinterlassenschaften|
+der Werdegang|Pl. die Werdegänge|
+die Laufbahn|Pl. die Laufbahnen|běžecká dráha
+die Anlaufstelle|Pl. die Anlaufstellen|
+der Ansprechpartner|Pl. die Ansprechpartner|
+die Rücksprache|Pl. die Rücksprachen|
+die Nachbesserung|Pl. die Nachbesserungen|
+die Rückerstattung|Pl. die Rückerstattungen|
+die Anzahlung|Pl. die Anzahlungen|

@@ -1,0 +1,426 @@
+das Flugzeug|Pl. die Flugzeuge|letoun
+der Fahrplan|Pl. die Fahrpläne|
+das Gleis|Pl. die Gleise|
+die Abfahrt|Pl. die Abfahrten|
+die Ankunft|Pl. die Ankünfte|přílet, příchod
+die Verspätung|Pl. die Verspätungen|
+das Gepäck|jen j. č.|
+die Grenze|Pl. die Grenzen|mez
+das Ausland|jen j. č.|cizina
+der Ausflug|Pl. die Ausflüge|
+die Unterkunft|Pl. die Unterkünfte|nocleh
+die Rezeption|Pl. die Rezeptionen|
+die Übernachtung|Pl. die Übernachtungen|nocleh
+der Stadtplan|Pl. die Stadtpläne|plán města
+die Sehenswürdigkeit|Pl. die Sehenswürdigkeiten|
+die Kirche|Pl. die Kirchen|chrám, církev
+das Rathaus|Pl. die Rathäuser|
+die Brücke|Pl. die Brücken|
+der Markt|Pl. die Märkte|
+das Zentrum|Pl. die Zentren|středisko
+die Polizei|jen j. č.|
+das Theater|Pl. die Theater|
+das Konzert|Pl. die Konzerte|
+die Ausstellung|Pl. die Ausstellungen|
+die Bibliothek|Pl. die Bibliotheken|
+das Schwimmbad|Pl. die Schwimmbäder|koupaliště, plovárna
+der Verein|Pl. die Vereine|
+die Party|Pl. die Partys|
+das Fest|Pl. die Feste|
+das Geschenk|Pl. die Geschenke|dar
+die Einladung|Pl. die Einladungen|pozvání
+die Freizeit|jen j. č.|
+der Spaziergang|Pl. die Spaziergänge|
+die Gitarre|Pl. die Gitarren|
+das Klavier|Pl. die Klaviere|
+das Lied|Pl. die Lieder|písnička
+das Bild|Pl. die Bilder|fotka, výkres
+die Geschichte|Pl. die Geschichten|historie, dějepis, historka
+der Roman|Pl. die Romane|
+die Zeitschrift|Pl. die Zeitschriften|
+das Programm|Pl. die Programme|plán
+die Sendung|Pl. die Sendungen|vysílání, zásilka
+die Werbung|jen j. č.|propagace
+das Gespräch|Pl. die Gespräche|hovor
+die Meinung|Pl. die Meinungen|mínění
+der Vorschlag|Pl. die Vorschläge|
+die Information|Pl. die Informationen|
+die Bitte|Pl. die Bitten|
+der Dank|jen j. č.|
+der Gruß|Pl. die Grüße|
+die Entschuldigung|Pl. die Entschuldigungen|promiňte
+der Ausweis|Pl. die Ausweise|
+das Formular|Pl. die Formulare|
+die Unterschrift|Pl. die Unterschriften|
+das Amt|Pl. die Ämter|
+die Praxis|Pl. die Praxen|praxe (zkušenost)
+die Krankheit|Pl. die Krankheiten|choroba
+die Erkältung|Pl. die Erkältungen|
+der Husten|jen j. č.|
+die Schmerzen|j. č. der Schmerz|
+das Medikament|Pl. die Medikamente|
+das Rezept|Pl. die Rezepte|recept (na jídlo)
+der Unfall|Pl. die Unfälle|úraz
+die Gesundheit|jen j. č.|Gesundheit! = Na zdraví! (při kýchnutí)
+der Zahnarzt|Pl. die Zahnärzte|
+die Versicherung|Pl. die Versicherungen|pojišťovna
+der Arbeitsplatz|Pl. die Arbeitsplätze|
+die Stelle|Pl. die Stellen|místo (obecně)
+der Lohn|Pl. die Löhne|
+das Gehalt|Pl. die Gehälter|
+die Bewerbung|Pl. die Bewerbungen|
+das Praktikum|Pl. die Praktika|
+der Feierabend|Pl. die Feierabende|
+die Pause|Pl. die Pausen|
+die Besprechung|Pl. die Besprechungen|
+der Kunde|Pl. die Kunden|
+die Kundin|Pl. die Kundinnen|
+der Mitarbeiter|Pl. die Mitarbeiter|spolupracovník
+die Aufgabe|Pl. die Aufgaben|úloha
+der Plan|Pl. die Pläne|úmysl
+das Ziel|Pl. die Ziele|
+der Erfolg|Pl. die Erfolge|
+die Prüfung|Pl. die Prüfungen|kontrola
+die Note|Pl. die Noten|Pl. die Noten = noty
+das Zeugnis|Pl. die Zeugnisse|osvědčení, certifikát
+die Universität|Pl. die Universitäten|
+das Studium|Pl. die Studien|
+das Fach|Pl. die Fächer|přihrádka
+der Fehler|Pl. die Fehler|omyl, vada
+die Übung|Pl. die Übungen|
+das Beispiel|Pl. die Beispiele|
+die Regel|Pl. die Regeln|předpis, norma
+die Erklärung|Pl. die Erklärungen|prohlášení
+das Wörterbuch|Pl. die Wörterbücher|
+die Seite|Pl. die Seiten|stránka
+der Text|Pl. die Texte|
+die Mietwohnung|Pl. die Mietwohnungen|
+die Miete|Pl. die Mieten|nájemné
+der Vermieter|Pl. die Vermieter|
+der Stock|Pl. die Stockwerke (patra) / die Stöcke (hole)|hůl
+der Aufzug|Pl. die Aufzüge|
+die Treppe|Pl. die Treppen|schodiště
+der Keller|Pl. die Keller|
+die Heizung|Pl. die Heizungen|
+die Möbel|jen množné číslo|
+der Kühlschrank|Pl. die Kühlschränke|chladnička
+die Waschmaschine|Pl. die Waschmaschinen|
+der Herd|Pl. die Herde|
+der Teppich|Pl. die Teppiche|
+das Regal|Pl. die Regale|
+der Spiegel|Pl. die Spiegel|
+die Wand|Pl. die Wände|zeď
+der Boden|Pl. die Böden|země, dno, půda
+die Decke|Pl. die Decken|pokrývka
+der Müll|jen j. č.|odpad, smetí
+der Umzug|Pl. die Umzüge|průvod
+die Umgebung|Pl. die Umgebungen|
+der Stadtteil|Pl. die Stadtteile|
+die Größe|Pl. die Größen|velikost (oblečení)
+das Angebot|Pl. die Angebote|
+der Rabatt|Pl. die Rabatte|
+die Quittung|Pl. die Quittungen|stvrzenka
+das Kaufhaus|Pl. die Kaufhäuser|
+die Kreditkarte|Pl. die Kreditkarten|
+das Konto|Pl. die Konten|
+der Automat|Pl. die Automaten|
+das Stück|Pl. die Stücke|divadelní hra
+das Kilo|Pl. die Kilos (po číslovce: zwei Kilo)|
+der Liter|Pl. die Liter|
+die Packung|Pl. die Packungen|
+die Dose|Pl. die Dosen|krabička, dóza
+der Ring|Pl. die Ringe|kruh, okruh
+die Brille|Pl. die Brillen|
+der Pullover|Pl. die Pullover|
+der Anzug|Pl. die Anzüge|
+der Hut|Pl. die Hüte|
+der Schal|Pl. die Schals|
+der Handschuh|Pl. die Handschuhe|
+die Socke|Pl. die Socken|
+der Regenschirm|Pl. die Regenschirme|
+die Temperatur|Pl. die Temperaturen|
+das Gewitter|Pl. die Gewitter|
+die Wolke|Pl. die Wolken|oblak
+der Nebel|Pl. die Nebel|
+der Wald|Pl. die Wälder|
+die Wiese|Pl. die Wiesen|
+das Feld|Pl. die Felder|
+die Natur|jen j. č.|
+die Umwelt|jen j. č.|
+die Luft|Pl. die Lüfte|
+die Erde|jen j. č.|Země (planeta)
+der Stern|Pl. die Sterne|
+der Mond|Pl. die Monde|
+die Insel|Pl. die Inseln|
+der Strand|Pl. die Strände|
+das Ufer|Pl. die Ufer|
+die Kuh|Pl. die Kühe|
+das Schwein|Pl. die Schweine|vepř; Schwein haben = mít kliku
+die Maus|Pl. die Mäuse|myš (počítačová)
+der Ehemann|Pl. die Ehemänner|choť
+die Ehefrau|Pl. die Ehefrauen|choť
+die Großeltern|jen množné číslo|
+die Großmutter|Pl. die Großmütter|
+der Großvater|Pl. die Großväter|
+der Onkel|Pl. die Onkel|strejda
+die Tante|Pl. die Tanten|
+der Cousin|Pl. die Cousins|
+die Cousine|Pl. die Cousinen|
+die Geschwister|jen množné číslo|
+der Enkel|Pl. die Enkel|
+die Hochzeit|Pl. die Hochzeiten|
+die Liebe|jen j. č.|
+das Paar|Pl. die Paare|dvojice; ein paar (malé p) = pár, několik
+der Partner|Pl. die Partner|
+die Partnerin|Pl. die Partnerinnen|
+der Bekannte|Pl. die Bekannten|
+die Gruppe|Pl. die Gruppen|
+die Gefühle|j. č. das Gefühl|
+die Angst|Pl. die Ängste|obava
+die Freude|Pl. die Freuden|potěšení
+der Spaß|Pl. die Späße|vtip
+das Glück|jen j. č.|
+die Lust|jen j. č.|
+der Ärger|jen j. č.|
+ankommen|kommt an · kam an · ist angekommen|záležet (es kommt darauf an = záleží na tom)
+abfahren|fährt ab · fuhr ab · ist abgefahren|
+umsteigen|steigt um · stieg um · ist umgestiegen|
+einsteigen|steigt ein · stieg ein · ist eingestiegen|
+aussteigen|steigt aus · stieg aus · ist ausgestiegen|
+buchen|bucht · buchte · hat gebucht|
+reservieren|reserviert · reservierte · hat reserviert|
+packen|packt · packte · hat gepackt|popadnout; zvládnout (Das packe ich.)
+übernachten|übernachtet · übernachtete · hat übernachtet|
+wandern|wandert · wanderte · ist gewandert|putovat
+Rad fahren|fährt Rad · fuhr Rad · ist Rad gefahren|
+joggen|joggt · joggte · ist gejoggt|
+feiern|feiert · feierte · hat gefeiert|
+einladen|lädt ein · lud ein · hat eingeladen|nakládat
+schenken|schenkt · schenkte · hat geschenkt|věnovat
+gratulieren|gratuliert · gratulierte · hat gratuliert|
+sich freuen|freut sich · freute sich · hat sich gefreut|sich freuen auf = těšit se na; über = mít radost z
+sich treffen|trifft sich · traf sich · hat sich getroffen|
+heiraten|heiratet · heiratete · hat geheiratet|
+kennenlernen|lernt kennen · lernte kennen · hat kennengelernt|
+lachen|lacht · lachte · hat gelacht|
+weinen|weint · weinte · hat geweint|brečet
+hoffen|hofft · hoffte · hat gehofft|
+meinen|meint · meinte · hat gemeint|znamenat
+vergleichen|vergleicht · verglich · hat verglichen|porovnávat
+wählen|wählt · wählte · hat gewählt|vytočit (číslo)
+entscheiden|entscheidet · entschied · hat entschieden|rozhodovat
+planen|plant · plante · hat geplant|
+versuchen|versucht · versuchte · hat versucht|pokusit se, zkoušet
+erinnern|erinnert · erinnerte · hat erinnert|
+sich erinnern|erinnert sich · erinnerte sich · hat sich erinnert|sich erinnern an = vzpomínat na
+vorstellen|stellt vor · stellte vor · hat vorgestellt|sich etwas vorstellen = představit si
+sich vorstellen|stellt sich vor · stellte sich vor · hat sich vorgestellt|
+besprechen|bespricht · besprach · hat besprochen|
+diskutieren|diskutiert · diskutierte · hat diskutiert|
+empfehlen|empfiehlt · empfahl · hat empfohlen|poradit
+berichten|berichtet · berichtete · hat berichtet|
+beschreiben|beschreibt · beschrieb · hat beschrieben|
+buchstabieren|buchstabiert · buchstabierte · hat buchstabiert|
+telefonieren|telefoniert · telefonierte · hat telefoniert|
+schicken|schickt · schickte · hat geschickt|zaslat
+senden|sendet · sandte / sendete · hat gesandt / gesendet|vysílat
+bekommen|bekommt · bekam · hat bekommen|
+benutzen|benutzt · benutzte · hat benutzt|
+brennen|brennt · brannte · hat gebrannt|pálit
+drucken|druckt · druckte · hat gedruckt|
+herunterladen|lädt herunter · lud herunter · hat heruntergeladen|
+speichern|speichert · speicherte · hat gespeichert|ukládat
+ausmachen|macht aus · machte aus · hat ausgemacht|zhasnout; domluvit (einen Termin ausmachen)
+anmachen|macht an · machte an · hat angemacht|
+funktionieren|funktioniert · funktionierte · hat funktioniert|
+reparieren|repariert · reparierte · hat repariert|
+ändern|ändert · änderte · hat geändert|
+aufräumen|räumt auf · räumte auf · hat aufgeräumt|
+umziehen|zieht um · zog um · ist umgezogen|sich umziehen = převléknout se
+einziehen|zieht ein · zog ein · ist eingezogen|
+ausziehen|zieht aus · zog aus · ist ausgezogen (stěhovat) / hat ausgezogen (svléknout)|
+sich umziehen|zieht sich um · zog sich um · hat sich umgezogen|
+passen|passt · passte · hat gepasst|
+anprobieren|probiert an · probierte an · hat anprobiert|
+gefallen|gefällt · gefiel · hat gefallen|
+gehören|gehört · gehörte · hat gehört|náležet
+schmecken|schmeckt · schmeckte · hat geschmeckt|
+probieren|probiert · probierte · hat probiert|
+backen|backt / bäckt · backte · hat gebacken|
+braten|brät · briet · hat gebraten|
+schneiden|schneidet · schnitt · hat geschnitten|řezat, stříhat
+frühstücken|frühstückt · frühstückte · hat gefrühstückt|
+abholen|holt ab · holte ab · hat abgeholt|
+mitbringen|bringt mit · brachte mit · hat mitgebracht|
+zurückkommen|kommt zurück · kam zurück · ist zurückgekommen|
+zurückgeben|gibt zurück · gab zurück · hat zurückgegeben|
+ausgeben|gibt aus · gab aus · hat ausgegeben|
+sparen|spart · sparte · hat gespart|ušetřit
+leihen|leiht · lieh · hat geliehen|
+tauschen|tauscht · tauschte · hat getauscht|
+bestehen|besteht · bestand · hat bestanden|bestehen aus = skládat se z; trvat na (auf)
+unterrichten|unterrichtet · unterrichtete · hat unterrichtet|
+korrigieren|korrigiert · korrigierte · hat korrigiert|
+übersetzen|übersetzt · übersetzte · hat übersetzt|
+ausfüllen|füllt aus · füllte aus · hat ausgefüllt|
+unterschreiben|unterschreibt · unterschrieb · hat unterschrieben|
+anmelden|meldet an · meldete an · hat angemeldet|
+abmelden|meldet ab · meldete ab · hat abgemeldet|
+verdienen|verdient · verdiente · hat verdient|zasloužit si
+sich bewerben|bewirbt sich · bewarb sich · hat sich beworben|
+kündigen|kündigt · kündigte · hat gekündigt|
+erledigen|erledigt · erledigte · hat erledigt|
+organisieren|organisiert · organisierte · hat organisiert|
+kontrollieren|kontrolliert · kontrollierte · hat kontrolliert|
+schaffen|schafft · schaffte · hat geschafft|stihnout; schaffen (schuf, geschaffen) = stvořit
+weh tun|tut weh · tat weh · hat wehgetan|
+sich fühlen|fühlt sich · fühlte sich · hat sich gefühlt|
+husten|hustet · hustete · hat gehustet|
+sich ausruhen|ruht sich aus · ruhte sich aus · hat sich ausgeruht|
+regnen|regnet · regnete · hat geregnet|
+schneien|schneit · schneite · hat geschneit|
+scheinen|scheint · schien · hat geschienen|zdát se
+blühen|blüht · blühte · hat geblüht|
+klettern|klettert · kletterte · ist geklettert|
+segeln|segelt · segelte · ist gesegelt|
+berühmt||proslulý
+ruhig||tichý
+pünktlich||přesný
+hell||jasný
+dunkel|dunkler · am dunkelsten|temný
+hoch|höher · am höchsten (hoh-: ein hoher Berg)|
+stark|stärker · am stärksten|pevný
+schwach|schwächer · am schwächsten|
+hart|härter · am härtesten|
+nass|nässer / nasser · am nässesten|
+sicher||jistě
+einfach||prostý; prostě (Das ist einfach so.)
+schwierig||složitý
+praktisch||prakticky
+günstig||příznivý
+kostenlos||bezplatný
+allein||samotný
+zusammen||dohromady, společně
+wieder||opět
+ziemlich||značně
+fast||téměř, málem
+etwa||okolo
+genau||přesný
+vielleicht||snad
+natürlich||přirozený, přírodní
+wirklich||skutečný, skutečně
+sofort||ihned
+selten||vzácný
+meistens||zpravidla
+zuerst||nejprve
+dann||potom
+danach||poté
+über||o (sprechen über = mluvit o)
+unter||mezi (unter uns = mezi námi)
+gegenüber||vůči
+durch||díky, kvůli (přes)
+gegen||kolem (gegen 8 Uhr = kolem osmé)
+als||jako (als Lehrer = jako učitel)
+etwas||trochu
+dieser / diese||ten
+das Gesicht|Pl. die Gesichter|tvář
+der Hals|Pl. die Hälse|hrdlo
+die Schulter|Pl. die Schultern|
+das Knie|Pl. die Knie|
+der Finger|Pl. die Finger|
+das Herz|Pl. die Herzen|
+das Blut|jen j. č.|
+die Haut|Pl. die Häute|pokožka
+der Kalender|Pl. die Kalender|
+das Datum|Pl. die Daten|Pl. die Daten = data, údaje
+der Feiertag|Pl. die Feiertage|
+das Jahrhundert|Pl. die Jahrhunderte|
+die Vergangenheit|jen j. č.|
+die Zukunft|jen j. č.|budoucno
+die Gegenwart|jen j. č.|současnost
+der Moment|Pl. die Momente|
+der Augenblick|Pl. die Augenblicke|
+das Getränk|Pl. die Getränke|
+das Mineralwasser|Pl. die Mineralwässer|
+die Limonade|Pl. die Limonaden|
+das Gericht|Pl. die Gerichte|
+die Vorspeise|Pl. die Vorspeisen|
+die Nachspeise|Pl. die Nachspeisen|zákusek
+das Rindfleisch|jen j. č.|
+das Schweinefleisch|jen j. č.|
+die Erdbeere|Pl. die Erdbeeren|
+die Kirsche|Pl. die Kirschen|
+die Birne|Pl. die Birnen|žárovka
+die Gurke|Pl. die Gurken|
+die Karotte|Pl. die Karotten|
+der Knoblauch|jen j. č.|
+die Sahne|jen j. č.|šlehačka
+der Honig|jen j. č.|
+die Marmelade|Pl. die Marmeladen|džem
+das Mehl|jen j. č.|
+der Senf|jen j. č.|
+das Trinkgeld|Pl. die Trinkgelder|
+die Kneipe|Pl. die Kneipen|hostinec
+die Bar|Pl. die Bars|
+die Bedienung|jen j. č.|číšník, servírka
+das Gewicht|Pl. die Gewichte|hmotnost
+die Diät|Pl. die Diäten|
+der Schlaf|jen j. č.|
+der Traum|Pl. die Träume|
+das Leben|Pl. die Leben|
+der Alltag|jen j. č.|
+die Gewohnheit|Pl. die Gewohnheiten|návyk
+die Ordnung|jen j. č.|řád; in Ordnung = v pořádku
+die Nähe|jen j. č.|in der Nähe = poblíž
+die Richtung|Pl. die Richtungen|
+die Kreuzung|Pl. die Kreuzungen|
+die Ampel|Pl. die Ampeln|
+der Parkplatz|Pl. die Parkplätze|
+die Autobahn|Pl. die Autobahnen|
+der Verkehr|jen j. č.|
+der Stau|Pl. die Staus|
+der Führerschein|Pl. die Führerscheine|
+die Tankstelle|Pl. die Tankstellen|čerpací stanice
+das Benzin|jen j. č.|
+die Fahrt|Pl. die Fahrten|
+der Fahrer|Pl. die Fahrer|
+das Schiff|Pl. die Schiffe|
+das Boot|Pl. die Boote|loďka
+der Hafen|Pl. die Häfen|
+die Landkarte|Pl. die Landkarten|
+der Tourist|Pl. die Touristen|
+die Kamera|Pl. die Kameras|kamera
+der Bildschirm|Pl. die Bildschirme|
+die Tastatur|Pl. die Tastaturen|
+das Passwort|Pl. die Passwörter|
+die Webseite|Pl. die Webseiten|
+die App|Pl. die Apps|
+das Netz|Pl. die Netze|
+der Drucker|Pl. die Drucker|
+das Radio|Pl. die Radios|
+das Licht|Pl. die Lichter|
+der Strom|Pl. die Ströme|
+das Handtuch|Pl. die Handtücher|
+die Seife|Pl. die Seifen|
+die Zahnbürste|Pl. die Zahnbürsten|
+das Kissen|Pl. die Kissen|
+der Topf|Pl. die Töpfe|
+die Pfanne|Pl. die Pfannen|
+der Becher|Pl. die Becher|
+das Paket|Pl. die Pakete|
+die Briefmarke|Pl. die Briefmarken|
+der Umschlag|Pl. die Umschläge|obrat, změna
+die Postleitzahl|Pl. die Postleitzahlen|
+die Sprechstunde|Pl. die Sprechstunden|
+der Notfall|Pl. die Notfälle|
+der Krankenwagen|Pl. die Krankenwagen|
+die Feuerwehr|Pl. die Feuerwehren|
+das Feuer|Pl. die Feuer|
+die Gefahr|Pl. die Gefahren|
+der Dieb|Pl. die Diebe|
+die Ruhe|jen j. č.|
+der Lärm|jen j. č.|
+der Briefkasten|Pl. die Briefkästen|
+die Steckdose|Pl. die Steckdosen|
+die Mülltonne|Pl. die Mülltonnen|
+die Klingel|Pl. die Klingeln|

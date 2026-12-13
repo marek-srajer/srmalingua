@@ -1,0 +1,494 @@
+er|Er wohnt in Prag.|Bydlí (on) v Praze.
+sie|Sie arbeitet heute im Büro.|Pracuje (ona) dnes v kanceláři.
+es|Es regnet schon wieder.|Zase prší.
+ihr|Habt ihr heute Zeit?|Máte (vy) dnes čas?
+mein / meine|Das ist meine Schwester.|To je moje sestra.
+dein / deine|Wo ist dein Handy?|Kde je tvůj mobil?
+sein / seine|Seine Frau kommt aus Wien.|Jeho žena je z Vídně.
+ihr / ihre|Ihre Tochter ist fünf Jahre alt.|Její dcera má pět let.
+unser / unsere|Unser Haus ist nicht groß.|Náš dům není velký.
+euer / eure|Ist das euer Auto?|Je to vaše auto?
+man|Hier darf man nicht rauchen.|Tady se nesmí kouřit.
+wer|Wer ist das?|Kdo je to?
+was|Was machst du am Wochenende?|Co děláš o víkendu?
+wo|Wo wohnst du?|Kde bydlíš?
+wohin|Wohin fährst du im Sommer?|Kam jedeš v létě?
+woher|Woher kommen Sie?|Odkud jste?
+wann|Wann beginnt der Kurs?|Kdy začíná kurz?
+wie|Wie geht es dir?|Jak se máš?
+warum|Warum lernst du Deutsch?|Proč se učíš německy?
+wie viel|Wie viel kostet das?|Kolik to stojí?
+welcher / welche|Welche Farbe magst du?|Kterou barvu máš rád?
+ja|Ja, ich komme gern.|Ano, přijdu rád.
+nein|Nein, danke, ich habe keinen Hunger.|Ne, děkuji, nemám hlad.
+nicht|Ich trinke nicht gern Kaffee.|Nepiju rád kávu.
+kein / keine|Ich habe keine Zeit.|Nemám čas.
+bitte|Einen Kaffee, bitte.|Jednu kávu, prosím.
+danke|Danke für deine Hilfe!|Děkuji za tvou pomoc!
+hallo|Hallo, ich bin Anna.|Ahoj, já jsem Anna.
+tschüss|Tschüss, bis morgen!|Ahoj, zítra se uvidíme!
+auf Wiedersehen|Auf Wiedersehen, Frau Müller!|Na shledanou, paní Müllerová!
+guten Morgen|Guten Morgen, wie hast du geschlafen?|Dobré ráno, jak ses vyspal?
+guten Tag|Guten Tag, ich möchte ein Ticket.|Dobrý den, chtěl bych lístek.
+guten Abend|Guten Abend, haben Sie einen Tisch frei?|Dobrý večer, máte volný stůl?
+gute Nacht|Gute Nacht, schlaf gut!|Dobrou noc, dobře se vyspi!
+Entschuldigung|Entschuldigung, wo ist der Bahnhof?|Promiňte, kde je nádraží?
+und|Ich trinke Tee und esse ein Brötchen.|Piju čaj a jím housku.
+oder|Möchtest du Kaffee oder Tee?|Chceš kávu, nebo čaj?
+aber|Das Hotel ist schön, aber teuer.|Hotel je hezký, ale drahý.
+denn|Ich bleibe zu Hause, denn ich bin krank.|Zůstanu doma, protože jsem nemocný.
+auch|Ich komme auch mit.|Půjdu taky.
+sehr|Das Essen ist sehr gut.|To jídlo je velmi dobré.
+viel|Ich arbeite viel.|Hodně pracuji.
+wenig|Ich habe heute wenig Zeit.|Dnes mám málo času.
+mehr|Ich brauche mehr Geld.|Potřebuju víc peněz.
+nur|Ich habe nur zehn Euro.|Mám jen deset eur.
+gern|Ich spiele gern Fußball.|Rád hraji fotbal.
+immer|Er kommt immer zu spät.|Vždycky přijde pozdě.
+oft|Wir gehen oft ins Kino.|Často chodíme do kina.
+manchmal|Manchmal koche ich am Abend.|Někdy večer vařím.
+nie|Ich trinke nie Bier.|Nikdy nepiju pivo.
+jetzt|Ich habe jetzt keine Zeit.|Teď nemám čas.
+gleich|Ich komme gleich!|Hned přijdu!
+bald|Der Bus kommt bald.|Autobus brzy přijede.
+schon|Bist du schon fertig?|Už jsi hotový?
+noch|Ich bin noch im Büro.|Jsem ještě v kanceláři.
+gestern|Gestern war ich im Kino.|Včera jsem byl v kině.
+später|Ich rufe dich später an.|Zavolám ti později.
+früh|Ich stehe immer früh auf.|Vstávám vždycky brzy.
+spät|Es ist schon spät.|Už je pozdě.
+abends|Abends lese ich ein Buch.|Večer si čtu knihu.
+mittags|Mittags esse ich in der Kantine.|V poledne jím v jídelně.
+hier|Hier ist mein Zimmer.|Tady je můj pokoj.
+dort|Dort ist die Haltestelle.|Tam je zastávka.
+da|Ist Peter da?|Je tu Petr?
+links|Die Bank ist links.|Banka je vlevo.
+rechts|Gehen Sie dann rechts.|Pak jděte doprava.
+geradeaus|Gehen Sie immer geradeaus.|Jděte pořád rovně.
+oben|Das Bad ist oben.|Koupelna je nahoře.
+unten|Die Küche ist unten.|Kuchyně je dole.
+in|Ich wohne in Berlin.|Bydlím v Berlíně.
+an|Das Bild hängt an der Wand.|Obraz visí na zdi.
+auf|Das Buch liegt auf dem Tisch.|Kniha leží na stole.
+aus|Ich komme aus Tschechien.|Jsem z Česka.
+bei|Ich wohne bei meinen Eltern.|Bydlím u rodičů.
+mit|Ich fahre mit dem Bus.|Jedu autobusem.
+nach|Nach der Arbeit gehe ich einkaufen.|Po práci jdu nakupovat.
+von|Das ist ein Geschenk von meiner Oma.|To je dárek od mé babičky.
+zu|Ich gehe zum Arzt.|Jdu k lékaři.
+für|Das Geschenk ist für dich.|Ten dárek je pro tebe.
+ohne|Ich trinke Kaffee ohne Zucker.|Piju kávu bez cukru.
+um|Der Film beginnt um acht Uhr.|Film začíná v osm hodin.
+vor|Ich warte vor dem Kino.|Čekám před kinem.
+nach Hause|Ich gehe jetzt nach Hause.|Teď jdu domů.
+zu Hause|Am Sonntag bin ich zu Hause.|V neděli jsem doma.
+eins|Ich habe nur eins.|Mám jen jedno.
+zwei|Ich habe zwei Kinder.|Mám dvě děti.
+drei|Wir bleiben drei Tage in Wien.|Zůstaneme tři dny ve Vídni.
+vier|Unsere Familie hat vier Personen.|Naše rodina má čtyři členy.
+fünf|Der Bus kommt in fünf Minuten.|Autobus přijede za pět minut.
+sechs|Ich stehe um sechs Uhr auf.|Vstávám v šest hodin.
+sieben|Die Woche hat sieben Tage.|Týden má sedm dní.
+acht|Ich arbeite acht Stunden am Tag.|Pracuji osm hodin denně.
+neun|Der Kurs beginnt um neun Uhr.|Kurz začíná v devět hodin.
+zehn|Das kostet zehn Euro.|To stojí deset eur.
+elf|Mein Sohn ist elf Jahre alt.|Mému synovi je jedenáct let.
+zwölf|Das Jahr hat zwölf Monate.|Rok má dvanáct měsíců.
+zwanzig|Ich bin zwanzig Jahre alt.|Je mi dvacet let.
+hundert|Das Zimmer kostet hundert Euro.|Pokoj stojí sto eur.
+tausend|Das Auto kostet tausend Euro.|Auto stojí tisíc eur.
+der Tag|Ich lerne jeden Tag Deutsch.|Každý den se učím německy.
+die Woche|Nächste Woche habe ich Urlaub.|Příští týden mám dovolenou.
+der Monat|Ich bleibe einen Monat in Deutschland.|Zůstanu měsíc v Německu.
+das Jahr|Ich lerne seit einem Jahr Deutsch.|Učím se německy už rok.
+die Stunde|Der Kurs dauert eine Stunde.|Kurz trvá hodinu.
+die Minute|Warte bitte eine Minute!|Počkej prosím minutu!
+die Uhr|Wie viel Uhr ist es?|Kolik je hodin?
+die Zeit|Hast du heute Zeit?|Máš dnes čas?
+der Morgen|Am Morgen trinke ich Kaffee.|Ráno piju kávu.
+der Vormittag|Am Vormittag arbeite ich.|Dopoledne pracuji.
+der Mittag|Am Mittag esse ich eine Suppe.|V poledne jím polévku.
+der Nachmittag|Am Nachmittag gehe ich in den Park.|Odpoledne jdu do parku.
+der Abend|Am Abend sehe ich fern.|Večer se dívám na televizi.
+die Nacht|In der Nacht schlafe ich.|V noci spím.
+das Wochenende|Am Wochenende fahre ich zu meinen Eltern.|O víkendu jedu k rodičům.
+der Montag|Am Montag arbeite ich im Büro.|V pondělí pracuji v kanceláři.
+der Dienstag|Am Dienstag habe ich Deutschkurs.|V úterý mám kurz němčiny.
+der Mittwoch|Am Mittwoch gehe ich schwimmen.|Ve středu chodím plavat.
+der Donnerstag|Am Donnerstag kommt meine Oma.|Ve čtvrtek přijede babička.
+der Freitag|Am Freitag gehen wir ins Kino.|V pátek jdeme do kina.
+der Samstag|Am Samstag kaufe ich ein.|V sobotu nakupuji.
+der Sonntag|Am Sonntag schlafe ich lange.|V neděli spím dlouho.
+der Januar|Im Januar ist es sehr kalt.|V lednu je velká zima.
+der Sommer|Im Sommer fahren wir ans Meer.|V létě jezdíme k moři.
+der Winter|Im Winter fahre ich Ski.|V zimě lyžuji.
+der Frühling|Im Frühling blühen die Blumen.|Na jaře kvetou květiny.
+der Herbst|Im Herbst regnet es oft.|Na podzim často prší.
+der Geburtstag|Heute ist mein Geburtstag.|Dnes mám narozeniny.
+das Kind|Das Kind spielt im Garten.|Dítě si hraje na zahradě.
+die Kinder|Die Kinder gehen in die Schule.|Děti chodí do školy.
+die Eltern|Meine Eltern wohnen in Brünn.|Moji rodiče bydlí v Brně.
+die Mutter|Meine Mutter kocht sehr gut.|Moje máma vaří moc dobře.
+der Vater|Mein Vater arbeitet in einer Bank.|Můj táta pracuje v bance.
+der Sohn|Mein Sohn spielt gern Fußball.|Můj syn rád hraje fotbal.
+die Tochter|Meine Tochter lernt Englisch.|Moje dcera se učí anglicky.
+die Familie|Meine Familie ist sehr groß.|Moje rodina je velmi velká.
+die Oma|Am Sonntag besuchen wir die Oma.|V neděli navštívíme babičku.
+der Opa|Mein Opa liest jeden Tag die Zeitung.|Můj děda každý den čte noviny.
+der Freund|Mein Freund heißt Tomáš.|Můj kamarád se jmenuje Tomáš.
+die Freundin|Ich gehe mit meiner Freundin ins Café.|Jdu s kamarádkou do kavárny.
+der Mensch|Er ist ein netter Mensch.|Je to milý člověk.
+die Leute|Viele Leute warten an der Haltestelle.|Na zastávce čeká hodně lidí.
+der Herr|Herr Novák ist mein Lehrer.|Pan Novák je můj učitel.
+das Baby|Das Baby schläft.|Miminko spí.
+der Junge|Der Junge ist zehn Jahre alt.|Tomu chlapci je deset let.
+das Mädchen|Das Mädchen singt ein Lied.|Ta dívka zpívá písničku.
+der Name|Wie ist Ihr Name?|Jak se jmenujete?
+der Vorname|Mein Vorname ist Jana.|Moje křestní jméno je Jana.
+die Adresse|Wie ist deine Adresse?|Jaká je tvoje adresa?
+die Telefonnummer|Kannst du mir deine Telefonnummer geben?|Můžeš mi dát své telefonní číslo?
+das Alter|Bitte schreiben Sie Ihr Alter hier.|Napište sem prosím svůj věk.
+das Land|Ich wohne auf dem Land.|Bydlím na venkově.
+die Sprache|Deutsch ist eine schöne Sprache.|Němčina je hezký jazyk.
+Deutsch|Ich spreche ein bisschen Deutsch.|Mluvím trochu německy.
+Tschechisch|Meine Muttersprache ist Tschechisch.|Mým rodným jazykem je čeština.
+Englisch|Sprichst du Englisch?|Mluvíš anglicky?
+das Zimmer|Mein Zimmer ist klein, aber gemütlich.|Můj pokoj je malý, ale útulný.
+die Küche|Die Küche ist sehr modern.|Kuchyně je velmi moderní.
+das Bad|Das Bad ist neben dem Schlafzimmer.|Koupelna je vedle ložnice.
+das Schlafzimmer|Im Schlafzimmer steht ein großes Bett.|V ložnici je velká postel.
+der Tisch|Das Essen steht auf dem Tisch.|Jídlo je na stole.
+der Stuhl|Der Stuhl ist bequem.|Ta židle je pohodlná.
+das Bett|Ich gehe um zehn Uhr ins Bett.|Chodím spát v deset hodin.
+das Sofa|Wir sitzen auf dem Sofa.|Sedíme na pohovce.
+der Schrank|Die Kleidung ist im Schrank.|Oblečení je ve skříni.
+die Tür|Mach bitte die Tür zu.|Zavři prosím dveře.
+das Fenster|Kannst du das Fenster öffnen?|Můžeš otevřít okno?
+die Lampe|Die Lampe ist kaputt.|Lampa je rozbitá.
+der Schlüssel|Ich finde meinen Schlüssel nicht.|Nemůžu najít klíč.
+der Garten|Wir haben einen kleinen Garten.|Máme malou zahradu.
+der Balkon|Ich trinke Kaffee auf dem Balkon.|Piju kávu na balkoně.
+die Straße|Ich wohne in der Hauptstraße.|Bydlím v Hlavní ulici.
+der Platz|Ist dieser Platz frei?|Je toto místo volné?
+das Dorf|Meine Oma wohnt in einem Dorf.|Moje babička bydlí na vesnici.
+die Schule|Die Schule beginnt um acht Uhr.|Škola začíná v osm hodin.
+der Supermarkt|Ich kaufe im Supermarkt ein.|Nakupuji v supermarketu.
+das Geschäft|Das Geschäft ist am Sonntag geschlossen.|Obchod je v neděli zavřený.
+der Laden|Der Laden an der Ecke ist sehr klein.|Krámek na rohu je velmi malý.
+die Bäckerei|In der Bäckerei kaufe ich Brötchen.|V pekárně kupuji housky.
+die Bank|Ich muss zur Bank gehen.|Musím jít do banky.
+die Post|Die Post ist neben dem Bahnhof.|Pošta je vedle nádraží.
+die Apotheke|Ich hole Tabletten in der Apotheke.|Vyzvednu si tablety v lékárně.
+das Krankenhaus|Das Krankenhaus ist nicht weit.|Nemocnice není daleko.
+der Arzt|Ich habe heute einen Termin beim Arzt.|Dnes mám schůzku u lékaře.
+das Restaurant|Wir essen heute im Restaurant.|Dnes jíme v restauraci.
+das Café|Treffen wir uns im Café?|Sejdeme se v kavárně?
+das Hotel|Das Hotel ist im Zentrum.|Hotel je v centru.
+der Park|Ich laufe jeden Morgen im Park.|Každé ráno běhám v parku.
+das Kino|Gehen wir heute ins Kino?|Půjdeme dnes do kina?
+der Bahnhof|Der Zug fährt vom Bahnhof ab.|Vlak odjíždí z nádraží.
+der Bus|Der Bus kommt um sieben Uhr.|Autobus přijede v sedm hodin.
+die Bahn|Ich fahre mit der Bahn zur Arbeit.|Jezdím do práce vlakem.
+die U-Bahn|Die U-Bahn ist sehr schnell.|Metro je velmi rychlé.
+die Straßenbahn|Die Straßenbahn hält vor dem Haus.|Tramvaj staví před domem.
+das Auto|Mein Auto ist rot.|Moje auto je červené.
+das Fahrrad|Ich fahre mit dem Fahrrad zur Schule.|Jezdím do školy na kole.
+das Taxi|Wir nehmen ein Taxi zum Flughafen.|Vezmeme si taxi na letiště.
+die Haltestelle|Wo ist die nächste Haltestelle?|Kde je nejbližší zastávka?
+das Ticket|Ich brauche ein Ticket nach Berlin.|Potřebuji lístek do Berlína.
+die Milch|Ich trinke Kaffee mit Milch.|Piju kávu s mlékem.
+der Saft|Ein Glas Saft, bitte.|Sklenici džusu, prosím.
+das Bier|Er trinkt ein Bier.|Pije (on) pivo.
+der Wein|Möchtest du ein Glas Wein?|Dáš si sklenku vína?
+das Essen|Das Essen ist fertig.|Jídlo je hotové.
+das Frühstück|Zum Frühstück esse ich Müsli.|K snídani jím müsli.
+das Mittagessen|Was gibt es zum Mittagessen?|Co je k obědu?
+das Abendessen|Das Abendessen ist um sieben Uhr.|Večeře je v sedm hodin.
+der Apfel|Ich esse jeden Tag einen Apfel.|Každý den sním jedno jablko.
+die Banane|Die Banane ist gelb.|Banán je žlutý.
+das Obst|Obst ist gesund.|Ovoce je zdravé.
+das Gemüse|Ich kaufe frisches Gemüse.|Kupuji čerstvou zeleninu.
+die Kartoffel|Wir essen Fleisch mit Kartoffeln.|Jíme maso s bramborami.
+die Tomate|Die Tomaten sind rot.|Rajčata jsou červená.
+der Salat|Ich esse einen Salat.|Jím salát.
+das Fleisch|Er isst kein Fleisch.|Nejí (on) maso.
+der Fisch|Heute gibt es Fisch.|Dnes je ryba.
+das Ei|Zum Frühstück esse ich ein Ei.|K snídani jím vejce.
+der Käse|Ich esse gern Käse.|Rád jím sýr.
+die Butter|Ich brauche Brot und Butter.|Potřebuji chleba a máslo.
+die Wurst|Die Kinder essen gern Wurst.|Děti rády jedí klobásu.
+der Reis|Wir kochen heute Reis.|Dnes vaříme rýži.
+die Nudeln|Ich koche Nudeln mit Tomatensoße.|Vařím těstoviny s rajčatovou omáčkou.
+die Suppe|Die Suppe ist sehr heiß.|Polévka je velmi horká.
+der Kuchen|Meine Oma backt einen Kuchen.|Moje babička peče koláč.
+die Schokolade|Kinder lieben Schokolade.|Děti milují čokoládu.
+das Brötchen|Ich kaufe zwei Brötchen.|Kupuji dvě housky.
+der Zucker|Ich trinke Tee ohne Zucker.|Piju čaj bez cukru.
+das Salz|Die Suppe braucht noch Salz.|Polévka potřebuje ještě sůl.
+die Pizza|Wir bestellen eine Pizza.|Objednáme si pizzu.
+das Glas|Ein Glas Wasser, bitte.|Sklenici vody, prosím.
+die Tasse|Ich trinke eine Tasse Tee.|Piju šálek čaje.
+die Flasche|Die Flasche ist leer.|Láhev je prázdná.
+der Teller|Der Teller steht auf dem Tisch.|Talíř je na stole.
+die Arbeit|Die Arbeit macht mir Spaß.|Práce mě baví.
+der Beruf|Was sind Sie von Beruf?|Jaké máte povolání?
+das Büro|Ich arbeite in einem Büro.|Pracuji v kanceláři.
+die Firma|Die Firma ist in Prag.|Firma je v Praze.
+der Kollege|Mein Kollege hilft mir.|Můj kolega mi pomáhá.
+die Kollegin|Meine Kollegin ist heute krank.|Moje kolegyně je dnes nemocná.
+der Chef|Der Chef ist heute nicht da.|Šéf tu dnes není.
+der Lehrer|Der Lehrer erklärt die Grammatik.|Učitel vysvětluje gramatiku.
+die Lehrerin|Unsere Lehrerin ist sehr nett.|Naše učitelka je velmi milá.
+der Student|Der Student wohnt in Leipzig.|Ten student bydlí v Lipsku.
+die Studentin|Sie ist Studentin in Wien.|Je (ona) studentka ve Vídni.
+der Schüler|Der Schüler macht seine Hausaufgaben.|Žák dělá domácí úkoly.
+der Kurs|Der Kurs ist am Dienstag.|Kurz je v úterý.
+die Klasse|In meiner Klasse sind zwanzig Schüler.|V mé třídě je dvacet žáků.
+das Buch|Ich lese ein spannendes Buch.|Čtu napínavou knihu.
+das Heft|Schreib das Wort ins Heft.|Napiš to slovo do sešitu.
+der Kuli|Kannst du mir deinen Kuli geben?|Můžeš mi dát svou propisku?
+das Papier|Ich brauche ein Blatt Papier.|Potřebuji list papíru.
+das Wort|Ich verstehe dieses Wort nicht.|Nerozumím tomuto slovu.
+der Satz|Lies bitte den Satz noch einmal.|Přečti prosím tu větu ještě jednou.
+die Frage|Ich habe eine Frage.|Mám otázku.
+die Antwort|Die Antwort ist richtig.|Ta odpověď je správná.
+die Hausaufgabe|Ich mache meine Hausaufgabe am Abend.|Domácí úkol dělám večer.
+das Geld|Ich habe kein Geld dabei.|Nemám u sebe peníze.
+der Euro|Das Brötchen kostet einen Euro.|Houska stojí jedno euro.
+der Preis|Der Preis ist gut.|Ta cena je dobrá.
+die Kasse|Bitte bezahlen Sie an der Kasse.|Zaplaťte prosím u pokladny.
+die Tasche|Meine Tasche ist sehr schwer.|Moje taška je velmi těžká.
+die Kleidung|Ich kaufe neue Kleidung.|Kupuji si nové oblečení.
+die Hose|Die Hose ist zu lang.|Ty kalhoty jsou moc dlouhé.
+das Hemd|Er trägt ein weißes Hemd.|Má na sobě bílou košili.
+das T-Shirt|Im Sommer trage ich ein T-Shirt.|V létě nosím tričko.
+das Kleid|Das Kleid ist sehr schön.|Ty šaty jsou moc hezké.
+die Jacke|Nimm eine Jacke mit, es ist kalt.|Vezmi si bundu, je zima.
+der Mantel|Im Winter trage ich einen Mantel.|V zimě nosím kabát.
+der Schuh|Ich finde meinen Schuh nicht.|Nemůžu najít svou botu.
+die Schuhe|Die Schuhe sind neu.|Ty boty jsou nové.
+der Rock|Sie trägt einen blauen Rock.|Má na sobě modrou sukni.
+die Mütze|Das Kind trägt eine Mütze.|Dítě má na sobě čepici.
+das Handy|Mein Handy ist kaputt.|Můj mobil je rozbitý.
+der Computer|Ich arbeite am Computer.|Pracuji na počítači.
+das Telefon|Das Telefon klingelt.|Zvoní telefon.
+die E-Mail|Ich schreibe eine E-Mail an meinen Chef.|Píšu e-mail šéfovi.
+das Internet|Ich suche die Adresse im Internet.|Hledám tu adresu na internetu.
+der Fernseher|Der Fernseher ist im Wohnzimmer.|Televize je v obýváku.
+das Foto|Das Foto ist sehr schön.|Ta fotka je moc hezká.
+der Brief|Ich schreibe einen Brief an meine Oma.|Píšu dopis babičce.
+die Nachricht|Ich habe eine Nachricht von dir bekommen.|Dostal jsem od tebe zprávu.
+die Zeitung|Mein Vater liest die Zeitung.|Můj táta čte noviny.
+der Körper|Sport ist gut für den Körper.|Sport je dobrý pro tělo.
+der Kopf|Mein Kopf tut weh.|Bolí mě hlava.
+das Auge|Sie hat blaue Augen.|Má modré oči.
+das Ohr|Mein Ohr tut weh.|Bolí mě ucho.
+die Nase|Das Baby hat eine kleine Nase.|Miminko má malý nos.
+der Mund|Mach bitte den Mund auf.|Otevři prosím pusu.
+der Zahn|Mein Zahn tut weh.|Bolí mě zub.
+die Hand|Gib mir die Hand.|Podej mi ruku.
+der Arm|Er hat den Arm gebrochen.|Zlomil si ruku.
+das Bein|Mein Bein tut weh.|Bolí mě noha.
+der Fuß|Ich gehe zu Fuß zur Arbeit.|Chodím do práce pěšky.
+der Bauch|Ich habe Bauchschmerzen.|Bolí mě břicho.
+der Rücken|Mein Rücken tut weh.|Bolí mě záda.
+das Haar|Da ist ein Haar in der Suppe.|V polévce je vlas.
+die Haare|Sie hat lange Haare.|Má dlouhé vlasy.
+das Fieber|Das Kind hat Fieber.|Dítě má horečku.
+die Tablette|Nimm eine Tablette nach dem Essen.|Vezmi si tabletu po jídle.
+das Wetter|Wie ist das Wetter heute?|Jaké je dnes počasí?
+die Sonne|Heute scheint die Sonne.|Dnes svítí slunce.
+der Regen|Bei Regen bleibe ich zu Hause.|Když prší, zůstávám doma.
+der Schnee|Im Winter liegt viel Schnee.|V zimě je hodně sněhu.
+der Wind|Der Wind ist heute sehr stark.|Vítr je dnes velmi silný.
+der Himmel|Der Himmel ist blau.|Nebe je modré.
+der Baum|Im Garten steht ein großer Baum.|Na zahradě stojí velký strom.
+die Blume|Ich schenke meiner Mutter eine Blume.|Dám mámě květinu.
+der Hund|Unser Hund heißt Max.|Náš pes se jmenuje Max.
+die Katze|Die Katze schläft auf dem Sofa.|Kočka spí na pohovce.
+das Tier|Welches Tier magst du?|Jaké zvíře máš rád?
+der Vogel|Der Vogel singt im Baum.|Pták zpívá na stromě.
+das Pferd|Das Pferd ist sehr groß.|Ten kůň je velmi velký.
+die Farbe|Rot ist meine Lieblingsfarbe.|Červená je moje oblíbená barva.
+rot|Das Auto ist rot.|To auto je červené.
+blau|Ich trage eine blaue Hose.|Mám na sobě modré kalhoty.
+grün|Das Gras ist grün.|Tráva je zelená.
+gelb|Die Zitrone ist gelb.|Citron je žlutý.
+schwarz|Ich trinke den Kaffee schwarz.|Piju kávu černou.
+weiß|Der Schnee ist weiß.|Sníh je bílý.
+grau|Der Himmel ist heute grau.|Nebe je dnes šedé.
+braun|Der Hund hat braune Augen.|Ten pes má hnědé oči.
+alt|Mein Opa ist achtzig Jahre alt.|Mému dědovi je osmdesát let.
+jung|Meine Lehrerin ist noch sehr jung.|Moje učitelka je ještě velmi mladá.
+schön|Prag ist eine schöne Stadt.|Praha je krásné město.
+hässlich|Das Haus ist alt und hässlich.|Ten dům je starý a ošklivý.
+lang|Der Film ist sehr lang.|Ten film je velmi dlouhý.
+kurz|Die Pause ist nur kurz.|Přestávka je jen krátká.
+billig|Das T-Shirt ist sehr billig.|To tričko je velmi levné.
+teuer|Das Hotel ist zu teuer.|Ten hotel je moc drahý.
+schlecht|Das Wetter ist heute schlecht.|Počasí je dnes špatné.
+richtig|Deine Antwort ist richtig.|Tvoje odpověď je správná.
+falsch|Das ist leider falsch.|To je bohužel špatně.
+heiß|Im Sommer ist es sehr heiß.|V létě je velké horko.
+leicht|Die Aufgabe ist leicht.|Ten úkol je snadný.
+schwer|Der Koffer ist sehr schwer.|Ten kufr je velmi těžký.
+langsam|Sprechen Sie bitte langsam.|Mluvte prosím pomalu.
+laut|Die Musik ist zu laut.|Ta hudba je moc hlasitá.
+leise|Sprich bitte leise, das Baby schläft.|Mluv prosím potichu, miminko spí.
+müde|Ich bin heute sehr müde.|Dnes jsem velmi unavený.
+krank|Ich bin krank und bleibe im Bett.|Jsem nemocný a zůstávám v posteli.
+gesund|Obst und Gemüse sind gesund.|Ovoce a zelenina jsou zdravé.
+glücklich|Wir sind sehr glücklich.|Jsme velmi šťastní.
+traurig|Warum bist du so traurig?|Proč jsi tak smutný?
+lecker|Der Kuchen ist sehr lecker.|Ten koláč je moc dobrý.
+süß|Die Schokolade ist sehr süß.|Ta čokoláda je velmi sladká.
+voll|Der Bus ist heute sehr voll.|Autobus je dnes velmi plný.
+leer|Der Kühlschrank ist leer.|Lednička je prázdná.
+offen|Die Apotheke ist bis acht Uhr offen.|Lékárna má otevřeno do osmi.
+geschlossen|Das Museum ist am Montag geschlossen.|Muzeum je v pondělí zavřené.
+frei|Ist der Platz hier frei?|Je tu volno?
+nett|Deine Schwester ist sehr nett.|Tvoje sestra je velmi milá.
+freundlich|Die Verkäuferin ist sehr freundlich.|Prodavačka je velmi přátelská.
+toll|Das Konzert war toll!|Koncert byl skvělý!
+wichtig|Die Prüfung ist sehr wichtig.|Ta zkouška je velmi důležitá.
+fertig|Ich bin mit der Arbeit fertig.|S prací jsem hotový.
+nah|Der Supermarkt ist ganz nah.|Supermarket je úplně blízko.
+weit|Ist es weit bis zum Bahnhof?|Je to daleko na nádraží?
+sein|Ich bin müde.|Jsem unavený.
+werden|Ich möchte Arzt werden.|Chci se stát lékařem.
+machen|Was machst du heute?|Co dnes děláš?
+gehen|Ich gehe jetzt nach Hause.|Teď jdu domů.
+kommen|Kommst du heute Abend?|Přijdeš dnes večer?
+fahren|Wir fahren morgen nach Wien.|Zítra jedeme do Vídně.
+laufen|Ich laufe jeden Morgen im Park.|Každé ráno běhám v parku.
+fliegen|Im Sommer fliegen wir nach Spanien.|V létě letíme do Španělska.
+essen|Was isst du gern?|Co rád jíš?
+kochen|Heute koche ich Suppe.|Dnes vařím polévku.
+bestellen|Ich möchte eine Pizza bestellen.|Chtěl bych si objednat pizzu.
+bezahlen|Kann ich mit Karte bezahlen?|Můžu zaplatit kartou?
+kosten|Was kostet das Ticket?|Kolik stojí ta jízdenka?
+nehmen|Ich nehme den Bus.|Pojedu autobusem.
+geben|Gib mir bitte das Salz.|Podej mi prosím sůl.
+bringen|Bringen Sie mir bitte die Rechnung.|Doneste mi prosím účet.
+brauchen|Ich brauche Hilfe.|Potřebuji pomoc.
+finden|Ich finde meine Brille nicht.|Nemůžu najít brýle.
+sehen|Siehst du das Haus dort?|Vidíš tamten dům?
+hören|Ich höre gern Musik.|Rád poslouchám hudbu.
+lesen|Am Abend lese ich ein Buch.|Večer čtu knihu.
+schreiben|Ich schreibe eine Nachricht.|Píšu zprávu.
+fragen|Darf ich etwas fragen?|Můžu se na něco zeptat?
+antworten|Bitte antworten Sie auf Deutsch.|Odpovězte prosím německy.
+sagen|Was sagst du?|Co říkáš?
+heißen|Ich heiße Petra.|Jmenuji se Petra.
+verstehen|Ich verstehe dich nicht.|Nerozumím ti.
+wissen|Ich weiß es nicht.|Nevím.
+kennen|Kennst du meinen Bruder?|Znáš mého bratra?
+glauben|Ich glaube, er kommt heute nicht.|Myslím, že dnes nepřijde.
+denken|Ich denke oft an dich.|Často na tebe myslím.
+möchten|Ich möchte einen Kaffee.|Dal bych si kávu.
+mögen|Ich mag Katzen.|Mám rád kočky.
+können|Kannst du schwimmen?|Umíš plavat?
+müssen|Ich muss heute arbeiten.|Dnes musím pracovat.
+wollen|Wir wollen ins Kino gehen.|Chceme jít do kina.
+dürfen|Darf ich hier sitzen?|Smím si sem sednout?
+sollen|Du sollst mehr Wasser trinken.|Máš pít víc vody.
+spielen|Die Kinder spielen im Park.|Děti si hrají v parku.
+schlafen|Das Baby schläft schon.|Miminko už spí.
+aufstehen|Ich stehe um sechs Uhr auf.|Vstávám v šest hodin.
+duschen|Ich dusche jeden Morgen.|Každé ráno se sprchuji.
+helfen|Kannst du mir helfen?|Můžeš mi pomoct?
+öffnen|Der Laden öffnet um neun Uhr.|Obchod otevírá v devět hodin.
+schließen|Bitte schließen Sie die Tür.|Zavřete prosím dveře.
+warten|Ich warte auf den Bus.|Čekám na autobus.
+bleiben|Ich bleibe heute zu Hause.|Dnes zůstanu doma.
+liegen|Das Handy liegt auf dem Tisch.|Mobil leží na stole.
+stehen|Die Vase steht auf dem Tisch.|Váza stojí na stole.
+sitzen|Wir sitzen im Garten.|Sedíme na zahradě.
+leben|Meine Schwester lebt in Deutschland.|Moje sestra žije v Německu.
+lieben|Ich liebe dich.|Miluji tě.
+besuchen|Am Sonntag besuche ich meine Eltern.|V neděli navštívím rodiče.
+zeigen|Kannst du mir den Weg zeigen?|Můžeš mi ukázat cestu?
+anrufen|Ich rufe dich morgen an.|Zítra ti zavolám.
+studieren|Mein Bruder studiert Medizin.|Můj bratr studuje medicínu.
+üben|Ich übe jeden Tag Deutsch.|Každý den procvičuji němčinu.
+wiederholen|Können Sie das bitte wiederholen?|Můžete to prosím zopakovat?
+beginnen|Der Unterricht beginnt um acht Uhr.|Vyučování začíná v osm hodin.
+anfangen|Wann fängt der Film an?|Kdy začíná film?
+enden|Der Kurs endet im Juni.|Kurz končí v červnu.
+reisen|Ich reise gern.|Rád cestuji.
+tanzen|Tanzt du gern?|Tancuješ rád?
+singen|Meine Tochter singt im Chor.|Moje dcera zpívá ve sboru.
+schwimmen|Im Sommer schwimmen wir im See.|V létě plaveme v jezeře.
+malen|Das Kind malt ein Bild.|Dítě maluje obrázek.
+fotografieren|Im Urlaub fotografiere ich viel.|Na dovolené hodně fotím.
+einkaufen|Am Samstag kaufe ich ein.|V sobotu nakupuji.
+verkaufen|Wir verkaufen unser Auto.|Prodáváme naše auto.
+mieten|Wir mieten eine Wohnung in Berlin.|Pronajímáme si byt v Berlíně.
+putzen|Am Samstag putze ich die Wohnung.|V sobotu uklízím byt.
+waschen|Ich wasche mir die Hände.|Myju si ruce.
+tragen|Sie trägt heute ein rotes Kleid.|Má dnes na sobě červené šaty.
+anziehen|Zieh dir eine Jacke an!|Obleč si bundu!
+mitkommen|Kommst du mit ins Kino?|Půjdeš s námi do kina?
+fernsehen|Am Abend sehe ich fern.|Večer se dívám na televizi.
+treffen|Ich treffe meine Freunde im Café.|Potkávám se s přáteli v kavárně.
+suchen|Ich suche eine Wohnung.|Hledám byt.
+zahlen|Ich möchte bitte zahlen.|Chtěl bych zaplatit.
+holen|Ich hole schnell Brot.|Skočím rychle pro chleba.
+legen|Leg das Buch auf den Tisch.|Polož tu knihu na stůl.
+stellen|Ich stelle die Flasche in den Kühlschrank.|Dám láhev do ledničky.
+setzen|Setzen Sie sich bitte.|Posaďte se prosím.
+fallen|Pass auf, du fällst!|Pozor, spadneš!
+gewinnen|Unsere Mannschaft gewinnt das Spiel.|Náš tým vyhrává zápas.
+verlieren|Ich habe meinen Schlüssel verloren.|Ztratil jsem klíč.
+vergessen|Ich habe deinen Namen vergessen.|Zapomněl jsem tvoje jméno.
+erklären|Kannst du mir das erklären?|Můžeš mi to vysvětlit?
+erzählen|Erzähl mir von deinem Urlaub!|Vyprávěj mi o své dovolené!
+die Musik|Ich höre gern laute Musik.|Rád poslouchám hlasitou hudbu.
+der Film|Der Film war sehr gut.|Ten film byl moc dobrý.
+das Spiel|Das Spiel beginnt um acht Uhr.|Zápas začíná v osm hodin.
+der Sport|Ich mache jeden Tag Sport.|Každý den sportuji.
+der Fußball|Am Samstag spielen wir Fußball.|V sobotu hrajeme fotbal.
+das Hobby|Mein Hobby ist Lesen.|Můj koníček je čtení.
+der Urlaub|Im August habe ich Urlaub.|V srpnu mám dovolenou.
+die Reise|Die Reise nach Rom war wunderbar.|Cesta do Říma byla nádherná.
+der Koffer|Mein Koffer ist schon fertig.|Kufr mám už sbalený.
+der Pass|Vergiss deinen Pass nicht!|Nezapomeň pas!
+das Meer|Wir fahren im Sommer ans Meer.|V létě jedeme k moři.
+der See|Der See ist sehr tief.|To jezero je velmi hluboké.
+der Berg|Wir wandern auf den Berg.|Jdeme na tu horu.
+der Fluss|Durch Prag fließt ein Fluss.|Prahou protéká řeka.
+der Weg|Ich kenne den Weg nicht.|Neznám cestu.
+die Ecke|Die Bäckerei ist an der Ecke.|Pekárna je na rohu.
+die Mitte|Der Tisch steht in der Mitte.|Stůl stojí uprostřed.
+der Termin|Ich habe morgen einen Termin.|Zítra mám schůzku.
+das Ende|Am Ende des Films war ich traurig.|Na konci filmu jsem byl smutný.
+der Anfang|Am Anfang ist alles schwer.|Na začátku je všechno těžké.
+die Hilfe|Vielen Dank für die Hilfe!|Moc děkuji za pomoc!
+das Problem|Kein Problem!|Žádný problém!
+die Idee|Das ist eine gute Idee.|To je dobrý nápad.
+das Ding|Was ist das für ein Ding?|Co je to za věc?
+die Sache|Das ist eine wichtige Sache.|To je důležitá věc.
+die Zahl|Sieben ist meine Glückszahl.|Sedm je moje šťastné číslo.
+die Nummer|Welche Nummer hat dein Zimmer?|Jaké číslo má tvůj pokoj?
+die Person|Der Tisch ist für vier Personen.|Ten stůl je pro čtyři osoby.
+der Nachbar|Unser Nachbar ist sehr freundlich.|Náš soused je velmi přátelský.
+die Nachbarin|Meine Nachbarin hat eine Katze.|Moje sousedka má kočku.
+der Gast|Heute Abend haben wir Gäste.|Dnes večer máme hosty.
+der Kellner|Der Kellner bringt die Speisekarte.|Číšník nese jídelní lístek.
+die Rechnung|Die Rechnung, bitte!|Účet, prosím!
+die Karte|Kann ich mit Karte zahlen?|Můžu platit kartou?
+die Speisekarte|Kann ich bitte die Speisekarte haben?|Můžu prosím jídelní lístek?
+der Hunger|Ich habe großen Hunger.|Mám velký hlad.
+der Durst|Hast du Durst?|Máš žízeň?
+das Wasser|Ich trinke viel Wasser.|Piju hodně vody.
+die Orange|Die Orange ist sehr süß.|Ten pomeranč je velmi sladký.
+die Zitrone|Ich trinke Tee mit Zitrone.|Piju čaj s citronem.
+der Joghurt|Zum Frühstück esse ich einen Joghurt.|K snídani jím jogurt.
+das Eis|Im Sommer essen wir gern Eis.|V létě rádi jíme zmrzlinu.
+das Hähnchen|Heute gibt es Hähnchen mit Reis.|Dnes je kuře s rýží.
+die Zwiebel|Ich schneide eine Zwiebel.|Krájím cibuli.
+das Öl|Ich brauche Öl für den Salat.|Potřebuji olej do salátu.
+der Pfeffer|Bitte noch etwas Pfeffer.|Ještě trochu pepře, prosím.
+das Messer|Das Messer ist sehr scharf.|Ten nůž je velmi ostrý.
+die Gabel|Ich brauche eine Gabel.|Potřebuji vidličku.
+der Löffel|Die Suppe isst man mit dem Löffel.|Polévka se jí lžící.

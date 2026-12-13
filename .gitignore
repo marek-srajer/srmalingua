@@ -1,0 +1,64 @@
+# Secrets – never commit (real values live only on the server / in macOS Keychain)
+.env
+.env.*
+**/api/config.php
+!public/api/config.php
+**/mail-config.php
+**/config.local.php
+*.pem
+!public/api/backup-cert.pem
+planovac/api/config.php
+planovac/api/service-account.json
+
+# Build output (python3 build-production.py)
+/dist/
+/dist-test/
+/app.js
+/boot.js
+/index.html
+/kurzy/*.js
+planovac/dist/
+
+# Dependencies
+node_modules/
+
+# Test runner copies dist/ into testy/ – keep only the test sources
+/testy/*
+!/testy/t*.js
+!/testy/t*.php
+!/testy/run-all.sh
+!/testy/run3.js
+!/testy/run3.js.user.json
+!/testy/README.md
+!/testy/package.json
+!/testy/esq.json
+!/testy/react.production.min.js
+!/testy/react-dom.production.min.js
+!/testy/qt/
+/testy/qt/api/*
+!/testy/qt/api/db.php
+
+# Private / working folders (kept outside the public repo)
+/_nenahravat/
+/mustky/
+/zdroje/
+/archiv/
+/marketing/
+/emaily/
+/gen/
+/nahrat-na-server/
+/Claude outputs/
+/Audi edit*/
+public/api/oslovovani/
+planovac/_nasazeni/
+planovac/audit/
+*.pdf
+*.zip
+*.tgz
+
+# OS / tools
+.DS_Store
+* 2.*
+.claude/
+.superpowers/
+graphify-out/

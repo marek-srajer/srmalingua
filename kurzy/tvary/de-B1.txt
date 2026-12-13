@@ -1,0 +1,452 @@
+die Ausbildung|Pl. die Ausbildungen|vzdělávání
+die Weiterbildung|Pl. die Weiterbildungen|
+der Lebenslauf|Pl. die Lebensläufe|
+das Vorstellungsgespräch|Pl. die Vorstellungsgespräche|
+die Arbeitszeit|Pl. die Arbeitszeiten|
+die Überstunden|j. č. die Überstunde|
+der Arbeitgeber|Pl. die Arbeitgeber|
+der Arbeitnehmer|Pl. die Arbeitnehmer|
+die Abteilung|Pl. die Abteilungen|
+die Leitung|Pl. die Leitungen|řízení; potrubí, vedení (elektrické)
+das Unternehmen|Pl. die Unternehmen|
+der Betrieb|Pl. die Betriebe|podnik; außer Betrieb = mimo provoz
+die Branche|Pl. die Branchen|
+die Kenntnisse|j. č. die Kenntnis|
+die Fähigkeit|Pl. die Fähigkeiten|
+die Arbeitslosigkeit|jen j. č.|
+die Gesellschaft|Pl. die Gesellschaften|společnost (firma)
+die Politik|jen j. č.|
+die Regierung|Pl. die Regierungen|
+der Staat|Pl. die Staaten|
+das Gesetz|Pl. die Gesetze|
+die Wahl|Pl. die Wahlen|volba
+die Bürger|j. č. der Bürger|
+die Steuer|Pl. die Steuern|das Steuer = volant
+die Wirtschaft|Pl. die Wirtschaften|ekonomika
+die Industrie|Pl. die Industrien|
+der Handel|jen j. č.|obchodování
+die Kultur|Pl. die Kulturen|
+die Tradition|Pl. die Traditionen|
+die Religion|Pl. die Religionen|víra
+die Bevölkerung|Pl. die Bevölkerungen|populace
+die Generation|Pl. die Generationen|pokolení
+die Jugend|jen j. č.|mládí
+die Rente|Pl. die Renten|
+die Umweltverschmutzung|jen j. č.|
+der Klimawandel|jen j. č.|
+die Energie|Pl. die Energien|
+der Abfall|Pl. die Abfälle|pokles
+das Recycling|jen j. č.|
+die Mülltrennung|jen j. č.|
+die Ernährung|jen j. č.|strava
+die Bewegung|Pl. die Bewegungen|hnutí
+der Stress|jen j. č.|
+die Behandlung|Pl. die Behandlungen|zacházení, ošetření
+die Untersuchung|Pl. die Untersuchungen|vyšetřování, průzkum
+die Verletzung|Pl. die Verletzungen|porušení (zákona)
+die Operation|Pl. die Operationen|
+die Allergie|Pl. die Allergien|
+die Entwicklung|Pl. die Entwicklungen|rozvoj
+der Grund|Pl. die Gründe|pozemek, dno; im Grunde = v podstatě
+die Ursache|Pl. die Ursachen|Keine Ursache! = Není zač!
+die Folge|Pl. die Folgen|důsledek; díl seriálu
+das Ergebnis|Pl. die Ergebnisse|
+die Möglichkeit|Pl. die Möglichkeiten|
+die Wahrheit|Pl. die Wahrheiten|
+die Lüge|Pl. die Lügen|
+der Zweifel|Pl. die Zweifel|
+die Entscheidung|Pl. die Entscheidungen|
+der Unterschied|Pl. die Unterschiede|
+der Vergleich|Pl. die Vergleiche|porovnání
+der Vorteil|Pl. die Vorteile|
+der Nachteil|Pl. die Nachteile|
+die Bedeutung|Pl. die Bedeutungen|smysl
+das Thema|Pl. die Themen|námět
+der Inhalt|Pl. die Inhalte|
+der Artikel|Pl. die Artikel|člen (der, die, das); zboží
+die Diskussion|Pl. die Diskussionen|
+das Argument|Pl. die Argumente|
+die Beschwerde|Pl. die Beschwerden|Pl. die Beschwerden = potíže (zdravotní)
+die Auskunft|Pl. die Auskünfte|
+die Mitteilung|Pl. die Mitteilungen|oznámení
+die Anzeige|Pl. die Anzeigen|udání (na policii)
+die Sprachkenntnisse|j. č. die Sprachkenntnis|
+die Aussprache|Pl. die Aussprachen|rozhovor (vyjasnění)
+die Grammatik|Pl. die Grammatiken|mluvnice
+der Wortschatz|Pl. die Wortschätze|
+die Bildung|jen j. č.|tvoření
+die Wissenschaft|Pl. die Wissenschaften|
+die Forschung|Pl. die Forschungen|bádání
+das Wissen|jen j. č.|
+die Vorbereitung|Pl. die Vorbereitungen|
+der Abschluss|Pl. die Abschlüsse|uzavření (smlouvy)
+das Semester|Pl. die Semester|
+die Vorlesung|Pl. die Vorlesungen|
+die Teilnahme|jen j. č.|
+der Teilnehmer|Pl. die Teilnehmer|
+die Veranstaltung|Pl. die Veranstaltungen|
+die Eintrittskarte|Pl. die Eintrittskarten|
+der Eintritt|Pl. die Eintritte|
+die Vorstellung|Pl. die Vorstellungen|představa
+die Mannschaft|Pl. die Mannschaften|posádka, družstvo
+das Training|Pl. die Trainings|
+der Wettbewerb|Pl. die Wettbewerbe|konkurence
+die Erholung|jen j. č.|
+die Landschaft|Pl. die Landschaften|kraj
+die Gegend|Pl. die Gegenden|kraj
+die Hauptstadt|Pl. die Hauptstädte|
+die Kontrolle|Pl. die Kontrollen|
+der Zoll|Pl. die Zölle|celnice
+die Währung|Pl. die Währungen|
+der Aufenthalt|Pl. die Aufenthalte|zastávka (vlaku)
+die Buchung|Pl. die Buchungen|
+die Bestätigung|Pl. die Bestätigungen|
+die Erlaubnis|Pl. die Erlaubnisse|dovolení
+die Genehmigung|Pl. die Genehmigungen|povolení
+die Behörde|Pl. die Behörden|
+der Antrag|Pl. die Anträge|návrh; žádost o ruku (Heiratsantrag)
+die Gebühr|Pl. die Gebühren|
+die Kündigung|Pl. die Kündigungen|
+die Frist|Pl. die Fristen|
+die Unterlagen|jen množné číslo|
+der Nachweis|Pl. die Nachweise|
+die Bescheinigung|Pl. die Bescheinigungen|osvědčení
+die Wohnungssuche|jen j. č.|
+die Nebenkosten|jen množné číslo|
+die Kaution|Pl. die Kautionen|
+der Mieter|Pl. die Mieter|nájemce
+das Erdgeschoss|Pl. die Erdgeschosse|
+das Stockwerk|Pl. die Stockwerke|poschodí
+die Ausstattung|Pl. die Ausstattungen|zařízení
+die Lage|Pl. die Lagen|situace; vrstva
+das Gebäude|Pl. die Gebäude|
+die Fabrik|Pl. die Fabriken|
+die Werkstatt|Pl. die Werkstätten|autoservis
+die Botschaft|Pl. die Botschaften|poselství
+das Konsulat|Pl. die Konsulate|
+das Einkommen|Pl. die Einkommen|
+die Ausgaben|j. č. die Ausgabe (také vydání knihy)|
+die Kosten|jen množné číslo|výdaje
+die Schulden|jen množné číslo|
+der Kredit|Pl. die Kredite|
+die Zinsen|j. č. der Zins|
+die Überweisung|Pl. die Überweisungen|doporučení k lékaři
+das Bargeld|jen j. č.|
+der Charakter|Pl. die Charaktere|
+die Eigenschaft|Pl. die Eigenschaften|
+das Verhalten|jen j. č.|
+die Beziehung|Pl. die Beziehungen|Pl. die Beziehungen = známosti, konexe
+die Freundschaft|Pl. die Freundschaften|
+das Vertrauen|jen j. č.|
+der Streit|Pl. die Streite|spor
+die Geduld|jen j. č.|
+der Respekt|jen j. č.|
+die Sorge|Pl. die Sorgen|obava, péče
+die Überraschung|Pl. die Überraschungen|
+die Enttäuschung|Pl. die Enttäuschungen|
+der Mut|jen j. č.|
+sich vorbereiten|bereitet sich vor · bereitete sich vor · hat sich vorbereitet|
+erreichen|erreicht · erreichte · hat erreicht|zastihnout (telefonem), stihnout (vlak)
+entwickeln|entwickelt · entwickelte · hat entwickelt|vyvolat (fotky)
+leiten|leitet · leitete · hat geleitet|
+führen|führt · führte · hat geführt|
+verbessern|verbessert · verbesserte · hat verbessert|opravit
+erhöhen|erhöht · erhöhte · hat erhöht|
+senken|senkt · senkte · hat gesenkt|
+teilnehmen|nimmt teil · nahm teil · hat teilgenommen|
+vereinbaren|vereinbart · vereinbarte · hat vereinbart|domluvit
+verschieben|verschiebt · verschob · hat verschoben|přesunout
+absagen|sagt ab · sagte ab · hat abgesagt|
+zusagen|sagt zu · sagte zu · hat zugesagt|vyhovovat (Das sagt mir zu.)
+bestätigen|bestätigt · bestätigte · hat bestätigt|
+informieren|informiert · informierte · hat informiert|
+mitteilen|teilt mit · teilte mit · hat mitgeteilt|oznámit
+sich beschweren|beschwert sich · beschwerte sich · hat sich beschwert|
+sich entschuldigen|entschuldigt sich · entschuldigte sich · hat sich entschuldigt|
+behaupten|behauptet · behauptete · hat behauptet|
+begründen|begründet · begründete · hat begründet|založit
+überzeugen|überzeugt · überzeugte · hat überzeugt|
+widersprechen|widerspricht · widersprach · hat widersprochen|
+zustimmen|stimmt zu · stimmte zu · hat zugestimmt|
+ablehnen|lehnt ab · lehnte ab · hat abgelehnt|
+akzeptieren|akzeptiert · akzeptierte · hat akzeptiert|
+kritisieren|kritisiert · kritisierte · hat kritisiert|
+loben|lobt · lobte · hat gelobt|
+beantworten|beantwortet · beantwortete · hat beantwortet|zodpovědět
+nachdenken|denkt nach · dachte nach · hat nachgedacht|uvažovat
+überlegen|überlegt · überlegte · hat überlegt|überlegen (příd. jm.) = nadřazený, lepší
+sich entscheiden|entscheidet sich · entschied sich · hat sich entschieden|
+feststellen|stellt fest · stellte fest · hat festgestellt|
+bemerken|bemerkt · bemerkte · hat bemerkt|poznamenat
+beachten|beachtet · beachtete · hat beachtet|
+vermuten|vermutet · vermutete · hat vermutet|
+erwarten|erwartet · erwartete · hat erwartet|
+befürchten|befürchtet · befürchtete · hat befürchtet|
+sich interessieren|interessiert sich · interessierte sich · hat sich interessiert|sich interessieren für = zajímat se o
+sich kümmern|kümmert sich · kümmerte sich · hat sich gekümmert|sich kümmern um = starat se o
+sich verlieben|verliebt sich · verliebte sich · hat sich verliebt|
+sich trennen|trennt sich · trennte sich · hat sich getrennt|
+sich streiten|streitet sich · stritt sich · hat sich gestritten|
+vertrauen|vertraut · vertraute · hat vertraut|
+vermissen|vermisst · vermisste · hat vermisst|pohřešovat
+unterstützen|unterstützt · unterstützte · hat unterstützt|
+sich ärgern|ärgert sich · ärgerte sich · hat sich geärgert|
+sich gewöhnen|gewöhnt sich · gewöhnte sich · hat sich gewöhnt|sich gewöhnen an = zvyknout si na
+sich beeilen|beeilt sich · beeilte sich · hat sich beeilt|
+sich verspäten|verspätet sich · verspätete sich · hat sich verspätet|
+sich setzen|setzt sich · setzte sich · hat sich gesetzt|
+sich waschen|wäscht sich · wusch sich · hat sich gewaschen|
+sich anziehen|zieht sich an · zog sich an · hat sich angezogen|
+sich langweilen|langweilt sich · langweilte sich · hat sich gelangweilt|
+sich erholen|erholt sich · erholte sich · hat sich erholt|
+sich verletzen|verletzt sich · verletzte sich · hat sich verletzt|
+behandeln|behandelt · behandelte · hat behandelt|zacházet; projednat
+untersuchen|untersucht · untersuchte · hat untersucht|zkoumat
+abnehmen|nimmt ab · nahm ab · hat abgenommen|sejmout; zvednout telefon
+zunehmen|nimmt zu · nahm zu · hat zugenommen|přibývat
+verhindern|verhindert · verhinderte · hat verhindert|zamezit
+schützen|schützt · schützte · hat geschützt|
+trennen|trennt · trennte · hat getrennt|
+verbrauchen|verbraucht · verbrauchte · hat verbraucht|
+produzieren|produziert · produzierte · hat produziert|
+herstellen|stellt her · stellte her · hat hergestellt|
+liefern|liefert · lieferte · hat geliefert|
+umtauschen|tauscht um · tauschte um · hat umgetauscht|
+reklamieren|reklamiert · reklamierte · hat reklamiert|
+überweisen|überweist · überwies · hat überwiesen|poslat (k lékaři)
+abheben|hebt ab · hob ab · hat abgehoben|zvednout (telefon); vzlétnout
+leisten|leistet · leistete · hat geleistet|sich etwas leisten = dovolit si něco
+beantragen|beantragt · beantragte · hat beantragt|
+genehmigen|genehmigt · genehmigte · hat genehmigt|
+verlängern|verlängert · verlängerte · hat verlängert|
+erlauben|erlaubt · erlaubte · hat erlaubt|povolit
+verbieten|verbietet · verbot · hat verboten|
+zulassen|lässt zu · ließ zu · hat zugelassen|povolit, dopustit
+benötigen|benötigt · benötigte · hat benötigt|
+besitzen|besitzt · besaß · hat besessen|
+enthalten|enthält · enthielt · hat enthalten|sich enthalten = zdržet se
+entstehen|entsteht · entstand · ist entstanden|
+passieren|passiert · passierte · ist passiert|projet (kolem)
+geschehen|geschieht · geschah · ist geschehen|dít se
+vorkommen|kommt vor · kam vor · ist vorgekommen|připadat (Das kommt mir komisch vor.)
+klingen|klingt · klang · hat geklungen|
+riechen|riecht · roch · hat gerochen|páchnout
+fühlen|fühlt · fühlte · hat gefühlt|
+beobachten|beobachtet · beobachtete · hat beobachtet|
+bemühen|bemüht · bemühte · hat bemüht|sich bemühen = snažit se
+gelingen|gelingt · gelang · ist gelungen|
+scheitern|scheitert · scheiterte · ist gescheitert|
+aufhören|hört auf · hörte auf · hat aufgehört|
+fortsetzen|setzt fort · setzte fort · hat fortgesetzt|
+dauern|dauert · dauerte · hat gedauert|
+verbringen|verbringt · verbrachte · hat verbracht|prožít
+sich lohnen|lohnt sich · lohnte sich · hat sich gelohnt|
+nötig||nezbytný
+ehrlich||poctivý
+eifersüchtig||závistivý
+stolz||pyšný
+gemütlich||pohodlný
+spannend||poutavý
+schrecklich||strašný
+persönlich||osobně
+verschieden||odlišný
+gleichzeitig||současný
+eigentlich||vlastní
+hoffentlich||snad
+wahrscheinlich||pravděpodobný
+bestimmt||určitý
+plötzlich||najednou
+endlich||nakonec
+inzwischen||zatím
+sonst||jinak; Sonst noch etwas? = Ještě něco?
+trotz|+ 2. pád|
+wegen|+ 2. pád (hovorově i 3. pád)|
+während|+ 2. pád; spojka: zatímco|
+statt|+ 2. pád|
+innerhalb|+ 2. pád|
+außerhalb|+ 2. pád|
+entlang|+ 4. pád (den Fluss entlang)|
+obwohl|vedlejší věta, sloveso na konec|přestože
+damit|vedlejší věta, sloveso na konec|tím (Was meinst du damit?)
+bevor|vedlejší věta, sloveso na konec|
+nachdem|vedlejší věta, sloveso na konec|
+seitdem|vedlejší věta, sloveso na konec|
+sobald|vedlejší věta, sloveso na konec|
+falls|vedlejší věta, sloveso na konec|
+solange|vedlejší věta, sloveso na konec|
+der Bereich|Pl. die Bereiche|obor
+das Projekt|Pl. die Projekte|
+die Sitzung|Pl. die Sitzungen|schůze
+das Protokoll|Pl. die Protokolle|
+der Bericht|Pl. die Berichte|
+die Präsentation|Pl. die Präsentationen|
+die Konferenz|Pl. die Konferenzen|
+der Auftrag|Pl. die Aufträge|příkaz
+die Lieferung|Pl. die Lieferungen|
+die Qualität|Pl. die Qualitäten|jakost
+die Menge|Pl. die Mengen|spousta; dav
+das Material|Pl. die Materialien|
+das Werkzeug|Pl. die Werkzeuge|nářadí
+die Maschine|Pl. die Maschinen|
+das Gerät|Pl. die Geräte|nářadí, náčiní
+die Technik|Pl. die Techniken|
+die Software|Pl. die Softwares|
+die Datei|Pl. die Dateien|
+der Anhang|Pl. die Anhänge|
+die Anmeldung|Pl. die Anmeldungen|recepce (u lékaře)
+der Zugang|Pl. die Zugänge|vstup
+die Verbindung|Pl. die Verbindungen|spoj (vlakový); sloučenina
+der Akku|Pl. die Akkus|
+das Ladegerät|Pl. die Ladegeräte|
+die Medien|j. č. das Medium|
+der Journalist|Pl. die Journalisten|
+die Umfrage|Pl. die Umfragen|průzkum
+die Statistik|Pl. die Statistiken|
+die Ansicht|Pl. die Ansichten|
+der Standpunkt|Pl. die Standpunkte|hledisko
+der Eindruck|Pl. die Eindrücke|
+die Erinnerung|Pl. die Erinnerungen|paměť; upomínka
+das Gedächtnis|Pl. die Gedächtnisse|
+die Fantasie|Pl. die Fantasien|
+die Schwierigkeit|Pl. die Schwierigkeiten|potíž
+das Risiko|Pl. die Risiken|
+die Chance|Pl. die Chancen|
+der Zufall|Pl. die Zufälle|
+die Absicht|Pl. die Absichten|záměr
+der Wunsch|Pl. die Wünsche|
+die Hoffnung|Pl. die Hoffnungen|
+die Kindheit|jen j. č.|
+die Erziehung|jen j. č.|
+der Kindergarten|Pl. die Kindergärten|mateřská škola
+die Schwangerschaft|Pl. die Schwangerschaften|
+die Geburt|Pl. die Geburten|porod
+der Tod|Pl. die Tode|úmrtí
+die Beerdigung|Pl. die Beerdigungen|
+der Verwandte|Pl. die Verwandten|
+die Nachbarschaft|Pl. die Nachbarschaften|
+der Ehepartner|Pl. die Ehepartner|
+die Scheidung|Pl. die Scheidungen|
+das Haustier|Pl. die Haustiere|
+die Ernte|Pl. die Ernten|úroda
+die Pflanze|Pl. die Pflanzen|
+das Klima|Pl. die Klimas / Klimate|podnebí
+die Hitze|jen j. č.|vedro
+die Kälte|jen j. č.|
+der Sturm|Pl. die Stürme|vichřice
+die Wettervorhersage|Pl. die Wettervorhersagen|
+die Jahreszeit|Pl. die Jahreszeiten|
+der Grad|Pl. die Grade (po číslovce: 20 Grad)|
+die Sorte|Pl. die Sorten|odrůda
+die Marke|Pl. die Marken|známka
+die Garantie|Pl. die Garantien|
+die Reklamation|Pl. die Reklamationen|
+der Umtausch|Pl. die Umtausche|
+die Bestellung|Pl. die Bestellungen|
+die Lieferadresse|Pl. die Lieferadressen|
+die Zahlung|Pl. die Zahlungen|
+der Betrag|Pl. die Beträge|
+die Summe|Pl. die Summen|částka
+das Vermögen|Pl. die Vermögen|jmění; schopnost
+der Gewinn|Pl. die Gewinne|
+der Verlust|Pl. die Verluste|
+die Mahlzeit|Pl. die Mahlzeiten|Mahlzeit! = Dobrou chuť (pozdrav v poledne)
+die Zutat|Pl. die Zutaten|
+der Geschmack|Pl. die Geschmäcke|vkus
+das Gewürz|Pl. die Gewürze|
+die Portion|Pl. die Portionen|
+scharf|schärfer · am schärfsten|
+sauer||naštvaný (hovorově: Ich bin sauer.)
+roh||surový, hrubý
+satt||Ich habe es satt. = Mám toho dost.
+übrig||zbývající
+fehlen|fehlt · fehlte · hat gefehlt|Was fehlt dir? = Co ti je?
+reichen|reicht · reichte · hat gereicht|podat
+merken|merkt · merkte · hat gemerkt|sich etwas merken = zapamatovat si
+lösen|löst · löste · hat gelöst|koupit (jízdenku)
+messen|misst · maß · hat gemessen|
+wiegen|wiegt · wog · hat gewogen|
+zählen|zählt · zählte · hat gezählt|
+rechnen|rechnet · rechnete · hat gerechnet|rechnen mit = počítat s
+steigen|steigt · stieg · ist gestiegen|
+sinken|sinkt · sank · ist gesunken|potápět se
+springen|springt · sprang · ist gesprungen|
+rennen|rennt · rannte · ist gerannt|
+ziehen|zieht · zog · hat gezogen|stěhovat se (ist gezogen)
+drücken|drückt · drückte · hat gedrückt|tisknout
+werfen|wirft · warf · hat geworfen|
+fangen|fängt · fing · hat gefangen|
+heben|hebt · hob · hat gehoben|zvyšovat
+schieben|schiebt · schob · hat geschoben|posouvat
+drehen|dreht · drehte · hat gedreht|natočit (film)
+folgen|folgt · folgte · ist gefolgt|sledovat; poslechnout (hat gefolgt)
+begleiten|begleitet · begleitete · hat begleitet|
+verlassen|verlässt · verließ · hat verlassen|sich verlassen auf = spolehnout se na
+betreten|betritt · betrat · hat betreten|betreten (příd. jm.) = rozpačitý
+sich bewegen|bewegt sich · bewegte sich · hat sich bewegt|
+atmen|atmet · atmete · hat geatmet|
+schwitzen|schwitzt · schwitzte · hat geschwitzt|
+frieren|friert · fror · hat gefroren|
+der Bürgermeister|Pl. die Bürgermeister|primátor
+die Stadtverwaltung|Pl. die Stadtverwaltungen|
+die Gemeinde|Pl. die Gemeinden|
+die Demokratie|Pl. die Demokratien|
+die Partei|Pl. die Parteien|
+das Recht|Pl. die Rechte|Recht haben = mít pravdu
+die Pflicht|Pl. die Pflichten|
+die Freiheit|Pl. die Freiheiten|
+der Frieden|jen j. č.|klid, pokoj
+der Krieg|Pl. die Kriege|
+die Armut|jen j. č.|bída
+der Reichtum|Pl. die Reichtümer|
+die Integration|jen j. č.|
+der Ausländer|Pl. die Ausländer|
+die Heimat|Pl. die Heimaten|
+die Staatsangehörigkeit|Pl. die Staatsangehörigkeiten|
+der Wohnsitz|Pl. die Wohnsitze|
+die Aufenthaltserlaubnis|Pl. die Aufenthaltserlaubnisse|
+das Verkehrsmittel|Pl. die Verkehrsmittel|
+der Fahrgast|Pl. die Fahrgäste|
+die Strafe|Pl. die Strafen|
+die Geschwindigkeit|Pl. die Geschwindigkeiten|
+die Entfernung|Pl. die Entfernungen|odstranění
+die Strecke|Pl. die Strecken|trať
+der Umweg|Pl. die Umwege|oklika
+die Baustelle|Pl. die Baustellen|
+der Sitzplatz|Pl. die Sitzplätze|
+der Schalter|Pl. die Schalter|vypínač
+die Warteschlange|Pl. die Warteschlangen|
+die Öffnungszeiten|jen množné číslo|
+der Zeitraum|Pl. die Zeiträume|
+die Dauer|jen j. č.|auf Dauer = natrvalo
+der Zeitpunkt|Pl. die Zeitpunkte|
+die Fitness|jen j. č.|
+der Patient|Pl. die Patienten|
+die Pflege|jen j. č.|
+das Pflaster|Pl. die Pflaster|dlažba
+die Spritze|Pl. die Spritzen|
+der Rat|Pl. die Ratschläge (rady) / die Räte (rady jako orgán)|
+der Hinweis|Pl. die Hinweise|pokyn, odkaz
+die Warnung|Pl. die Warnungen|
+der Besuch|Pl. die Besuche|
+die Gastfreundschaft|jen j. č.|
+das Gefühl|Pl. die Gefühle|
+die Stimmung|Pl. die Stimmungen|atmosféra
+die Laune|Pl. die Launen|rozmar
+der Humor|jen j. č.|
+die Höflichkeit|Pl. die Höflichkeiten|
+die Kritik|Pl. die Kritiken|recenze
+das Lob|jen j. č.|
+der Witz|Pl. die Witze|důvtip
+das Märchen|Pl. die Märchen|
+die Kunst|Pl. die Künste|
+der Künstler|Pl. die Künstler|
+das Gedicht|Pl. die Gedichte|
+die Bühne|Pl. die Bühnen|scéna
+das Publikum|jen j. č.|obecenstvo
+der Schauspieler|Pl. die Schauspieler|
+die Oper|Pl. die Opern|
+das Orchester|Pl. die Orchester|
+das Instrument|Pl. die Instrumente|
+das Abenteuer|Pl. die Abenteuer|
+die Freizeitaktivität|Pl. die Freizeitaktivitäten|
+die Vorsicht|jen j. č.|Vorsicht! = Pozor!
