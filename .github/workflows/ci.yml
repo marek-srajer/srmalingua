@@ -7,6 +7,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-24.04
+    env:
+      TZ: Europe/Prague # the app's day/week boundaries follow Prague time (tests compute week keys locally)
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
